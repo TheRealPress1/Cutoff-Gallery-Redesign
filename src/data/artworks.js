@@ -22,8 +22,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/daft-punk-lanfer-dijon-1996",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/84a7109b-16e0-427d-8c28-51486c912a68/Daft+Punk+Anfer+dijon+1996+-+CutOffGallery.jpeg",
   },
   {
     id: "kendrick-lamar",
@@ -46,8 +44,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/kendrick-lamar-los-angeles-2014",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/d037d794-d7d0-49a2-bf7a-a979497594b4/Kendrick+Lamar+2014+par+Denis+Rouvre+CutOff+Gallery.jpg",
   },
   {
     id: "mehdi-and-friends",
@@ -70,8 +66,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/mehdi-pedro-thomas-friends-paris-2011",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/1d764a9c-9be8-40cb-aff7-f7a6683ea225/Mehdi+Pedro+Thomas+and+friends+2011+CutOff+Gallery.png",
   },
   {
     id: "daft-punk-untitled",
@@ -94,8 +88,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/untitled-1996-daft-punk-lan-fer-dijon-1996",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/8a001968-e2e5-4b5b-889f-cf3247747434/Untitled+1996+Daft+Punk+AnFer+dijon+cutoff+gallery.jpg",
   },
   {
     id: "dee-nasty",
@@ -117,8 +109,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/dee-nasty-aubervilliers-1985",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/5da37056-1f10-4c35-b1f4-fd9528c7b885/DeeNasty+Willy+Vainqueur+CutOff+Gallery.jpg",
   },
   {
     id: "phoenix",
@@ -141,8 +131,6 @@ export const artworks = [
     artistProofs: 2,
     originalUrl:
       "https://cutoffgallery.art/collection/phoenix-aix-les-bains-2023",
-    imageSourceUrl:
-      "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/2a1b7f27-7e38-4604-8728-2d9957a90afa/+Phoenix+Musilac+2023+David+Dahan+CutOff+Gallery.jpg",
   },
 ];
 

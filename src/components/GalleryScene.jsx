@@ -8,7 +8,11 @@ import { createGalleryWoodTextures } from './galleryWood.js';
 import { DETAIL_SCALE, PHOTO_DEPTH, detailPanAtPoint, constrainDetailPan, panDetailByPixels } from './galleryDetail.js';
 import { useLanguage } from '../i18n.jsx';
 import { localizeArtwork } from '../data/translations.js';
+import { artworkImageStyle } from '../content/artwork-presentation.js';
+import { configurePhotoAdjustments } from './galleryPhotoMaterial.js';
+import { galleryVerticalFov, isCompactInspection } from './galleryViewport.js';
 import './gallery-photo-zoom.css';
+import './gallery-client-refinements.css';
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const TAU = Math.PI * 2;
@@ -58,7 +62,7 @@ function labelTexture(artwork, light = false) {
   return texture;
 }
 
-export default function GalleryScene({ artworks = [], activeIndex = 0, navigationId = 0, onViewChange, onSelect, onNavigate, onBackgroundClick, onReady, focused = false, inspecting = false, approaching = false, detailZoom = false, onDetailZoomChange, reducedMotion = false, theme = 'dark' }) {
+export default function GalleryScene({ artworks = [], activeIndex = 0, navigationId = 0, onViewChange, onSelect, onOpenPrint, onNavigate, onBackgroundClick, onReady, focused = false, inspecting = false, approaching = false, detailZoom = false, onDetailZoomChange, reducedMotion = false, theme = 'dark' }) {
   const { language, t } = useLanguage();
   const hostRef = useRef(null);
   const zoomButtonRef = useRef(null);
@@ -66,12 +70,12 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
   const invalidateRef = useRef(() => {});
   const [failed, setFailed] = useState(false);
   const [compactFallback, setCompactFallback] = useState(false);
-  controlsRef.current = { language, t, activeIndex, navigationId, onViewChange, onSelect, onNavigate, onBackgroundClick, onReady, focused, inspecting, approaching, detailZoom, onDetailZoomChange, reducedMotion, theme };
+  controlsRef.current = { language, t, activeIndex, navigationId, onViewChange, onSelect, onOpenPrint, onNavigate, onBackgroundClick, onReady, focused, inspecting, approaching, detailZoom, onDetailZoomChange, reducedMotion, theme };
 
   useEffect(() => {
     const host = hostRef.current;
     if (!host) return undefined;
-    const update = () => setCompactFallback(host.clientWidth <= 760);
+    const update = () => setCompactFallback(isCompactInspection(host.clientWidth, host.clientHeight, window.innerHeight));
     const observer = new ResizeObserver(update);
     observer.observe(host);
     update();
@@ -238,7 +242,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       backing.userData.artworkIndex = i;
       selectable.push(backing);
       box(bay, outerWidth - edge * 2, outerHeight - edge * 2, 0.016, matteMaterial, 0, ART_HEIGHT, 0.161);
-      const imageMaterial = new THREE.MeshStandardMaterial({ color: '#b7b5ad', roughness: 1, metalness: 0 });
+      const imageMaterial = configurePhotoAdjustments(new THREE.MeshStandardMaterial({ color: '#b7b5ad', roughness: 1, metalness: 0 }), artwork.imageAdjustments);
       const photograph = new THREE.Mesh(new THREE.PlaneGeometry(imageWidth, imageHeight), imageMaterial);
       photograph.position.set(0, ART_HEIGHT, 0.173);
       photograph.userData.artworkIndex = i;
@@ -344,7 +348,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       renderer.setSize(width, height, false);
       camera.aspect = width / height;
       // Very tall phones widen the vertical lens instead of backing through the opposite wall.
-      camera.fov = Math.max(47, Math.min(100, THREE.MathUtils.radToDeg(2 * Math.atan(5.1 / (2 * 13.8 * camera.aspect * 0.9)))));
+      camera.fov = galleryVerticalFov(width, height, window.matchMedia('(pointer: coarse)').matches);
       camera.updateProjectionMatrix();
       invalidate(true);
     }
@@ -417,7 +421,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       const current = controlsRef.current;
       const hit = hitsAt(event)[0];
       if (current.inspecting) {
-        if (!current.detailZoom) zoomIntoPhotograph(hit);
+        if (!current.approaching && !current.detailZoom && hit?.object.userData.artworkIndex === current.activeIndex) current.onOpenPrint?.();
         if (!hit && !startedOnArtwork && document.elementFromPoint(event.clientX, event.clientY) === renderer.domElement) current.onBackgroundClick?.();
       } else if (hit) current.onSelect?.(hit.object.userData.artworkIndex);
     }
@@ -468,7 +472,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
         const hit = hitsAt(event)[0];
         const overArtwork = Boolean(hit);
         renderer.domElement.style.cursor = controlsRef.current.inspecting
-          ? controlsRef.current.detailZoom ? 'grab' : hit?.object.userData.isPhotograph ? 'zoom-in' : overArtwork ? 'default' : 'zoom-out'
+          ? controlsRef.current.detailZoom ? 'grab' : overArtwork ? 'pointer' : 'zoom-out'
           : overArtwork ? 'pointer' : 'grab';
         updateZoomControl();
       }
@@ -483,7 +487,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       dragging = false;
       activePointer = null;
       const current = controlsRef.current;
-      renderer.domElement.style.cursor = current.detailZoom ? 'grab' : current.inspecting ? 'zoom-in' : 'grab';
+      renderer.domElement.style.cursor = current.detailZoom ? 'grab' : current.inspecting ? 'pointer' : 'grab';
       if (dragDistance < 8) {
         activateAt(event, pointerStartedOnArtwork);
       }
@@ -600,7 +604,7 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
         Math.min(12.7, Math.max(9, 20.0 / camera.aspect)),
         THREE.MathUtils.smoothstep(camera.aspect, 1.0, 1.2),
       );
-      const compactInspection = hostWidth <= 760;
+      const compactInspection = isCompactInspection(hostWidth, hostHeight, window.innerHeight);
       const lensScale = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
       // Fit the outer frame, including its distance in front of the wall surface.
       const inspectionWidth = compactInspection ? 0.9 : 0.5;
@@ -678,14 +682,14 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       }
       const viewed = localizeArtwork(artworks[viewedIndex], current.language);
       const placement = current.inspecting
-        ? hostWidth <= 760
+        ? compactInspection
           ? current.t('se trouve au-dessus des informations sur l’œuvre', 'is above the artwork information')
           : current.t('se trouve à gauche des informations sur l’œuvre', 'is on the left beside the artwork information')
         : current.t('se trouve devant vous', 'is ahead');
       const interaction = zoomed
         ? current.t('Photographie agrandie dans son cadre. Faites glisser pour examiner les détails. Vue entière, flèche bas ou Échap pour dézoomer.', 'Photograph enlarged inside its frame. Drag to examine details. Use Full view, Down arrow, or Escape to zoom out.')
         : current.inspecting
-          ? current.t('Cliquez sur un détail de la photographie pour l’agrandir. Sur écran tactile, balayez pour changer de photographie.', 'Click a detail in the photograph to magnify it. On a touchscreen, swipe to change photographs.')
+          ? current.t('Touchez la photographie pour voir le tirage. Utilisez la loupe pour examiner ses détails. Sur écran tactile, balayez pour changer de photographie.', 'Tap the photograph to view the print. Use the magnifier to examine details. On a touchscreen, swipe to change photographs.')
           : current.t('Sur écran tactile, balayez pour changer de photographie. Avec la souris, faites glisser pour tourner à 360 degrés.', 'On a touchscreen, swipe to change photographs. With a mouse, drag to turn 360 degrees.');
       renderer.domElement.setAttribute('aria-label', current.t(
         `${current.theme === 'light' ? 'Galerie immersive aux murs crème' : 'Galerie immersive à l’éclairage tamisé'}. ${viewed.artist}, ${viewed.year}, ${placement}. ${interaction}`,
@@ -804,8 +808,8 @@ export default function GalleryScene({ artworks = [], activeIndex = 0, navigatio
       {detailZoom ? <ZoomOut size={18} strokeWidth={1.6} aria-hidden="true" /> : <ZoomIn size={18} strokeWidth={1.6} aria-hidden="true" />}
     </button>}
     {failed && selected && <div onClick={(event) => { if (inspecting && event.target === event.currentTarget) onBackgroundClick?.(); }} style={{ position: 'absolute', inset: 0, background: theme === 'light' ? '#e4dfd4' : '#171817', transition: reducedMotion ? 'none' : 'background-color 650ms ease', cursor: inspecting ? 'zoom-out' : 'default' }}>
-      <button type="button" onClick={(event) => { if (!inspecting) onSelect?.(activeIndex); else if (event.detail > 0 && event.target === event.currentTarget) onBackgroundClick?.(); }} aria-label={t(`Voir ${selected.title}`, `View ${selected.title}`)} style={{ position: 'absolute', ...fallbackBounds, display: 'grid', placeItems: 'center', border: 0, padding: 0, background: 'transparent', cursor: inspecting ? 'default' : 'pointer', transition: reducedMotion ? 'none' : 'left 700ms ease, top 700ms ease, width 700ms ease, height 700ms ease' }}>
-        <img src={selected.image} alt={selected.title} style={{ maxWidth: '100%', maxHeight: '100%', width: 'auto', height: 'auto', boxSizing: 'border-box', objectFit: 'contain', display: 'block', border: '6px solid #080909', padding: 20, background: '#e7e4dc', boxShadow: '0 0 70px #fff1c51f' }} />
+      <button type="button" onClick={() => { if (!inspecting) onSelect?.(activeIndex); else if (!approaching) onOpenPrint?.(); }} aria-label={inspecting ? t(`Voir le tirage : ${selected.title}`, `Explore the print: ${selected.title}`) : t(`Voir ${selected.title}`, `View ${selected.title}`)} style={{ position: 'absolute', ...fallbackBounds, display: 'grid', placeItems: 'center', border: 0, padding: 0, background: 'transparent', cursor: 'pointer', transition: reducedMotion ? 'none' : 'left 700ms ease, top 700ms ease, width 700ms ease, height 700ms ease' }}>
+        <span className="gallery-fallback-frame"><img src={selected.image} alt={selected.title} style={artworkImageStyle(selected)} /></span>
       </button>
     </div>}
   </div>;

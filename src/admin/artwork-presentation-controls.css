@@ -1,0 +1,10 @@
+.admin-print-settings-heading { display: flex; justify-content: space-between; gap: 24px; align-items: start; }
+.admin-print-settings-heading > .admin-field { min-width: 220px; }
+.admin-print-settings-languages { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 20px; }
+.admin-print-type-preview { margin-top: 20px; padding: 20px; color: #243447; background: #f5f7fa; border-radius: 6px; }
+.admin-print-type-preview p, .admin-print-type-preview > span:last-child { font-family: var(--artwork-copy-font); font-size: 16px; line-height: 1.65; }
+.admin-image-adjustments { padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--admin-line); }
+.admin-image-adjustments h4 { margin: 0 0 6px; }
+.admin-image-adjustments label > span { display: flex; align-items: center; justify-content: space-between; }
+.admin-image-adjustments output { font-variant-numeric: tabular-nums; color: #0b61dd; }
+@media(max-width: 760px) { .admin-print-settings-heading { flex-direction: column; gap: 12px; } .admin-print-settings-heading > .admin-field { width: 100%; } .admin-print-settings-languages { grid-template-columns: 1fr; gap: 20px; } }

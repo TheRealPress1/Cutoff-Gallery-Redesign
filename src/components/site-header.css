@@ -16,7 +16,7 @@
   color: var(--original-header-ink);
   background: var(--original-header-bg);
   border: 0;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--gallery-display-font, "Bodoni Moda", Georgia, serif);
 }
 
 :root[data-theme="light"] .site-shell .site-header.original-header {
@@ -74,7 +74,7 @@
   border: 0;
   background: transparent;
   font-family: inherit;
-  font-size: clamp(21px, 1.65vw, 28px);
+  font-size: clamp(24px, 1.85vw, 30px);
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.015em;
@@ -170,7 +170,7 @@
   color: inherit;
   background: transparent;
   border: 0;
-  font: 21px/1.2 "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font: 21px/1.2 var(--gallery-display-font, "Bodoni Moda", Georgia, serif);
   text-align: left;
   cursor: pointer;
 }
@@ -209,14 +209,17 @@
   }
 
   .original-brand {
-    flex-basis: 230px;
-    width: 230px;
+    flex-basis: 210px;
+    width: 210px;
   }
 
   .original-header-panel,
   .site-shell .original-header .original-navigation {
-    gap: 24px;
+    gap: 20px;
   }
+
+  .original-nav-link,
+  .original-language-toggle { font-size: 22px; }
 
   .original-header-actions {
     gap: 9px;

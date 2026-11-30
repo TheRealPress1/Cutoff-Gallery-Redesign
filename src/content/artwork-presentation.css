@@ -1,0 +1,4 @@
+.detail-copy .detail-description,
+.detail-copy .detail-specs,
+.inspection-panel .inspection-description,
+.inspection-panel .inspection-specs { font-family: var(--artwork-copy-font, "DM Sans", sans-serif); }

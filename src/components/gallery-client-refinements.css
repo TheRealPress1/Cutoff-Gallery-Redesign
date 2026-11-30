@@ -1,0 +1,122 @@
+@media (max-width: 760px), (pointer: coarse) and (max-height: 600px) {
+  .museum-mode .museum-label {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+  }
+  .museum-mode .museum-label-copy {
+    min-width: 0;
+    gap: 5px;
+  }
+  .museum-mode .museum-label-copy strong {
+    font-size: 20px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .museum-mode .museum-label-copy > span {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .museum-mode .museum-controls { flex-shrink: 0; }
+}
+
+/* Landscape phones use the same side-by-side composition as the desktop room,
+   leaving the entire upper half of the photo available to tap. */
+@media (orientation: landscape) and (max-height: 600px) and (max-width: 1000px) {
+  .museum-mode .gallery-inspection::before {
+    background: linear-gradient(90deg, transparent 54%, #10121138 65%, #101211ed 100%);
+  }
+  .museum-mode .gallery-inspection::after {
+    background: linear-gradient(90deg, transparent 54%, #e4dfd438 65%, #e4dfd4ed 100%);
+  }
+  .museum-mode .inspection-panel {
+    top: 50%;
+    right: 3%;
+    bottom: auto;
+    left: auto;
+    width: 32%;
+    max-height: calc(100% - 24px);
+    padding: 12px 5px 12px 0;
+    transform: translateY(-50%);
+    mask-image: none;
+  }
+  .museum-mode .inspection-panel h2 { font-size: 26px; }
+  .museum-mode .inspection-back {
+    top: 2px;
+    left: 6px;
+    width: 40px;
+    justify-content: center;
+  }
+  .museum-mode .inspection-back > span { display: none; }
+  .museum-mode .inspection-location-row {
+    position: static;
+    display: block;
+    background: transparent;
+  }
+  .museum-mode[data-theme="light"] .inspection-location-row { background: transparent; }
+  .museum-mode .inspection-mobile-controls { display: none; }
+  .museum-mode .inspection-navigation {
+    display: flex;
+    bottom: 8px;
+    left: 14px;
+    gap: 8px;
+  }
+  .museum-mode .gallery-bottom-overlay { bottom: 12px; }
+  .museum-mode .gallery-inspection.is-arriving .inspection-panel {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .modal-backdrop:has(> .artwork-modal) {
+    padding: 12px;
+    overflow: hidden;
+  }
+  .modal.artwork-modal {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    width: calc(100vw - 24px);
+    max-width: none;
+    height: calc(100dvh - 24px);
+    min-height: 0;
+    max-height: calc(100dvh - 24px);
+    overflow: hidden;
+  }
+  .artwork-modal .detail-art.print-viewer {
+    --pv-mat: 10px;
+    --pv-edge: 4px;
+    min-height: 0;
+    height: 100%;
+  }
+  .artwork-modal .print-viewer__stage { padding: 20px 20px 116px; }
+  .artwork-modal .print-viewer__controls { bottom: 30px; gap: 8px; }
+  .artwork-modal .print-viewer__angle-control > span { display: none; }
+  .artwork-modal .detail-copy {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 70px 22px 28px;
+  }
+  .artwork-modal .modal-close { top: 12px; right: 12px; }
+}
+.gallery-fallback-frame {
+  display: flex;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  border: 6px solid #080909;
+  padding: 20px;
+  background: #e7e4dc;
+  box-shadow: 0 0 70px #fff1c51f;
+}
+.gallery-fallback-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+

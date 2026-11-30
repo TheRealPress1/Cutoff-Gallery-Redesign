@@ -1,0 +1,986 @@
+{
+  "artworks": [
+    {
+      "id": "daft-punk",
+      "artist": "Daft Punk",
+      "photographer": "Cyril Villemain",
+      "photographerId": "cyril-villemain",
+      "year": 1996,
+      "originalUrl": "https://cutoffgallery.art/collection/daft-punk-lanfer-dijon-1996",
+      "translations": {
+        "fr": {
+          "specifications": "- Titré, numéroté et signé à la main par le photographe\n- Tirage argentique sur papier Ilford Baryta Multigrade FB Warmtone\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Daft Punk - DJ set à L’An-Fer, Dijon 1996",
+          "artist": "Daft Punk",
+          "location": "Dijon, France",
+          "description": "Daft Punk à l’An-Fer de Dijon en 1996, photographiés par Cyril Villemain. Tirage argentique signé et numéroté, en édition limitée à 25 exemplaires.",
+          "medium": "Tirage argentique sur papier Ilford Baryta Multigrade FB Warmtone",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm",
+            "Plus grand format sur demande"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Silver gelatin print on Ilford Baryta Multigrade FB Warmtone paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "Daft Punk - DJ set at L’An-Fer, Dijon, 1996",
+          "artist": "Daft Punk",
+          "location": "Dijon, France",
+          "description": "Daft Punk at the An-Fer in Dijon in 1996, photographed by Cyril Villemain. Signed and numbered silver gelatin print, in a limited edition of 25 copies.",
+          "medium": "Silver gelatin print on Ilford Baryta Multigrade FB Warmtone paper",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm",
+            "Larger formats on request"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Daft Punk, Dijon 1996 – Photographie d’art",
+          "description": "Daft Punk à l’An-Fer de Dijon en 1996, photographiés par Cyril Villemain. Tirage argentique signé et numéroté, en édition limitée à 25 exemplaires.",
+          "imageAlt": "Daft Punk en DJ set au club l’An-Fer à Dijon en 1996, photographie en noir et blanc de Cyril Villemain."
+        },
+        "en": {
+          "title": "Daft Punk, Dijon 1996 – Fine Art Photography",
+          "description": "Daft Punk at the An-Fer in Dijon in 1996, photographed by Cyril Villemain. Signed and numbered silver gelatin print, in a limited edition of 25 copies.",
+          "imageAlt": "Daft Punk performing a DJ set at L’An-Fer in Dijon in 1996, a black-and-white photograph by Cyril Villemain."
+        }
+      },
+      "editionSize": 25,
+      "artistProofs": 2,
+      "sourceEdition": 25,
+      "interviewId": "daft-punk-interview"
+    },
+    {
+      "id": "kendrick-lamar",
+      "artist": "Kendrick Lamar",
+      "photographer": "Denis Rouvre",
+      "photographerId": "denis-rouvre",
+      "year": 2014,
+      "originalUrl": "https://cutoffgallery.art/collection/kendrick-lamar-los-angeles-2014",
+      "translations": {
+        "fr": {
+          "specifications": "- Titré, numéroté et signé à la main par le photographe\n- Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre\n- Photographie originale de la pochette de l’album ‘‘To Pimp A Butterfly’’.",
+          "title": "Kendrick Lamar - Los Angeles 2014",
+          "artist": "Kendrick Lamar",
+          "location": "Compton, Los Angeles",
+          "description": "Kendrick Lamar photographié par Denis Rouvre à Compton en 2014, lors du shooting de la pochette de To Pimp a Butterfly. Tirage d’art limité à 10 exemplaires.",
+          "medium": "Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g",
+          "formats": [
+            "55 × 65 cm",
+            "Plus grand format sur demande"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the originality of the work\n- Original photograph of the album cover for “To Pimp A Butterfly.”",
+          "title": "Kendrick Lamar - Los Angeles 2014",
+          "artist": "Kendrick Lamar",
+          "location": "Compton, Los Angeles",
+          "description": "Kendrick Lamar photographed by Denis Rouvre in Compton in 2014, during the photo shoot for the cover of *To Pimp a Butterfly*. Limited edition art print, 10 copies.",
+          "medium": "Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper",
+          "formats": [
+            "55 × 65 cm",
+            "Larger formats on request"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Kendrick Lamar 2014 – To Pimp a Butterfly | Denis Rouvre",
+          "description": "Kendrick Lamar photographié par Denis Rouvre à Compton en 2014, lors du shooting de la pochette de To Pimp a Butterfly. Tirage d’art limité à 10 exemplaires.",
+          "imageAlt": "Portrait de Kendrick Lamar à Compton, Los Angeles, en 2014, réalisé par le photographe Denis Rouvre."
+        },
+        "en": {
+          "title": "Kendrick Lamar 2014 – To Pimp a Butterfly | Denis Rouvre",
+          "description": "Kendrick Lamar photographed by Denis Rouvre in Compton in 2014, during the photo shoot for the cover of *To Pimp a Butterfly*. Limited edition art print, 10 copies.",
+          "imageAlt": "Portrait of Kendrick Lamar in Compton, Los Angeles, in 2014, by photographer Denis Rouvre."
+        }
+      },
+      "editionSize": 10,
+      "artistProofs": 2,
+      "sourceEdition": 10,
+      "interviewId": "kendrick-lamar-interview"
+    },
+    {
+      "id": "mehdi-and-friends",
+      "artist": "DJ Mehdi & Friends",
+      "photographer": "Romain Bourven",
+      "photographerId": "romain-bourven",
+      "year": 2011,
+      "originalUrl": "https://cutoffgallery.art/collection/dj-mehdi-pedro-thomas-friends-paris-2011",
+      "translations": {
+        "fr": {
+          "specifications": "- Titré, numéroté et signé à la main par le photographe\n- Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Dj Mehdi, Pedro, Thomas & Friends - Paris 2011",
+          "artist": "DJ Mehdi & Friends",
+          "location": "Social Club, Paris",
+          "description": "Photographie de DJ Mehdi, Pedro Winter et leurs amis au Social Club à Paris en 2011. Un témoignage de la scène électronique française, en édition limitée.",
+          "medium": "Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "DJ Mehdi, Pedro, Thomas & Friends - Paris 2011",
+          "artist": "DJ Mehdi & Friends",
+          "location": "Social Club, Paris",
+          "description": "Photograph of DJ Mehdi, Pedro Winter, and their friends at the Social Club in Paris in 2011. A snapshot of the French electronic music scene, in a limited edition.",
+          "medium": "Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "DJ Mehdi, Pedro Winter & Friends, Paris 2011 – Photographie d’art",
+          "description": "Photographie de DJ Mehdi, Pedro Winter et leurs amis au Social Club à Paris en 2011. Un témoignage de la scène électronique française, en édition limitée.",
+          "imageAlt": "DJ Mehdi, Pedro Winter, Thomas Bangalter et leurs amis réunis au Social Club à Paris en 2011, photographie de Romain Bourven."
+        },
+        "en": {
+          "title": "DJ Mehdi, Pedro Winter & Friends, Paris 2011 – Fine Art Photography",
+          "description": "Photograph of DJ Mehdi, Pedro Winter, and their friends at the Social Club in Paris in 2011. A snapshot of the French electronic music scene, in a limited edition.",
+          "imageAlt": "DJ Mehdi, Pedro Winter, Thomas Bangalter and friends at the Social Club in Paris in 2011, photographed by Romain Bourven."
+        }
+      },
+      "editionSize": 25,
+      "artistProofs": 2,
+      "sourceEdition": 25,
+      "interviewId": "mehdi-and-friends-interview"
+    },
+    {
+      "id": "daft-punk-untitled",
+      "artist": "Daft Punk",
+      "photographer": "Cyril Villemain",
+      "photographerId": "cyril-villemain",
+      "year": 1996,
+      "originalUrl": "https://cutoffgallery.art/collection/untitled-1996-daft-punk-lan-fer-dijon-1996",
+      "translations": {
+        "fr": {
+          "specifications": "- Titré, numéroté et signée à la main par le photographe\n- Tirage argentique sur papier Ilford Baryta Multigrade FB Warmtone\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Untitled - Daft Punk à L’An-Fer, Dijon 1996",
+          "artist": "Daft Punk",
+          "location": "Dijon, France",
+          "description": "Planche-contact de Daft Punk à l’An-Fer de Dijon en 1996, réalisée par Cyril Villemain. Tirage d’art argentique signé et numéroté en édition limitée.",
+          "medium": "Tirage argentique sur papier Ilford Baryta Multigrade FB Warmtone",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm",
+            "Plus grand format sur demande"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Silver gelatin print on Ilford Baryta Multigrade FB Warmtone paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "Untitled - Daft Punk at L’An-Fer, Dijon 1996",
+          "artist": "Daft Punk",
+          "location": "Dijon, France",
+          "description": "Contact sheet of Daft Punk at the An-Fer in Dijon in 1996, taken by Cyril Villemain. Signed and numbered limited-edition silver gelatin fine art print.",
+          "medium": "Silver gelatin print on Ilford Baryta Multigrade FB Warmtone paper",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm",
+            "Larger formats on request"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Daft Punk – Untitled, 1996 | Cyril Villemain",
+          "description": "Planche-contact de Daft Punk à l’An-Fer de Dijon en 1996, réalisée par Cyril Villemain. Tirage d’art argentique signé et numéroté en édition limitée.",
+          "imageAlt": "Planche-contact en noir et blanc de Daft Punk à l’An-Fer de Dijon en 1996, réalisée par Cyril Villemain."
+        },
+        "en": {
+          "title": "Daft Punk – Untitled, 1996 | Cyril Villemain",
+          "description": "Contact sheet of Daft Punk at the An-Fer in Dijon in 1996, taken by Cyril Villemain. Signed and numbered limited-edition silver gelatin fine art print.",
+          "imageAlt": "Black-and-white contact sheet of Daft Punk at L’An-Fer in Dijon in 1996, by Cyril Villemain."
+        }
+      },
+      "editionSize": 25,
+      "artistProofs": 2,
+      "sourceEdition": 25,
+      "interviewId": "daft-punk-untitled-interview"
+    },
+    {
+      "id": "dee-nasty",
+      "artist": "Dee Nasty",
+      "photographer": "Willy Vainqueur",
+      "photographerId": "willy-vainqueur",
+      "year": 1985,
+      "originalUrl": "https://cutoffgallery.art/collection/dee-nasty-aubervilliers-1985",
+      "translations": {
+        "fr": {
+          "specifications": "- Titrée, numéroté et signée à la main par le photographe\n- Tirage sur papier Fine Art : Hannemülhe 308 g/m², 100% coton\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Dee Nasty - Aubervilliers 1985",
+          "artist": "Dee Nasty",
+          "location": "Aubervilliers, France",
+          "description": "Dee Nasty au Fort d’Aubervilliers en 1985. Une photographie historique témoignant des origines du hip-hop français, proposée en édition limitée.",
+          "medium": "Tirage sur papier Fine Art : Hannemülhe 308 g/m², 100% coton",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Printed on Fine Art paper: Hannemülhe 308 g/m², 100% cotton\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "Dee Nasty - Aubervilliers, 1985",
+          "artist": "Dee Nasty",
+          "location": "Aubervilliers, France",
+          "description": "Dee Nasty at the Fort d’Aubervilliers in 1985. A historic photograph documenting the origins of French hip-hop, available in a limited edition.",
+          "medium": "Printed on Fine Art paper: Hannemülhe 308 g/m², 100% cotton",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Dee Nasty, Aubervilliers 1985 – Photographie d’art",
+          "description": "Dee Nasty au Fort d’Aubervilliers en 1985. Une photographie historique témoignant des origines du hip-hop français, proposée en édition limitée.",
+          "imageAlt": "Dee Nasty au Fort d’Aubervilliers en 1985, photographie de Willy Vainqueur témoignant des débuts du hip-hop français."
+        },
+        "en": {
+          "title": "Dee Nasty, Aubervilliers 1985 – Fine Art Photography",
+          "description": "Dee Nasty at the Fort d’Aubervilliers in 1985. A historic photograph documenting the origins of French hip-hop, available in a limited edition.",
+          "imageAlt": "Dee Nasty at Fort d’Aubervilliers in 1985, photographed by Willy Vainqueur during the early years of French hip-hop."
+        }
+      },
+      "editionSize": 15,
+      "artistProofs": 2,
+      "sourceEdition": 15,
+      "interviewId": "dee-nasty-interview"
+    },
+    {
+      "id": "phoenix",
+      "artist": "Phoenix",
+      "photographer": "David Dahan",
+      "photographerId": "david-dahan",
+      "year": 2023,
+      "originalUrl": "https://cutoffgallery.art/collection/phoenix-aix-les-bains-2023",
+      "translations": {
+        "fr": {
+          "specifications": "- Titrée, numéroté et signée à la main par le photographe\n- Tirage argentique sur papier Fujifilm\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Phoenix, Aix Les Bains 2023",
+          "artist": "Phoenix",
+          "location": "Aix-les-Bains, France",
+          "description": "Le groupe Phoenix photographié par David Dahan à Aix-les-Bains en 2023. Une photographie d’art issue de la scène musicale française, en édition limitée.",
+          "medium": "Tirage argentique sur papier Fujifilm",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Silver gelatin print on Fujifilm paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "Phoenix, Aix-les-Bains 2023",
+          "artist": "Phoenix",
+          "location": "Aix-les-Bains, France",
+          "description": "The band Phoenix, photographed by David Dahan in Aix-les-Bains in 2023. A limited-edition fine art photograph from the French music scene.",
+          "medium": "Silver gelatin print on Fujifilm paper",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 90 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Phoenix, Aix-les-Bains 2023 – Photographie d’art",
+          "description": "Le groupe Phoenix photographié par David Dahan à Aix-les-Bains en 2023. Une photographie d’art issue de la scène musicale française, en édition limitée.",
+          "imageAlt": "Le groupe Phoenix au festival Musilac à Aix-les-Bains en 2023, photographie de David Dahan."
+        },
+        "en": {
+          "title": "Phoenix, Aix-les-Bains 2023 – Fine Art Photography",
+          "description": "The band Phoenix, photographed by David Dahan in Aix-les-Bains in 2023. A limited-edition fine art photograph from the French music scene.",
+          "imageAlt": "Phoenix at the Musilac festival in Aix-les-Bains in 2023, photographed by David Dahan."
+        }
+      },
+      "editionSize": 12,
+      "artistProofs": 2,
+      "sourceEdition": 12
+    },
+    {
+      "id": "justice",
+      "artist": "Justice",
+      "photographer": "Marco Dos Santos",
+      "photographerId": "marco-dos-santos",
+      "year": 2006,
+      "originalUrl": "https://cutoffgallery.art/collection/justice-paris-2006",
+      "translations": {
+        "fr": {
+          "specifications": "- Titrée, numéroté et signée à la main par le photographe\n- Tirage sur papier Fine Art : Hannemülhe 308 g/m², 100% coton\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "Justitia Et Vis Divina - Paris 2006",
+          "artist": "Justice",
+          "location": "Paris Paris, Paris",
+          "description": "Justice photographié par Marco Dos Santos au club Le Paris Paris en 2006. Aux origines de leur croix iconique. Tirage d’art signé en édition limitée.",
+          "medium": "Tirage sur papier Fine Art : Hannemülhe 308 g/m², 100% coton",
+          "formats": [
+            "50 × 65 cm",
+            "65 × 85 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Printed on Fine Art paper: Hannemülhe 308 g/m², 100% cotton\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "Justitia Et Vis Divina - Paris 2006",
+          "artist": "Justice",
+          "location": "Paris Paris, Paris",
+          "description": "Justice, photographed by Marco Dos Santos at Le Paris Paris club in 2006. The origins of their iconic cross. Signed limited-edition art print.",
+          "medium": "Printed on Fine Art paper: Hannemülhe 308 g/m², 100% cotton",
+          "formats": [
+            "50 × 65 cm",
+            "65 × 85 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Justice, Paris 2006 – Photographie d’art",
+          "description": "Justice photographié par Marco Dos Santos au club Le Paris Paris en 2006. Aux origines de leur croix iconique. Tirage d’art signé en édition limitée.",
+          "imageAlt": "Justice et sa croix lumineuse au club Paris Paris en mai 2006, photographie de Marco Dos Santos."
+        },
+        "en": {
+          "title": "Justice, Paris 2006 – Fine Art Photography",
+          "description": "Justice, photographed by Marco Dos Santos at Le Paris Paris club in 2006. The origins of their iconic cross. Signed limited-edition art print.",
+          "imageAlt": "Justice and their illuminated cross at Paris Paris in May 2006, photographed by Marco Dos Santos."
+        }
+      },
+      "editionSize": 23,
+      "artistProofs": 2,
+      "sourceEdition": 23,
+      "interviewId": "justice-interview",
+      "image": "/artworks/justice.jpg",
+      "width": 1400,
+      "height": 928,
+      "aspectRatio": 1.5086206896551724
+    },
+    {
+      "id": "david-guetta",
+      "artist": "David Guetta",
+      "photographer": "Foc Kan",
+      "photographerId": "foc-kan",
+      "year": 1991,
+      "originalUrl": "https://cutoffgallery.art/collection/david-guetta-tunnel-de-la-defense-paris-1991",
+      "translations": {
+        "fr": {
+          "specifications": "- Titré, numéroté et signé à la main par le photographe\n- Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g\n- Livrée avec certificat d’authenticité doté d’un hologramme unique garantissant l’originalité de l’œuvre",
+          "title": "David Guetta - Wild Rave Party - Tunnel de La Défense 1991",
+          "artist": "David Guetta",
+          "location": "La Défense, Paris",
+          "description": "David Guetta, Ariel Wizman.Albert de Paname....photographiés par Foc Kan lors d’une rave sous La Défense en 1991. Témoignage des débuts de la scène électro française. Édition limitée à 10 exemplaires.",
+          "medium": "Tirage à encre pigmentaire sur papier Hahnemühle Fine Art Baryta 315 g",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 80 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "Sur demande"
+        },
+        "en": {
+          "specifications": "- Titled, numbered, and hand-signed by the photographer\n- Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper\n- Comes with a certificate of authenticity featuring a unique hologram guaranteeing the work’s authenticity",
+          "title": "David Guetta - Wild Rave Party - La Défense Tunnel, 1991",
+          "artist": "David Guetta",
+          "location": "La Défense, Paris",
+          "description": "David Guetta, Ariel Wizman, Albert de Paname... photographed by Foc Kan at a rave in La Défense in 1991. A snapshot of the early days of the French electronic music scene. Limited edition of 10 copies.",
+          "medium": "Pigment ink print on Hahnemühle Fine Art Baryta 315 g paper",
+          "formats": [
+            "50 × 60 cm",
+            "60 × 80 cm",
+            "90 × 120 cm"
+          ],
+          "availability": "On inquiry"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "David Guetta, Paris 1991 – Photographie d’art",
+          "description": "David Guetta, Ariel Wizman.Albert de Paname....photographiés par Foc Kan lors d’une rave sous La Défense en 1991. Témoignage des débuts de la scène électro française. Édition limitée à 10 exemplaires.",
+          "imageAlt": "David Guetta lors de la Wild Rave Party dans le tunnel de La Défense en 1991, photographie de Foc Kan."
+        },
+        "en": {
+          "title": "David Guetta, Paris 1991 – Fine Art Photography",
+          "description": "David Guetta, Ariel Wizman, Albert de Paname... photographed by Foc Kan at a rave in La Défense in 1991. A snapshot of the early days of the French electronic music scene. Limited edition of 10 copies.",
+          "imageAlt": "David Guetta at the Wild Rave Party in the La Défense tunnel in 1991, photographed by Foc Kan."
+        }
+      },
+      "editionSize": 10,
+      "artistProofs": 2,
+      "sourceEdition": 10,
+      "image": "/artworks/david-guetta.jpg",
+      "width": 1200,
+      "height": 804,
+      "aspectRatio": 1.492537313432836
+    }
+  ],
+  "photographers": {
+    "cyril-villemain": {
+      "id": "cyril-villemain",
+      "name": "Cyril Villemain",
+      "translations": {
+        "fr": {
+          "headline": "Cyril Villemain - Photographe",
+          "intro": "Natif de Bourgogne, Cyril Villemain débute sa carrière de photojournaliste en 1995. Sa passion pour la musique électronique et les fêtes le mène naturellement à couvrir les mythiques soirées techno organisées au Club dijonnais : l’An-Fer. Pendant un an, il y documente l’émergence de ceux qui deviendront les grandes figures de la scène techno : Laurent Garnier, Daft Punk. Dimitri from Paris, Manu le Malin, Jack de Marseille, Carl Cox, Jeff Mills, Basement Jaxx, DJ Pierre…",
+          "bio": [
+            "Cyril s’oriente ensuite vers l’actualité nationale et internationale couvrant les conflits au Liban, en Israël et Palestine, ainsi que dans les Balkans. Durant ses 22 années de carrière, Il travaillera pour differents medias dont l’AFP, CORBIS/Sygma, SIPA Press, The Guardian, Liberation, 20 minutes, The Economist. Il met un terme à sa carrière de photojournaliste en 2017 en signant un reportage sur les elections présidentielles au Kenya. Sa photo d’un guerrier Masai Samburu sortant d’un bureau de vote fera la Une du quotidien allemand Suddeutsche Zeitung",
+            "Infatigable aventurier, Cyril vit désormais en Afrique et développe la marque de Rhum qu’il a fondée : Bahari Rum."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Cyril Villemain - Photographer",
+          "intro": "A native of Burgundy, Cyril Villemain began his career as a photojournalist in 1995. His passion for electronic music and parties naturally led him to cover the legendary techno nights held at the Dijon club L’An-Fer. For a year, he documented the rise of those who would become the leading figures of the techno scene: Laurent Garnier, Daft Punk, Dimitri from Paris, Manu le Malin, Jack de Marseille, Carl Cox, Jeff Mills, Basement Jaxx, DJ Pierre…",
+          "bio": [
+            "Cyril then turned his attention to national and international news, covering conflicts in Lebanon, Israel, and Palestine, as well as in the Balkans. Over the course of his 22-year career, he worked for various media outlets, including AFP, CORBIS/Sygma, SIPA Press, The Guardian, Libération, 20 Minutes, and The Economist. He ended his career as a photojournalist in 2017 with a report on the presidential elections in Kenya. His photo of a Masai Samburu warrior leaving a polling station made the front page of the German daily Suddeutsche Zeitung.",
+            "A tireless adventurer, Cyril now lives in Africa and is developing the rum brand he founded: Bahari Rum."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Cyril Villemain - Photographe",
+          "description": "Natif de Bourgogne, Cyril Villemain débute sa carrière de photojournaliste en 1995. Sa passion pour la musique électronique et les fêtes le mène naturellement à couvrir les mythiques soirées techno organisées au Club dijonnais : l’An-Fer. Pendant un an, il y documente l’émergence de ceux qui deviendront les grandes figures de la scène techno : Laurent Garnier, Daft Punk. Dimitri from Paris, Manu le Malin, Jack de Marseille, Carl Cox, Jeff Mills, Basement Jaxx, DJ Pierre…"
+        },
+        "en": {
+          "title": "Cyril Villemain - Photographer",
+          "description": "A native of Burgundy, Cyril Villemain began his career as a photojournalist in 1995. His passion for electronic music and parties naturally led him to cover the legendary techno nights held at the Dijon club L’An-Fer. For a year, he documented the rise of those who would become the leading figures of the techno scene: Laurent Garnier, Daft Punk, Dimitri from Paris, Manu le Malin, Jack de Marseille, Carl Cox, Jeff Mills, Basement Jaxx, DJ Pierre…"
+        }
+      }
+    },
+    "denis-rouvre": {
+      "id": "denis-rouvre",
+      "name": "Denis Rouvre",
+      "translations": {
+        "fr": {
+          "headline": "Denis Rouvre - Photographe",
+          "intro": "Denis Rouvre est l’un des portraitistes français les plus reconnus au monde. Il débute sa carrière en 1988 au service photo du magazine culturel avant-gardiste Globe. Devenu ensuite indépendant, ses images seront publiées dans les titres de presse français et internationaux les plus prestigieux : Le Monde, L’Équipe, Télérama, L’Express, Libération, Elle, GQ, Time, The Guardian, Der Spiegel, The New York Times Magazine…",
+          "bio": [
+            "Photographe multiprimé, Denis Rouvre a reçu 3 World Press Photo, 1 Sony World Photography Award et le titre de Hasselblad Master 2012, dans la catégorie Portrait. Il est l'auteur de 9 livres de photographie. Cette renommée l’amène à photographier les plus grandes figures de ce monde et exposer dans des galeries et institutions internationales.",
+            "Dans ses travaux plus personnels, Denis s’intéresse à ce qu’il appelle les « figures héroïques » : des individus confrontés à la puissance, la fragilité, la résistance et au dépassement de soi. C’est cette approche créative qui aurait notamment motivé le management de Kendrick Lamar à contacter Denis pour réaliser la photographie de la pochette de l’album To Pimp a Butterfly, désormais devenue iconique.",
+            "Découvrez l’univers photographique de Denis Rouvre : www.rouvre.com"
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Denis Rouvre - Photographer",
+          "intro": "Denis Rouvre is one of the world’s most renowned French portrait photographers. He began his career in 1988 in the photo department of the avant-garde cultural magazineGlobe. After going freelance, his images have been published in the most prestigious French and international publications, including Le Monde, L’Équipe, Télérama, L’Express, Libération, Elle, GQ, Time, The Guardian, Der Spiegel, and The New York Times Magazine…",
+          "bio": [
+            "A multi-award-winning photographer, Denis Rouvre has receivedthree World Press Photo awards, one Sony World Photography Award, and the title of Hasselblad Master 2012 in the Portrait category. He is the author of nine photography books. This acclaim has led him to photograph some of the world’s most prominent figures and exhibit his work in international galleries and institutions.",
+            "In his more personal work, Denis focuses on what he calls“heroic figures”: individuals confronted with power, fragility, resilience, and the challenge of surpassing one’s limits. It was this creative approach, in particular, that reportedly prompted Kendrick Lamar’s management to contact Denis to shoot the now -iconic cover photo for the album*To Pimp a Butterfly*.",
+            "Discover Denis Rouvre’s world of photography: www.rouvre.com"
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Denis Rouvre - Photographe",
+          "description": "Denis Rouvre est l’un des portraitistes français les plus reconnus au monde. Il débute sa carrière en 1988 au service photo du magazine culturel avant-gardiste Globe. Devenu ensuite indépendant, ses images seront publiées dans les titres de presse français et internationaux les plus prestigieux : Le Monde, L’Équipe, Télérama, L’Express, Libération, Elle, GQ, Time, The Guardian, Der Spiegel, The New York Times Magazine…"
+        },
+        "en": {
+          "title": "Denis Rouvre - Photographer",
+          "description": "Denis Rouvre is one of the world’s most renowned French portrait photographers. He began his career in 1988 in the photo department of the avant-garde cultural magazineGlobe. After going freelance, his images have been published in the most prestigious French and international publications, including Le Monde, L’Équipe, Télérama, L’Express, Libération, Elle, GQ, Time, The Guardian, Der Spiegel, and The New York Times Magazine…"
+        }
+      }
+    },
+    "romain-bourven": {
+      "id": "romain-bourven",
+      "name": "Romain Bourven",
+      "translations": {
+        "fr": {
+          "headline": "Romain Bourven - Photographe",
+          "intro": "Romain est né en 1977. Fils d’un père astronome, il grandit au milieu d’appareils photo, de lunettes et de télescopes, et s’exerce à l’observation dès son plus jeune âge. À 13 ans, il apprend le développement du noir et blanc et s’initie à la photographie de skateboard. Il embrasse l’ère du numérique en 2003. En parallèle, il découvre la musique électronique à Bordeaux, notamment le label Ed Banger et les soirées Toxic au Zoobizarre.",
+          "bio": [
+            "En 2006, il s’installe à Paris. Pendant huit ans, il documente la scène musicale électronique française, devenant notamment photographe du mythique Social Club, puis promoteur des soirées Borntofilm avec Mathieu César, et enfin des « Cameroscope ».\nDe Paris à Miami, en passant par Los Angeles, Berlin, Londres, Bruxelles ou Liège, il photographie les DJ et producteurs les plus talentueux du moment : Justice, Birdy Nam Nam, DJ Feadz, Armand Van Helden, 2manyDJ’s, DJ Funk, Diplo, A-Trak ou encore DJ Mehdi dont les portraits apparaissent dans la série documentaire Dj Mehdi : Made in France.",
+            "En 2014, il décide d’explorer de nouveaux horizons. La course à pied et le trail deviennent ses nouvelles passions, et ses nouveaux sujets photographiques."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Romain Bourven - Photographer",
+          "intro": "Romain was born in 1977. As the son of an astronomer, he grew up surrounded by cameras, binoculars, and telescopes, and began practicing observation at a very young age. At age 13, he learned how to develop black-and-white film and got his start in skateboard photography. He embraced the digital era in 2003. At the same time, he discovered electronic music in Bordeaux, particularly the Ed Banger label and the Toxic parties at Zoobizarre.",
+          "bio": [
+            "In 2006, he moved to Paris. For eight years, he documented the French electronic music scene, notably becoming the photographer for the legendary Social Club, then a promoter for the Borntofilm parties with Mathieu César, and finally for“Cameroscope.”\nFrom Paris to Miami, via Los Angeles, Berlin, London, Brussels, and Liège, he has photographed the most talented DJs and producers of the moment: Justice, Birdy Nam Nam, DJ Feadz, Armand Van Helden, 2manyDJ’s, DJ Funk, Diplo, A-Trak, and DJ Mehdi, whose portraits appear in the documentary series *DJ Mehdi: Made in France*.",
+            "In 2014, he decided to explore new horizons. Running and trail running became his new passions—and his new subjects for photography."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Romain Bourven - Photographe",
+          "description": "Romain est né en 1977. Fils d’un père astronome, il grandit au milieu d’appareils photo, de lunettes et de télescopes, et s’exerce à l’observation dès son plus jeune âge. À 13 ans, il apprend le développement du noir et blanc et s’initie à la photographie de skateboard. Il embrasse l’ère du numérique en 2003. En parallèle, il découvre la musique électronique à Bordeaux, notamment le label Ed Banger et les soirées Toxic au Zoobizarre."
+        },
+        "en": {
+          "title": "Romain Bourven - Photographer",
+          "description": "Romain was born in 1977. As the son of an astronomer, he grew up surrounded by cameras, binoculars, and telescopes, and began practicing observation at a very young age. At age 13, he learned how to develop black-and-white film and got his start in skateboard photography. He embraced the digital era in 2003. At the same time, he discovered electronic music in Bordeaux, particularly the Ed Banger label and the Toxic parties at Zoobizarre."
+        }
+      }
+    },
+    "willy-vainqueur": {
+      "id": "willy-vainqueur",
+      "name": "Willy Vainqueur",
+      "translations": {
+        "fr": {
+          "headline": "Willy Vainqueur - Photographe",
+          "intro": "Enfant du 9.3, Willy Vainqueur est l’un des grands témoins de l’émergence de la culture Hip Hop en France. Après sa formation universitaire aux outils et techniques de communication audiovisuelle, il investit le champ de la photographie documentaire et devient reporter photographe pour la presse locale et nationale.",
+          "bio": [
+            "Son travail s’inscrit alors dans un ancrage particulièrement fort en Seine-Saint-Denis. Il collabore avec les villes d’Aubervilliers, Saint-Denis, Pantin, La Courneuve et Bobigny, documentant au plus près les territoires et leurs habitants.",
+            "Dès les années 1980, il photographie l’émergence du mouvement Hip Hop en Seine-Saint-Denis. Il documente notamment les débuts du Hip Hop à travers des images du premier Battle de Fêtes et Forts, organisé à Aubervilliers en 1985. Il constitue ainsi un important fonds photographique consacré aux cultures urbaines et musicales.",
+            "Tout au long de son parcours, Willy collabore avec la presse musicale et couvre les principaux festivals de musique. Ses images sont publiées dans des titres de référence parmi lesquels Libération, Le Nouvel Observateur, Le Matin de Paris, L’Express, Actuel, L’Humanité, Best, Jazz Magazine, West Africa et Black Magazine.",
+            "Désormais, les photographies de Willy sont présentées dans des expositions majeures consacrées à l’histoire du Hip Hop en France et dans les territoires ultramarins :\n- Red Bull, Point Fort, Aubervilliers 2026\n- Jardins Créoles, Festival Mois Kréyol, Martinique et Guyane 2022\n- Hip Hop 360, Philharmonie de Paris 2021\nParis Londres, Palais de la Porte Dorée, Paris 2019\n- Hip Hop, un âge d’or, MAC, Musée d’Art contemporain de Marseille 2017\n- Les 30 ans du Hip Hop, Mairie de Saint-Denis 2013",
+            "Willy travaille désormais à documenter les transformations urbaines et le travail éphémère des graffeurs devenu de plus en plus pérenne avec la consécration du street art."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Willy Vainqueur - Photographer",
+          "intro": "A native of the 9.3 district, Willy Vainqueur is one of the key figures in the emergence of hip-hop culture in France. After studying audiovisual communication tools and techniques in college, he entered the field of documentary photography and became a photojournalist for local and national media outlets.",
+          "bio": [
+            "His work is thus deeply rooted in Seine-Saint-Denis. He collaborates with the cities of Aubervilliers, Saint-Denis, Pantin, La Courneuve, and Bobigny, documenting these communities and their residents in great detail.",
+            "As early as the 1980s, he began photographing the emergence of the hip-hop movement in Seine-Saint-Denis. In particular, he documented the early days of hip-hop through images of the first “Battle de Fêtes et Forts,” held in Aubervilliers in 1985. In doing so, he has built a significant photographic collection dedicated to urban and musical cultures.",
+            "Throughout his career, Willy has collaborated with the music press and covered major music festivals. His photographs have been published in leading publications, including *Libération*, *Le Nouvel Observateur*, *Le Matin de Paris*, *L’Express*, *Actuel*, *L’Humanité*, *Best*, *Jazz Magazine*, *West Africa *, and *Black Magazine*.",
+            "Willy’s photographs are now featured in major exhibitions dedicated to the history of hip-hop in France and its overseas territories:\n- Red Bull, Point Fort, Aubervilliers 2026\n- Jardins Créoles, Mois Kréyol Festival, Martinique and French Guiana 2022\n- Hip Hop 360, Philharmonie de Paris 2021\nParis Londres, Palais de la Porte Dorée, Paris 2019\n- Hip Hop, a Golden Age, MAC, Marseille Museum of Contemporary Art 2017\n- 30 Years of Hip Hop, Saint-Denis City Hall 2013",
+            "Willy is now working to document urban transformations and the ephemeral work of graffiti artists, which has become increasingly enduring with the recognition of street art."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Willy Vainqueur - Photographe",
+          "description": "Enfant du 9.3, Willy Vainqueur est l’un des grands témoins de l’émergence de la culture Hip Hop en France. Après sa formation universitaire aux outils et techniques de communication audiovisuelle, il investit le champ de la photographie documentaire et devient reporter photographe pour la presse locale et nationale."
+        },
+        "en": {
+          "title": "Willy Vainqueur - Photographer",
+          "description": "A native of the 9.3 district, Willy Vainqueur is one of the key figures in the emergence of hip-hop culture in France. After studying audiovisual communication tools and techniques in college, he entered the field of documentary photography and became a photojournalist for local and national media outlets."
+        }
+      }
+    },
+    "david-dahan": {
+      "id": "david-dahan",
+      "name": "David Dahan",
+      "translations": {
+        "fr": {
+          "headline": "David Dahan - Photographe et tireur",
+          "intro": "Parisien d’origine et avocat de formation, David Dahan se consacre à la photographie depuis 2014. En 2018, il fonde Emulsion Lab, un laboratoire dédié à la photographie argentique, à l’art du tirage et à la transmission de ses savoir-faire.",
+          "bio": [
+            "Son travail photographique s’articule autour de deux passions : l’expérimentation argentique et la musique. Doubles expositions, solarisations et recherches autour de la matière photographique nourrissent une démarche personnelle dans laquelle le processus de création occupe une place centrale.",
+            "Proche des membres du groupe Phoenix, David les accompagne régulièrement en tant que photographe lors de leurs concerts et de leurs apparitions sur les grandes scènes internationales. Il a notamment photographié le groupe aux festivals Coachella et Primavera Sound, ainsi que lors de la cérémonie de clôture des Jeux olympiques de Paris 2024.",
+            "Aujourd’hui, David consacre l’essentiel de son activité à Emulsion Lab, où il exerce en tant que tireur argentique et formateur. Son engagement dans la préservation et la transmission des techniques argentiques témoigne de son attachement profond à la photographie, autant comme récit visuel que comme objet d’art..",
+            "Expositions\n2019 — L’Invisible, Rencontres photographiques du 10e, Paris.\n2018 — Art & Vin, Château Thuerry, Provence.\n2017 — Résonance 10, Rencontres photographiques du 10e, Paris.\n2017 — WIJ Gallery, Paris.\n2017 — Printemps de la photographie, Romorantin-Lanthenay.\n2017 — Entre chien et loup, Centre Jean Verdier, Paris.\n2014 — The Affordable Art Fair, Battersea, Londres."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "David Dahan - Photographer and Printer",
+          "intro": "A native of Paris and a lawyer by training, David Dahan has been devoted to photography since 2014. In 2018, he founded Emulsion Lab, a laboratory dedicated to film photography, the art of printing, and passing on his expertise.",
+          "bio": [
+            "His photographic work revolves around two passions: experimental film photography and music. Double exposures, solarizations, and explorations of photographic materials fuel a personal artistic approach in which the creative process plays a central role.",
+            "Close friends with the members of the band Phoenix, David regularly accompanies them as a photographer during their concerts and appearances on major international stages. In particular, he has photographed the band at the Coachella and Primavera Sound festivals, as well as at the closing ceremony of the 2024 Paris Olympics.",
+            "Today, David devotes most of his time to Emulsion Lab, where he works as a film photographer and instructor. His commitment to preserving and passing on film photography techniques reflects his deep passion for photography, both as a visual narrative and as a work of art.",
+            "Exhibitions\n2019 — L’Invisible, Rencontres photographiques du 10e, Paris.\n2018 — Art & Vin, Château Thuerry, Provence.\n2017 — Résonance 10, Rencontres photographiques du 10e, Paris.\n2017 — WIJ Gallery, Paris.\n2017 — Printemps de la photographie, Romorantin-Lanthenay.\n2017 — Entre chien et loup, Centre Jean Verdier, Paris.\n2014 — The Affordable Art Fair, Battersea, London."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "David Dahan - Photographe et tireur",
+          "description": "Parisien d’origine et avocat de formation, David Dahan se consacre à la photographie depuis 2014. En 2018, il fonde Emulsion Lab, un laboratoire dédié à la photographie argentique, à l’art du tirage et à la transmission de ses savoir-faire."
+        },
+        "en": {
+          "title": "David Dahan - Photographer and Printer",
+          "description": "A native of Paris and a lawyer by training, David Dahan has been devoted to photography since 2014. In 2018, he founded Emulsion Lab, a laboratory dedicated to film photography, the art of printing, and passing on his expertise."
+        }
+      }
+    },
+    "marco-dos-santos": {
+      "id": "marco-dos-santos",
+      "name": "Marco Dos Santos",
+      "translations": {
+        "fr": {
+          "headline": "Marco Dos Santos - Photographe",
+          "intro": "Il faudrait d’abord renoncer à l’idée d’une origine. Rien, dans la naissance parisienne de Marco Dos Santos, ne contenait par avance le photographe. Ce qui apparaît vers sa treizième année, c’est moins une vocation qu’un objet : un Olympus OM-1, offert par une voisine de sa mère. Avec lui s’installe un certain partage du visible, entre ce qui mérite d’être retenu et ce qui peut être laissé au flux des jours. Le quotidien, les proches, la rue : non pas des sujets, mais la première surface où s’exerce un regard qui n’a pas encore de nom.",
+          "bio": [
+            "Puis vient le lieu clos. La MJC, que l’on appellera plus tard « centre d’animation », par un de ces glissements administratifs où se lit toute une histoire des institutions. Là, à dix-sept ans, il entre dans l’économie de la chambre noire : le temps du révélateur, la discipline du tirage noir et blanc, la lumière rouge qui ne montre rien, sinon ce qui se forme. Deux années d’apprentissage, puis le départ du maître, et ce renversement discret où l’élève occupe la place de celui qui enseigne. Il n’y a pas là de mérite à célébrer, mais un déplacement à décrire : le savoir, ici, ne se possède pas, il circule.",
+            "Moins de deux ans d’école de photographie, puis l’assistanat, auprès de photographes de mode et en studio. Ce qu’on y apprend n’est inscrit dans aucun programme : un ordre des corps sur le plateau, une distribution de la lumière, une manière d’être présent sans être vu. Toute une microphysique du regard.",
+            "Mais un regard ne se forme pas seulement dans les lieux qu’il traverse ; il se forme aussi dans ceux dont il hérite. Il y a, pour sa génération, une bibliothèque d’images dont on ne sort pas indemne : la frontalité d’Avedon et la lumière sculptée de Karsh, l’élégance trouble de Helmut Newton et de Guy Bourdin, la géométrie silencieuse de Kertész, l’instant de Cartier-Bresson, l’inquiétude d’Arbus. Puis, plus loin, plus profond, la peinture. Le clair-obscur du Caravage et de Georges de La Tour, la chair tourmentée de Bacon, l’or de Klimt, le tumulte de Delacroix, les visions de Bosch. Et surtout Modigliani, dont les visages étirés traversent, presque à son insu, nombre de ses portraits. On parlerait volontiers d’inconscient collectif. Il serait plus juste de parler d’archive : non pas ce dont on se souvient, mais ce qui, sans qu’on le sache, décide de ce que l’on voit.",
+            "À la fin de 1999 s’ouvre une autre configuration. Photographe musique à plein temps pour le groupe IXO Publishing (Rock Sound, Rolling Stone, Trax, Groove), il se trouve pris dans ce dispositif singulier qu’est la presse musicale, où l’image ne vaut que par sa circulation. Beyoncé, Snoop Dogg, Michael Stipe, Neneh Cherry, Ozzy Osbourne, Herbie Hancock ; David Lynch, Sofia Coppola, Dennis Hopper, Jane Campion, Michael Haneke. Ce n’est pas une galerie de célébrités, mais la série des visages qu’une époque se donnait à voir. En 2004, la crise du disque met fin à ce régime, et l’on sait que les régimes de visibilité ne meurent jamais seuls.",
+            "De 2005 à 2008, le Paris-Paris. Directeur artistique d’un petit club que l’on rangera plus tard sous le nom d’ère « bloghouse », il photographie la nuit presque chaque soir, encadre résidents et artistes. Ce lieu fut moins un établissement qu’un seuil : entre deux âges de la nuit parisienne, entre ceux qui comptaient déjà et ceux qui allaient compter. Trente-trois mois, une durée brève, qu’un livre en préparation entend restituer par les textes, les témoignages et la masse des images. La nuit, il l’a aussi pratiquée depuis les platines, comme résident de nombreux petits clubs parisiens.",
+            "Depuis le début des années 2000, il travaille, en photographie comme en vidéo, avec presque tous les labels indépendants parisiens : InFiné, Ed Banger, Record Makers, Kwaidan, Tiger Sushi, d’autres encore. Portraits de Justice, Gesaffelstein, Kavinsky, DJ Mehdi, Sébastien Tellier ; clips pour Rone, Yan Wagner, Cosmo Vitelli, Calypso Valois, Léonie Pernet, La Mverte, Apollone. En 2016, la direction artistique de Versions Revisitées, consacrée à Alain Chamfort chez [PIAS], prolonge ce travail : choisir des artistes, leur distribuer des morceaux, c’est encore organiser un espace où des oeuvres se répondent.",
+            "Reste ce qui n’a jamais cessé : photographier ce qui l’entoure. Ce travail personnel cherche aujourd’hui moins à documenter qu’à produire des correspondances, et laisse à chacun le soin d’y lire sa propre histoire.",
+            "On voudrait, au terme, dire qui il est. Peut-être faudrait-il plutôt dire, à la manière d’une archéologie, ce qui l’a rendu possible : un boîtier, une chambre noire, des pages de magazines, un club, des nuits. Photographe, réalisateur, directeur artistique, DJ à ses heures : non pas plusieurs identités, mais les états successifs d’un même regard."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Marco Dos Santos - Photographer",
+          "intro": "First, we must let go of the idea of an origin. Nothing about Marco Dos Santos’s upbringing in Paris foreshadowed his future as a photographer. What emerged around the time he was thirteen was less a calling than an object: an Olympus OM-1, a gift from one of his mother’s neighbors. With it came a certain way of sorting the visible—distinguishing between what deserves to be remembered and what can be left to the flow of time. Everyday life, loved ones, the street: not subjects, but the first canvas upon which a gaze—one that has not yet been named—began to take shape.",
+          "bio": [
+            "Then came the enclosed space. The MJC, which would later be called a “community activity center”—one of those administrative shifts that reveal the entire history of institutions. There, at seventeen, he entered the world of the darkroom: the timing of the developer, the discipline of black-and-white printing, the red light that reveals nothing except what is taking shape. Two years of apprenticeship, then the master’s departure, and that quiet reversal in which the student takes the place of the teacher. There is no merit to celebrate here, but a shift to describe: knowledge, here, is not something one possesses; it circulates.",
+            "Less than two years of photography school, followed by an apprenticeship with fashion and studio photographers. What you learn there isn’t part of any curriculum: the arrangement of bodies on set, the distribution of light, a way of being present without being seen. A whole microphysics of the gaze.",
+            "But a visual style isn’t shaped solely by the places it passes through; it’s also shaped by the places from which it draws inspiration. For his generation, there is a library of images from which one cannot emerge unscathed: Avedon’s frontal compositions and Karsh’s sculpted light, the unsettling elegance of Helmut Newton and Guy Bourdin, Kertész’s silent geometry, Cartier-Bresson’s decisive moment, Arbus’s unease. Then, further on, deeper still, painting. The chiaroscuro of Caravaggio and Georges de La Tour, the tormented flesh of Bacon, the gold of Klimt, the tumult of Delacroix, the visions of Bosch. And above all, Modigliani, whose elongated faces appear, almost without his knowing it, in many of his portraits. One might readily speak of the collective unconscious. It would be more accurate to speak of an archive: not what we remember, but what, without our knowing it, determines what we see.",
+            "At the end of 1999, a new chapter began. As a full-time music photographer for the IXO Publishing group (Rock Sound, Rolling Stone, Trax, Groove), he found himself caught up in the unique world of the music press, where an image is valued only for its circulation. Beyoncé, Snoop Dogg, Michael Stipe, Neneh Cherry, Ozzy Osbourne, Herbie Hancock; David Lynch, Sofia Coppola, Dennis Hopper, Jane Campion, Michael Haneke. This is not a gallery of celebrities, but a series of faces through which an era presented itself to the world. In 2004, the crisis in the music industry brought this regime to an end—and we know that regimes of visibility never die alone.",
+            "From 2005 to 2008, the Paris-Paris. As artistic director of a small club that would later be categorized under the “bloghouse” era, he photographed the nightlife almost every evening and mentored resident DJs and artists. This place was less an establishment than a threshold: between two eras of Parisian nightlife, between those who were already making their mark and those who were about to. Thirty-three months—a brief span—that a book currently in the works aims to capture through texts, testimonials, and a wealth of images. He also experienced the nightlife from behind the turntables, as a resident DJ at numerous small Parisian clubs.",
+            "Since the early 2000s, he has worked—in both photography and video—with nearly all of Paris’s independent labels: InFiné, Ed Banger, Record Makers, Kwaidan, Tiger Sushi, and others. Portraits of Justice, Gesaffelstein, Kavinsky, DJ Mehdi, Sébastien Tellier; music videos for Rone, Yan Wagner, Cosmo Vitelli, Calypso Valois, Léonie Pernet, La Mverte, and Apollone. In 2016, his role as artistic director of *Versions Revisitées*, a project dedicated to Alain Chamfort at [PIAS], built on this work: selecting artists and assigning them tracks is, in part, about creating a space where works engage with one another.",
+            "What remains is what has never ceased: photographing his surroundings. Today, this personal work seeks less to document than to create connections, leaving it up to each viewer to find their own story within it.",
+            "Ultimately, we’d like to say who he is. Perhaps we should instead describe—in the spirit of archaeology—what made him possible: a camera body, a darkroom, magazine pages, a club, nights out. Photographer, filmmaker, artistic director, part-time DJ: not multiple identities, but successive states of the same perspective."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Marco Dos Santos - Photographe",
+          "description": "Il faudrait d’abord renoncer à l’idée d’une origine. Rien, dans la naissance parisienne de Marco Dos Santos, ne contenait par avance le photographe. Ce qui apparaît vers sa treizième année, c’est moins une vocation qu’un objet : un Olympus OM-1, offert par une voisine de sa mère. Avec lui s’installe un certain partage du visible, entre ce qui mérite d’être retenu et ce qui peut être laissé au flux des jours. Le quotidien, les proches, la rue : non pas des sujets, mais la première surface où…"
+        },
+        "en": {
+          "title": "Marco Dos Santos - Photographer",
+          "description": "First, we must let go of the idea of an origin. Nothing about Marco Dos Santos’s upbringing in Paris foreshadowed his future as a photographer. What emerged around the time he was thirteen was less a calling than an object: an Olympus OM-1, a gift from one of his mother’s neighbors. With it came a certain way of sorting the visible—distinguishing between what deserves to be remembered and what can be left to the flow of time. Everyday life, loved ones, the street: not subjects, but the first…"
+        }
+      }
+    },
+    "foc-kan": {
+      "id": "foc-kan",
+      "name": "Foc Kan",
+      "translations": {
+        "fr": {
+          "headline": "Foc Kan Photographe",
+          "intro": "Né en 1949, Foc Kan débute la photographie en 1981 armé du legendaire Polaroid SX-70. Photographe de la nuit il deviendra le témoin privilégié de l'effervescence culturelle parisienne depuis le debut années 1980. Il documente alors une époque où musique, mode, art et vie mondaine se rencontrent dans les clubs les plus emblématiques et branchés de la capitale.",
+          "bio": [
+            "Du Palace aux Bains-Douches, son objectif a croisé celui des grandes figures de la pop culture : David Bowie, Mick Jagger, Iggy Pop, Grace Jones, Andy Warhol, Keith Haring, Karl Lagerfeld, Yves Saint Laurent, Jean-Paul Gaultier, Catherine Deneuve, mais aussi les mannequins Claudia Schiffer, Naomi Campbell ou Carla Bruni. La liste est infinie.",
+            "Photographe de l’instant, Foc Kan shoote sans mise en scene, au flash brut et frontal. Il saisit les personnalités dans l'ambiance des soirées, les rencontres improvisées, les attitudes spontanées et les instants de liberté qui font l'identité de ces nuits. Son travail constitue une véritable chronique visuelle de la vie artistique et mondaine parisienne.",
+            "Ses photographies sont publiées dans plusieurs magazines et titres de presse, notamment Actuel, Paris Magazine, PLEASE! Magazine, L'Œil de la Photographie, Figaroscope, Technikart ou les pages Nuit de Voici. En 1990, il présente sa première exposition à la Closerie des Lilas. Il expose ensuite à plusieurs reprises à la Fnac avec le projet Paris Nights, ainsi qu'à Moscou et en Allemagne. En 2019, son exposition consacrée aux Bains-Douches est présentée à Toulouse.",
+            "Des nuits flamboyantes du Palace et des Bains-Douches à l'émergence de la culture électronique des années 1990, son travail traverse les époques et restitue l'évolution des scènes artistiques et musicales parisiennes.",
+            "Il constitue aujourd'hui une mémoire photographique précieuse d'un Paris créatif, cosmopolite et libre, dont les nuits ont largement contribué au rayonnement culturel international de la capitale.",
+            "En 2025, il publie aux Éditions Florentin 80's Paris Nights – Top Models & Divas, un ouvrage photographique préfacé par Frédéric Beigbeder. À travers plus de 250 photographies, ce livre revisite une époque où mode, musique, art et vie nocturne entretenaient des liens étroits."
+          ],
+          "portraitAlt": ""
+        },
+        "en": {
+          "headline": "Foc Kan, Photographer",
+          "intro": "Born in 1949, Foc Kan began his career in photography in 1981, armed with the legendary Polaroid SX-70. As a nightlife photographer, he became a privileged witness to Paris’s cultural vibrancy from the early 1980s onward. He documented an era when music, fashion, art, and high society converged in the capital’s most iconic and trendy clubs.",
+          "bio": [
+            "From the Palace to the Bains-Douches, his path crossed with that of some of pop culture’s greatest icons: David Bowie, Mick Jagger, Iggy Pop, Grace Jones, Andy Warhol, Keith Haring, Karl Lagerfeld, Yves Saint Laurent, Jean-Paul Gaultier, Catherine Deneuve, as well as models Claudia Schiffer, Naomi Campbell, and Carla Bruni. The list goes on and on.",
+            "A photographer of the moment, Foc Kan shoots without staging, using a raw, head-on flash. He captures personalities within the atmosphere of the parties, impromptu encounters, spontaneous gestures, and moments of freedom that define these nights. His work constitutes a true visual chronicle of Parisian artistic and social life.",
+            "His photographs have been published in several magazines and publications, including*Actuel*,*Paris Magazine*,*PLEASE! Magazine*,*L'Œil de la Photographie*,*Figaroscope*, *Technikart*, and the “Nuit” section of*Voici*. In 1990, he held his first exhibition at the Closerie des Lilas. He subsequently exhibited several times at Fnac as part of theParis Nights project, as well as in Moscow and Germany. In 2019, his exhibition dedicated to the Bains-Douches was presented in Toulouse.",
+            "From the dazzling nights at the Palace and the Bains-Douches to the emergence of electronic culture in the 1990s, his work spans the decades and captures the evolution of Paris’s artistic and musical scenes.",
+            "Today, it serves as a precious photographic record of a creative, cosmopolitan, and free Paris, whose nightlife has greatly contributed to the capital’s international cultural influence.",
+            "In 2025, he published*80's Paris Nights – Top Models & Divas* with Éditions Florentin, a photography book with a foreword by Frédéric Beigbeder. Through more than 250 photographs, this book revisits an era when fashion, music, art, and nightlife were closely intertwined."
+          ],
+          "portraitAlt": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Foc Kan Photographe",
+          "description": "Né en 1949, Foc Kan débute la photographie en 1981 armé du legendaire Polaroid SX-70. Photographe de la nuit il deviendra le témoin privilégié de l'effervescence culturelle parisienne depuis le debut années 1980. Il documente alors une époque où musique, mode, art et vie mondaine se rencontrent dans les clubs les plus emblématiques et branchés de la capitale."
+        },
+        "en": {
+          "title": "Foc Kan, Photographer",
+          "description": "Born in 1949, Foc Kan began his career in photography in 1981, armed with the legendary Polaroid SX-70. As a nightlife photographer, he became a privileged witness to Paris’s cultural vibrancy from the early 1980s onward. He documented an era when music, fashion, art, and high society converged in the capital’s most iconic and trendy clubs."
+        }
+      }
+    }
+  },
+  "interviews": {
+    "daft-punk-interview": {
+      "id": "daft-punk-interview",
+      "photographerId": "cyril-villemain",
+      "translations": {
+        "fr": {
+          "title": "Cyril Villemain raconte sa photo :",
+          "quote": "“Comme disent les locaux : à Dijon, il y a eu Bob Marley…et Daft Punk.“",
+          "body": "Salut Cyril, comment te retrouves-tu à prendre des photos à l’An-Fer ce soir de novembre 96?\nJ'avais 23 ans. Je bossais pour le journal Le Bien Public où j'avais monté, avec un copain jeune journaliste, une rubrique sur ce qui se passait le vendredi soir à l’An-Fer en termes de Techno. L’An-Fer était ‘the place to be’ pour les DJs de l'époque. Tout le monde était passé. C'était une scène qui était monstrueuse puisque Laurent Garnier avait été résident. C'était un endroit hyper connu.\n\nQuelle est la vibe dans le club quand les Daft Punk prennent les platines ? A quoi ressemble leur mix ?\nLa soirée s’appelait ‘This is Coda’. Je me souviens qu'il était très tard et je commençais à être un peu éméché quand les Daft ont commencé à mixer. Leur premier maxi était sorti sur Soma, c'était pas encore le carton interplanétaire de Homework. Ils n'étaient pas hyper connus.\n\nLes Daft ont commencé à mixer tard, très très tard. Ils ont dû mettre des morceaux qui tabassaient, parce qu'il est 3 h donc tu ne peux pas faire quelque chose de lent, faut quand même quelque chose qui envoie quoi ! Ils ont balancé des morceaux funk, soul, disco, house. Et à un moment donné, ils ont mis le feu : ils ont joué Rollin’ and Scratchin’ pour voir comment ça prenait. Et ça prend de la folie ! Tout le monde dansait. Rollin’ & Scratchin’ a mis l’An-Fer en feu.\n\nJe pense qu'ils se sont dit : on va jouer Rollin’ and Scratchin’ quand tout le monde est un peu en montée, on va le mettre à 3 h. Tu ne peux pas mettre ce morceau à minuit parce qu’à cette heure-là c'est trop mou, les gens ne sont pas dedans, c'est un club où les gens arrivent à 1 h du matin. Donc, à mon avis, ils se disent : on va le jouer au top du moment où les gens peuvent réceptionner le morceau.\n\nDans quel état d’esprit es-tu quand tu prends ces photos ?\nC’était assez rapide. Ça a dû durer le temps de deux morceaux, je dirais 3 ou 4 minutes. Je fais très peu de photos parce qu’on avait qu’un tout petit article de deux colonnes avec une seule photo.\n\nJ’avais un Nikon F4 avec un flash cobra et un 24 mm. C’était le seul objectif utilisable à l’An-Fer, tellement c’était sombre. Je mettais un flash au plafond, avec une boîte en plastique au bout du flash pour ne pas cramer, parce que la cabine était très noire.\n\nJe connaissais mes réglages par cœur : ouverture à f/2.8, mon film était un Ilford HP5 + 400 ASA poussé à 800, et je mettais un coup de flash indirect avec le diffuseur sur la tête du cobra. J’étais au 1/60ᵉ et il n’y a pas une photo floue, c’est marrant. Ils ne devaient pas beaucoup bouger les Daft, ils devaient être assez statiques. Il y a même du détail en arrière-plan : on arrive à voir la cabine du DJ qui était peinte en noir, sans lumière, c’est assez hallucinant.\n\nJ’avais chargé un film de 24 poses et j’en ai fait la moitié. La première photo s’est déclenchée alors qu’elle n’aurait pas dû, j’avais dû tendre le film à peine amorcé. On a donc une photo “zéro” qui n’aurait jamais dû exister.\n\nGuy-Man est venu de derrière avec sa galette peut-être parce qu'il voyait qu'il y avait des photos qui étaient prises ? Sur la photo 1, il met une galette, il la change sur la 9. D'ailleurs, on voit qu'il met un white label. Après, il y a une photo où il est tout seul. Puis Thomas est tout seul de nouveau. Sur la 9, Guy-Man revient…hum…je n'ai pas de souvenirs hypers clairs de ça. Je suis dans une espèce de brouillard, je pense que j'avais un peu picolé. Mais le but, c'était d'essayer que ce soit nickel tout de suite, quoi. Et ça tient, elles sont droites !\n\nRacontes-nous la discussion mémorable que tu as eu avec Pedro Winter, le manager des Daft, dans les backstages ?\nQuand j'ai fini, je vais pour retourner dans la cabine DJ derrière, pour voir le rédacteur et un autre journaliste. Et il y a un mec qui arrive, que je ne connais pas du tout, et qui me dit : « Écoute, je vois que t’as fait des photos, c’est pour quoi ? »\n\n- Je lui dis : « Je travaille pour la presse quotidienne régionale. C’est pour un article sur les Daft Punk, ces deux mecs-là. »\n- Il me répond : « Écoute, je suis leur nouveau manager. Tu ne peux pas publier les photos, parce que dans quelques jours, on ne verra plus leur visage. Donc j’aimerais que les photos ne soient pas publiées. »\nLà tout le monde se regarde en disant : un manager pour des DJs, c'est un peu bizarre ? Il y avait des mecs qui bookaient les DJ, mais pas de mecs qui manageaient des DJs.\n\nJe l’ai un peu pris de haut en disant : «Écoute mon gars, je bosse à la pige donc si je ne publie pas les photos, je ne suis pas payé. » On a bu un coup. La photo est parue deux ou trois jours plus tard dans le journal, et c’était la dernière photo publiée de Daft Punk sans casque.\n\nSelon toi, qu’est-ce qui fait la magie de cette image ?\nJ’en ai reparlé avec le rédacteur qui avait fait le sujet. Il se rappelle que quand ils ont joué Rollin’ & Scratchin’, ça a mis le feu total à l’An-Fer. Et quand tu vois ce qu’a fait Rollin’ & Scratchin’ l’année d’après dans les bacs : ça a été PLANÉTAIRE. Et Thomas et Guy-Manuel…personne ne savait à quoi ils ressemblaient. Pour ça, cette photo est devenue assez iconique.\n\nUn autre rédacteur qui était là, et qui est aujourd’hui rédacteur en chef d’une radio, a montré la photo à ses staffs, qui sont des Gen Z. Les mecs le regardaient en disant : « Mais c’est pas possible, tu as été à côté de Daft Punk sans casque ! » Lui avait l’impression qu’il parlait d’une photo des Beatles à Abbey Road. Il y avait un truc iconique pour eux, parce que Daft Punk, c’est quand même énorme.\n\nIl y a aussi un journaliste qui est derrière, sur la photo 1, il doit être en train regarder une des galettes que les Daft ont jouées, pour voir un peu les disques qu’ils passaient. D’autres mecs sont derrière, et eux aussi tapent dans le flight case pour voir les disques qu'ils jouent. Les mecs qui squattent la cabine du DJ quoi. Six mois plus tard, c'était devenu impossible, c'était fini ça ! Il y a presque un côté “province“ dans cette photo.\n\nIls ont un look super commun, personne peut imaginer à ce moment-là que les Daft vont faire un carton planétaire. Impossible à dire. Et quand tu vois ce qu’ils sont devenus… c’est juste hallucinant. C'est la dernière fois qu'on voit les Daft en public sans casque. Comme disent les locaux, “À Dijon, il y a eu Bob Marley…et Daft Punk.“"
+        },
+        "en": {
+          "title": "Cyril Villemain describes his photo:",
+          "quote": "“As the locals say: In Dijon, there was Bob Marley…and Daft Punk.”",
+          "body": "Hi Cyril, how did you end up taking photos at the An-Fer on that November night in ’96?\nI was 23. I was working for the newspaper Le Bien Public, where I’d set up—along with a young journalist friend—a column about what was happening on Friday nights at An-Fer in terms of techno. An-Fer was “the place to be” for DJs back then. Everyone had played there. It was a massive scene—Laurent Garnier had even been a resident DJ there. It was a super-famous spot.\n\nWhat’s the vibe like in the club when Daft Punk take over the turntables? What’s their set like?\nThe party was called “This is Coda.” I remember it was very late and I was starting to get a little tipsy when Daft Punk started mixing. Their first EP had come out on Soma; it wasn’t yet the global smash hit that *Homework* would become. They weren’t super well-known yet.\n\nThe Daft started DJing late—really, really late. They had to play some killer tracks, because it was 3 a.m., so you can’t play anything slow; you need something that really gets the party going! They dropped funk, soul, disco, and house tracks. And at one point, they really got the crowd going: they played “Rollin’ and Scratchin’” to see how it would go over. And it went over like a house on fire! Everyone was dancing. “Rollin’ & Scratchin’” set the An-Fer on fire.\n\nI think they figured: we’ll play “Rollin’ and Scratchin’” when everyone’s really getting into it; we’ll put it on at 3 a.m. You can’t play that track at midnight because at that hour it’s too slow—people aren’t into it yet. It’s a club where people don’t start showing up until 1 a.m. So, in my opinion, they’re thinking: “We’ll play it right when the crowd is ready to take the track.”\n\nWhat’s your mindset when you take these photos?\nIt went pretty quickly. It must have lasted about two songs—I’d say 3 or 4 minutes. I took very few photos because we only had a tiny two-column article with a single photo.\n\nI had a Nikon F4 with a cobra flash and a 24mm lens. It was the only lens I could use at An-Fer—it was that dark. I set up a flash on the ceiling, with a plastic box attached to the end of the flash to prevent overexposure, because the booth was pitch black.\n\nI knew my settings by heart: aperture at f/2.8, I was using Ilford HP5+ 400 ISO pushed to 800, and I used a bit of indirect flash with the diffuser on the cobra head. I was shooting at 1/60th of a second, and not a single photo is blurry—it’s funny. The Dafts probably didn’t move much; they must have been pretty static. There’s even detail in the background: you can see the DJ booth, which was painted black, without any light—it’s pretty mind-blowing.\n\nI had loaded a 24-exposure roll of film and used up half of it. The first photo was taken when it shouldn’t have been; I must have pulled the film out before it had even started. So now we have a “zero” photo that should never have existed.\n\nGuy-Man came up from behind with his record—maybe because he saw that photos were being taken? In photo 1, he puts on a record, then switches it out in photo 9. In fact, you can see him putting on a white label. Then there’s a photo where he’s all alone. Then Thomas is alone again. In photo 9, Guy-Man comes back… um… I don’t have a super clear memory of that. I’m in a bit of a fog; I think I’d had a few drinks. But the goal was to try to get it perfect right away, you know. And it holds up—they’re straight!\n\nTell us about that memorable conversation you had with Pedro Winter, the Daft Punk manager, backstage.\nWhen I was done, I went back to the DJ booth to meet with the editor and another reporter. Then this guy I didn’t know at all walked up to me and said, “Hey, I see you took some photos—what were they for?”\n\n- I tell him, “I work for the regional daily newspaper. It’s for an article on Daft Punk, those two guys.”\n- He replies, “Listen, I’m their new manager. You can’t publish the photos, because in a few days, we won’t be seeing their faces anymore. So I’d like the photos not to be published.” ”\nThen everyone looked at each other, thinking: a manager for DJs? That’s a bit weird, isn’t it? There were guys who booked DJs, but no one who managed them.\n\nI was a bit condescending when I said, “Listen, man, I’m a freelancer, so if I don’t get the photos published, I don’t get paid.” We had a drink. The photo appeared in the newspaper two or three days later, and it was the last photo ever published of Daft Punk without their helmets.\n\nIn your opinion, what makes this picture so magical?\nI talked about it again with the writer who covered the story. He remembers that when they played “Rollin’ & Scratchin’,” it totally set the An-Fer on fire. And when you see what “Rollin’ & Scratchin’” did the following year on the charts—it was A HUGE HIT. And Thomas and Guy-Manuel… no one knew what they looked like. That’s why this photo has become pretty iconic.\n\nAnother editor who was there—and who is now the editor-in-chief of a radio station—showed the photo to his staff, who are Gen Zers. The guys looked at it and said, “No way, you were standing right next to Daft Punk without a helmet!” It felt to him like he was talking about a photo of the Beatles on Abbey Road. It was iconic to them, because Daft Punk is huge, after all.\n\nThere’s also a journalist standing in the back in Photo 1; he must be checking out one of the records the Daft were playing, just to get a look at the tracks they were spinning. There are other guys in the back, and they’re also tapping on the flight case to see what records they’re playing. You know, the guys hanging out in the DJ booth. Six months later, it had become impossible—that was over! There’s almost a “small-town” to this photo.\n\nThey look totally ordinary; no one could have imagined back then that Daft Punk would go on to become a global sensation. You just couldn’t tell. And when you see what they’ve become… it’s just mind-blowing. This is the last time we see Daft Punk in public without their helmets. As the locals say, “In Dijon, there was Bob Marley…and Daft Punk.”"
+        }
+      },
+      "audioUrl": "https://soundcloud.com/cutoff-gallery/daft-punk-dj-set-1996-by-cyril"
+    },
+    "kendrick-lamar-interview": {
+      "id": "kendrick-lamar-interview",
+      "photographerId": "denis-rouvre",
+      "translations": {
+        "fr": {
+          "title": "Denis Rouvre raconte sa photo…",
+          "quote": "''150 mecs, des joints, du champagne...et Kendrick Lamar. Il fallait que je trouve ma place.''",
+          "body": "24 heures à Los Angeles avec Kendrick Lamar, ses potes qui défilent, les joints qui tournent…ça paraît fou ! Comment cette image est-elle née ?\nC’était un mercredi. J’étais à Nice, où je réalisais un portfolio sur le Front national pour le New York Times Magazine. Mon téléphone a sonné et j’ai tout de suite reconnu l’indicatif des États-Unis. Les appels des États-Unis m’angoissent toujours un peu : je ne suis pas très à l’aise en anglais, surtout pour comprendre ce qu’on me dit.\n\nJ’ai quand même décroché. Une personne m’a parlé d’un projet de pochette de disque pour Kendrick Lamar. Comme j’étais en plein travail, je lui ai demandé de m’envoyer un message. J’ai raccroché, regardé mon assistant Valentin et je lui ai dit : « Tu connais Kendrick Lamar ? » L’histoire a commencé comme ça.\n\nIls voulaient faire la photo dans les quinze jours. Mais j’étais pris toute la semaine suivante, et très vite, le seul créneau possible s’est imposé : le samedi qui suivait, trois jours plus tard. Il fallait monter toute la production en un temps record. Pour être honnête, je n’étais même pas convaincu que cette commande était réelle. Il était donc hors de question pour moi d’avancer un centime. J’avais à l’époque un agent à New York, Douglas, avec qui je n’avais encore jamais travaillé. Je lui ai demandé de monter la production dans ce délai. Et le samedi, Valentin et moi étions dans l’avion.\n\nTu savais à l’avance quelle image tu voulais faire, ou tout s’est-il joué sur place ?\nDans nos échanges entre Paris et Los Angeles, nous nous étions entendus sur un travail très sobre, sur fond noir. Mais pendant les douze heures de vol, la direction artistique avait changé : ils étaient partis sur une image avec la Maison-Blanche en arrière-plan. Ça m’a un peu mis en colère, parce que je n’ai pas l’habitude de travailler avec ce genre de montage.\n\nOn est arrivés vers 18 heures, heure de Los Angeles. Avec le voyage et le décalage horaire, j’étais déboussolé, et il fallait enchaîner directement avec le shooting. Contrairement à ce qu’on pourrait imaginer, ce n’était pas à Compton, mais dans un quartier chic de Los Angeles. Un studio photo immense, qui me faisait un peu penser au Guggenheim : une sculpture gigantesque à l’entrée et des racks entiers d’éclairage Profoto.\n\nCette photo dégage une énergie de dingue où tout déborde : les corps, les sourires, les dollars, l’euphorie, le champagne. Comment as-tu réussi à gérer ce crew ?\nÀ l’intérieur, le son était à fond. Une odeur de skunk très puissante, des bouteilles de vodka partout et quelque 150 personnes présentes pour le shooting. Sur le moment, je n’étais pas franchement à mon aise. Nous étions trois Blancs dans le studio : Valentin, moi et Douglas, que je rencontrais pour la première fois. Je ne sentais pas d’animosité, mais pas non plus de sympathie particulière à mon égard. Il fallait que je trouve ma place.\n\nHabituellement, j’aurais fait couper le son et repris les choses en main, histoire de faire comprendre qui dirigeait la séance. L’idée m’a brièvement traversé l’esprit. Mais là, j’ai choisi de faire avec le son, et surtout de faire avec eux.\n\nMalgré le changement de direction artistique, j’essayais de faire la photo que j’avais en tête. Je voulais Kendrick face à moi, le regard dans l’objectif, puissant, au centre du groupe. Je voulais qu’il soit cette énergie qui fédère les autres. Mais j’ai tout de suite senti que lui ne cherchait pas à prendre toute la lumière. Il voulait surtout rendre hommage à ses potes, mettre sa team en valeur, quitte à s’effacer un peu. Il fallait composer avec ces deux envies.\n\nIl y avait de faux billets, de fausses bouteilles de champagne, mais les joints, eux, étaient tous vrais. Ils avaient aussi besoin de quelqu’un pour incarner le juge de la Cour suprême. C’est donc Douglas qui s’est retrouvé allongé au sol, piétiné par le groupe.\n\nEt j’ai shooté. J’ai essayé de canaliser un peu ce bordel, sans vraiment contrôler grand-chose. Il fallait composer avec ce qui se passait devant moi et, surtout, faire des images. J’ai beaucoup crié. Je pense que personne ne comprenait ce que je disais, mais en même temps, ça fonctionnait.\n\nAu moment précis où tu déclenches ton appareil, qu’elle est l'ambiance ?\nMes souvenirs sont assez vagues. C’était un moment d’énergie, de confusion aussi, et de magie. Tout le monde était là pour faire la pochette de Kendrick Lamar, et chacun jouait son propre rôle. Je ne connaissais ni sa musique ni son univers, et en quelques heures, je m’étais retrouvé plongé dans tout ça.\n\nQuelques heures plus tard, tout le monde est parti. J’ai demandé un peu d’herbe à un gars qui était encore là, pour fumer un joint et me détendre. C’est exactement le contraire qui s’est passé : je n’ai même pas réussi à dormir deux heures.\n\nLe lendemain, on reprenait l’avion à midi. Douze heures plus tard, on était à Paris. Aujourd’hui encore, j’ai l’impression d’avoir rêvé ce shooting.\n\nAvec le recul, qu’est-ce qui te frappe aujourd’hui dans cette photo ?\nJe n’imaginais pas ce que cet album allait devenir. Avec le recul, je crois que le succès du disque et les Grammy Awards ont aussi changé le regard porté sur cette photo. Elle est devenue indissociable de la musique qu’elle accompagne. C’est aussi ce qui lui a donné sa force."
+        },
+        "en": {
+          "title": "Denis Rouvre talks about his photo…",
+          "quote": "\"150 guys, joints, champagne...and Kendrick Lamar. I had to find my place.\"",
+          "body": "24 hours in Los Angeles with Kendrick Lamar, his friends coming and going, joints being passed around… it sounds crazy! How did this story come about?\nIt was a Wednesday. I was in Nice, working on a photo essay about the National Front for The New York Times Magazine. My phone rang, and I immediately recognized the U.S. area code. Calls from the U.S. always make me a little anxious: I’m not very comfortable speaking English, especially when it comes to understanding what people are saying to me.\n\nI ended up answering the call anyway. Someone told me about a record cover project for Kendrick Lamar. Since I was in the middle of working, I asked him to send me a message. I hung up, looked at my assistant Valentin, and said, “Do you know Kendrick Lamar?” That’s how the whole thing started.\n\nThey wanted to take the photo within two weeks. But I was booked solid for the entire following week, and very quickly, the only possible slot became clear: the following Saturday, three days later. We had to put the whole production together in record time. To be honest, I wasn’t even convinced that this commission was real. So there was no way I was going to put up a single cent. At the time, I had an agent in New York, Douglas, whom I’d never worked with before. I asked him to put the shoot together within that timeframe. And on Saturday, Valentin and I were on the plane.\n\nDid you know in advance what kind of image you wanted to create, or did it all come together on the spot?\nIn our back-and-forth between Paris and Los Angeles, we’d agreed on a very understated look with a black background. But during the twelve-hour flight, the artistic direction had changed: they’d gone with a shot featuring the White House in the background. That made me a little angry, because I’m not used to working with that kind of setup.\n\nWe arrived around 6 p.m. Los Angeles time. Between the trip and the jet lag, I was feeling a bit disoriented, and we had to jump right into the photo shoot. Contrary to what you might think, it wasn’t in Compton, but in an upscale neighborhood in Los Angeles. It was a massive photo studio that reminded me a bit of the Guggenheim: a gigantic sculpture at the entrance and entire racks of Profoto lighting equipment.\n\nThis photo radiates an insane energy where everything is overflowing: bodies, smiles, dollars, euphoria, champagne. How did you manage to handle this crew?\nInside, the music was blasting. There was a very strong smell of skunk, vodka bottles everywhere, and about 150 people there for the shoot. At the time, I wasn’t exactly at ease. There were three white guys in the studio: Valentin, me, and Douglas, whom I was meeting for the first time. I didn’t sense any animosity, but I didn’t feel any particular warmth toward me either. I had to find my place.\n\nNormally, I would have cut off the sound and taken control of the situation, just to make it clear who was running the session. The thought briefly crossed my mind. But in this case, I chose to go along with the sound—and, above all, to go along with them.\n\nDespite the change in artistic direction, I was trying to take the photo I had in mind. I wanted Kendrick facing me, looking straight into the camera, powerful, at the center of the group. I wanted him to be the energy that brought the others together. But I immediately sensed that he wasn’t trying to steal the spotlight. Above all, he wanted to pay tribute to his friends, to showcase his team, even if it meant stepping back a little. I had to balance these two desires.\n\nThere were counterfeit bills and fake bottles of champagne, but the joints were all real. They also needed someone to play the role of the Supreme Court justice. So it was Douglas who ended up lying on the floor, trampled by the group.\n\nAnd I started shooting. I tried to bring some order to the chaos, without really having much control over anything. I had to deal with whatever was happening in front of me and, above all, get the shots. I yelled a lot. I don’t think anyone understood what I was saying, but at the same time, it worked.\n\nAt the exact moment you press the shutter button, what’s the atmosphere like?\nMy memories are pretty vague. It was a moment of energy, confusion too, and magic. Everyone was there to shoot the cover for Kendrick Lamar, and everyone was playing their own part. I didn’t know his music or his world, and within a few hours, I found myself immersed in it all.\n\nA few hours later, everyone had left. I asked a guy who was still there for some weed so I could smoke a joint and relax. The exact opposite happened: I couldn't even sleep for two hours.\n\nThe next day, we caught our flight at noon. Twelve hours later, we were in Paris. Even today, it still feels like that photo shoot was a dream.\n\nLooking back, what strikes you most about this photo today?\nI never imagined what this album would become. Looking back, I think the album’s success and the Grammy Awards also changed the way people view this photo. It has become inseparable from the music it accompanies. That’s also what gave it its power."
+        }
+      }
+    },
+    "mehdi-and-friends-interview": {
+      "id": "mehdi-and-friends-interview",
+      "photographerId": "romain-bourven",
+      "translations": {
+        "fr": {
+          "title": "Romain Bourven raconte sa photo:",
+          "quote": "''Je suis survolté et emporté par l'énergie du moment.''",
+          "body": "Salut Romain, quel est ton ressenti au moment où tu prends cette photo ?\nIl m’est très difficile de le dire avec certitude, mais de toute évidence, je suis survolté et emporté par l’énergie du moment.\n\nRaconte-nous l’ambiance derrière les platines : quelle est l’attitude du crew Ed Banger — leur énergie, leur regard ?\nCe soir-là, l’ambiance est électrique. C’est l’anniversaire du Social Club. On est sur un joyeux bordel : les DJs se succèdent aux platines, tout est spontané, les styles se mélangent. La musique prend le dessus sur la célébrité des uns et des autres, créant ce lien entre tous les gens présents.\n\nTe souviens-tu du morceau qu’ils jouent à ce moment précis de la photo ?\nComme ça, je dirais Rick Ross – B.M.F., mais je ne peux pas en être certain.\n\nQuelle est l’ambiance dans la salle : le public, l’intensité, la vibe… ?\nOn est en « petite config » ce soir-là, c’est-à-dire que seule la première salle est ouverte. L’ambiance est compacte, il y a de nombreux acteurs de la musique présents et beaucoup d’habitués. Tout est spontané : les ingrédients d’une fête réussie sont tous réunis.\n\nDe quelle manière cette ambiance te porte-t-elle au moment où tu prends la photo ?\nComme souvent, ma démarche est totalement relâchée. Je shoote à main levée, sans rien calculer. Je suis à la fois détaché de moi-même et connecté à ce qui m’entoure. Un mélange d’errance et de quête, à l’image de ce que j’ai vécu durant cette période.\n\nSelon toi, qu’est-ce qui fait la magie de cette image ?\nCe n’est pas à moi de dire s’il y a de la magie dans cette photo, mais j’apprécie si les autres le disent. Je peux éventuellement décrire pourquoi elle est intéressante et construire un narratif en la décrivant, mais l’énergie qui s’en dégage sera propre à chacun. C’est essentiel que chacun ait sa propre lecture, son propre ressenti. Ma lecture personnelle ne doit en aucun cas influencer le regard du public.\n\nCe que je note en premier, donc, dans ce cliché, c’est la composition en forme d’étoile à cinq branches qui se dégage autour de Mehdi. Il y a deux pointes basses avec les bras de Mehdi et de Lionel de DSL, la pointe haute avec le visage de Pedro, puis les deux visages de Pone et Lionel. On a là une constellation faite de quatre personnalités toutes très différentes, lorsqu’on les connaît un peu.\n\nPedro fixe le cadre, montre le chemin des étoiles, comme si la magie de cette énergie musicale du moment venait d’un endroit mystérieux.\nPone observe avec une acuité féroce, prêt à tout éclater comme un sportif de haut niveau dont la vie consiste à être prêt tout le temps, partout.\nLionel, doté d’une sensibilité exacerbée, accroché à sa bouteille et à son micro, absorbe l’énergie pour improviser et se laisser emporter par l’exaltation.\nMehdi, enfin, est le lien, le liant, l’interface entre le réel et le magique — la résultante et l’origine — fidèle à ce qu’il a été, est et sera : une étoile.\n\nPas une star au sens « célèbre », bien qu’il le soit, mais au sens d’un individu dont l’accomplissement, en tant qu’être, illumine, inspire et donne un sens à l’existence."
+        },
+        "en": {
+          "title": "Romain Bourven describes his photo:",
+          "quote": "\"I'm pumped up and swept away by the energy of the moment.\"",
+          "body": "Hi Romain, how did you feel when you took this photo?\nIt’s really hard for me to say for sure, but obviously, I’m pumped up and swept away by the energy of the moment.\n\nTell us about the vibe behind the turntables: what’s the Ed Banger crew’s attitude—their energy, their vibe?\nThat night, the atmosphere was electric. It was the Social Club’s anniversary. It was a joyful chaos: DJs took turns at the turntables, everything was spontaneous, and styles blended together. The music takes precedence over anyone’s fame, creating a bond between everyone in the room.\n\nDo you remember the song they're playing at that exact moment in the photo?\nOff the top of my head, I’d say Rick Ross – “B.M.F.,” but I can’t be sure.\n\nWhat’s the atmosphere like in the venue: the crowd, the energy, the vibe…?\nWe’re doing a “small setup” that night, meaning only the first room is open. The atmosphere is intimate; there are lots of people from the music scene in attendance, along with plenty of regulars. Everything feels spontaneous: all the ingredients for a great party are right there.\n\nHow does this atmosphere influence you when you take the photo?\nAs is often the case, my approach is completely relaxed. I shoot off-the-cuff, without overthinking anything. I’m both detached from myself and connected to my surroundings. It’s a mix of wandering and searching—just like what I experienced during that time.\n\nIn your opinion, what makes this image so magical?\nIt’s not up to me to say whether there’s magic in this photo, but I appreciate it when others say there is. I can perhaps describe why it’s interesting and build a narrative around it, but the energy it radiates will be unique to each person. It’s essential that everyone has their own interpretation, their own feelings about it. My personal interpretation should in no way influence the audience’s perspective.\n\nSo, the first thing I notice in this shot is the five-pointed star-shaped composition that forms around Mehdi. There are two lower points—Mehdi’s and Lionel de DSL’s arms—the upper point is Pedro’s face, and then there are the faces of Pone and Lionel. Here we have a constellation made up of four personalities who are all very different once you get to know them a little.\n\nPedro sets the stage, pointing the way to the stars, as if the magic of this musical energy in the moment were coming from some mysterious place.\nPone watches with fierce intensity, ready to explode at any moment like a top-level athlete whose life consists of being ready all the time, everywhere.\nLionel, endowed with heightened sensitivity, clinging to his bottle and his mic, absorbs the energy to improvise and let himself be carried away by the excitement.\nMehdi, finally, is the link, the connector, the interface between the real and the magical—the result and the origin—faithful to what he has been, is, and will be: a star.\n\nNot a star in the sense of being “famous”—though he certainly is—but in the sense of an individual whose very existence illuminates, inspires, and gives meaning to life."
+        }
+      }
+    },
+    "daft-punk-untitled-interview": {
+      "id": "daft-punk-untitled-interview",
+      "photographerId": "cyril-villemain",
+      "translations": {
+        "fr": {
+          "title": "Cyril Villemain raconte sa photo…",
+          "quote": "''C'est la dernière fois qu'on voit les Daft en public sans casque.''",
+          "body": "Salut Cyril, comment te retrouves-tu à prendre des photos à l’An-Fer ce soir de novembre 96 ?\nJ'avais 23 ans. Je bossais pour le journal Le Bien Public où j'avais monté, avec un copain jeune journaliste, une rubrique sur ce qui se passait le vendredi soir à l’An-Fer en termes de Techno. L’An-Fer était ‘the place to be’ pour les DJs de l'époque. Tout le monde était passé. C'était une scène qui était monstrueuse puisque Laurent Garnier avait été résident. C'était un endroit hyper connu.\n\nQuelle est la vibe dans le club quand les Daft Punk prennent les platines ? A quoi ressemble leur mix ?\nLa soirée s’appelait ‘This is Coda’. Je me souviens qu'il était très tard et je commençais à être un peu éméché quand les Daft ont commencé à mixer. Leur premier maxi était sorti sur Soma, c'était pas encore le carton interplanétaire de Homework. Ils n'étaient pas hyper connus.\n\nLes Daft ont commencé à mixer tard, très très tard. Ils ont dû mettre des morceaux qui tabassaient, parce qu'il est 3 h donc tu ne peux pas faire quelque chose de lent, faut quand même quelque chose qui envoie quoi ! Ils ont balancé des morceaux funk, soul, disco, house. Et à un moment donné, ils ont mis le feu : ils ont joué Rollin’ and Scratchin’ pour voir comment ça prenait. Et ça prend de la folie ! Tout le monde dansait. Rollin’ & Scratchin’ a mis l’An-Fer en feu.\n\nJe pense qu'ils se sont dit : on va jouer Rollin’ and Scratchin’ quand tout le monde est un peu en montée, on va le mettre à 3 h. Tu ne peux pas mettre ce morceau à minuit parce qu’à cette heure-là c'est trop mou, les gens ne sont pas dedans, c'est un club où les gens arrivent à 1 h du matin. Donc, à mon avis, ils se disent : on va le jouer au top du moment où les gens peuvent réceptionner le morceau.\n\nDans quel état d’esprit es-tu quand tu prends ces photos ?\nC’était assez rapide. Ça a dû durer le temps de deux morceaux, je dirais 3 ou 4 minutes. Je fais très peu de photos parce qu’on avait qu’un tout petit article de deux colonnes avec une seule photo.\n\nJ’avais un Nikon F4 avec un flash cobra et un 24 mm. C’était le seul objectif utilisable à l’An-Fer, tellement c’était sombre. Je mettais un flash au plafond, avec une boîte en plastique au bout du flash pour ne pas cramer, parce que la cabine était très noire.\n\nJe connaissais mes réglages par cœur : ouverture à f/2.8, mon film était un Ilford HP5 + 400 ASA poussé à 800, et je mettais un coup de flash indirect avec le diffuseur sur la tête du cobra. J’étais au 1/60ᵉ et il n’y a pas une photo floue, c’est marrant. Ils ne devaient pas beaucoup bouger les Daft, ils devaient être assez statiques. Il y a même du détail en arrière-plan : on arrive à voir la cabine du DJ qui était peinte en noir, sans lumière, c’est assez hallucinant.\n\nJ’avais chargé un film de 24 poses et j’en ai fait la moitié. La première photo s’est déclenchée alors qu’elle n’aurait pas dû, j’avais dû tendre le film à peine amorcé. On a donc une photo “zéro” qui n’aurait jamais dû exister.\n\nGuy-Man est venu de derrière avec sa galette peut-être parce qu'il voyait qu'il y avait des photos qui étaient prises ? Sur la photo 1, il met une galette, il la change sur la 9. D'ailleurs, on voit qu'il met un white label. Après, il y a une photo où il est tout seul. Puis Thomas est tout seul de nouveau. Sur la 9, Guy-Man revient…hum…je n'ai pas de souvenirs hypers clairs de ça. Je suis dans une espèce de brouillard, je pense que j'avais un peu picolé. Mais le but, c'était d'essayer que ce soit nickel tout de suite, quoi. Et ça tient, elles sont droites !\n\nRacontes-nous la discussion mémorable que tu as eu avec Pedro Winter, le manager des Daft, dans les backstages ?\nQuand j'ai fini, je vais pour retourner dans la cabine DJ derrière, pour voir le rédacteur et un autre journaliste. Et il y a un mec qui arrive, que je ne connais pas du tout, et qui me dit : « Écoute, je vois que t’as fait des photos, c’est pour quoi ? »\n\n- Je lui dis : « Je travaille pour la presse quotidienne régionale. C’est pour un article sur les Daft Punk, ces deux mecs-là. »\n- Il me répond : « Écoute, je suis leur nouveau manager. Tu ne peux pas publier les photos, parce que dans quelques jours, on ne verra plus leur visage. Donc j’aimerais que les photos ne soient pas publiées. »\nLà tout le monde se regarde en disant : un manager pour des DJs, c'est un peu bizarre ? Il y avait des mecs qui bookaient les DJ, mais pas de mecs qui manageaient des DJs.\n\nJe l’ai un peu pris de haut en disant : «Écoute mon gars, je bosse à la pige donc si je ne publie pas les photos, je ne suis pas payé. » On a bu un coup. La photo est parue deux ou trois jours plus tard dans le journal, et c’était la dernière photo publiée de Daft Punk sans casque.\n\nSelon toi, qu’est-ce qui fait la magie de cette image ?\nJ’en ai reparlé avec le rédacteur qui avait fait le sujet. Il se rappelle que quand ils ont joué Rollin’ & Scratchin’, ça a mis le feu total à l’An-Fer. Et quand tu vois ce qu’a fait Rollin’ & Scratchin’ l’année d’après dans les bacs : ça a été PLANÉTAIRE. Et Thomas et Guy-Manuel…personne ne savait à quoi ils ressemblaient. Pour ça, cette photo est devenue assez iconique.\n\nUn autre rédacteur qui était là, et qui est aujourd’hui rédacteur en chef d’une radio, a montré la photo à ses staffs, qui sont des Gen Z. Les mecs le regardaient en disant : « Mais c’est pas possible, tu as été à côté de Daft Punk sans casque ! » Lui avait l’impression qu’il parlait d’une photo des Beatles à Abbey Road. Il y avait un truc iconique pour eux, parce que Daft Punk, c’est quand même énorme.\n\nIl y a aussi un journaliste qui est derrière, sur la photo 1, il doit être en train regarder une des galettes que les Daft ont jouées, pour voir un peu les disques qu’ils passaient. D’autres mecs sont derrière, et eux aussi tapent dans le flight case pour voir les disques qu'ils jouent. Les mecs qui squattent la cabine du DJ quoi !. Six mois plus tard, c'était devenu impossible, c'était fini ça ! Il y a presque un côté “province“ dans cette photo.\n\nIls ont un look super commun, personne peut imaginer à ce moment-là que les Daft vont faire un carton planétaire. Impossible à dire. Et quand tu vois ce qu’ils sont devenus… c’est juste hallucinant. C'est la dernière fois qu'on voit les Daft en public sans casque. Comme disent les locaux, “À Dijon, il y a eu Bob Marley…et Daft Punk.“"
+        },
+        "en": {
+          "title": "Cyril Villemain talks about his photo…",
+          "quote": "\"This is the last time we'll see the Daft in public without helmets.\"",
+          "body": "Hi Cyril, how did you end up taking photos at the An-Fer on that November evening in ’96?\nI was 23. I was working for the newspaper Le Bien Public, where I’d set up—along with a young journalist friend—a column about what was happening on Friday nights at An-Fer in terms of techno. An-Fer was “the place to be” for DJs back then. Everyone had played there. It was a massive scene—Laurent Garnier had even been a resident DJ there. It was a super-famous spot.\n\nWhat’s the vibe like in the club when Daft Punk take over the turntables? What’s their set like?\nThe party was called “This is Coda.” I remember it was very late and I was starting to get a little tipsy when Daft Punk started mixing. Their first EP had come out on Soma; it wasn’t yet the global smash hit that *Homework* would become. They weren’t super well-known yet.\n\nThe Daft started DJing late—really, really late. They had to play some killer tracks, because it was 3 a.m., so you can’t play anything slow; you need something that really gets the party going! They dropped funk, soul, disco, and house tracks. And at one point, they really got the crowd going: they played “Rollin’ and Scratchin’” to see how it would go over. And it went over like a house on fire! Everyone was dancing. “Rollin’ & Scratchin’” set the An-Fer on fire.\n\nI think they figured: we’ll play “Rollin’ and Scratchin’” when everyone’s really getting into it; we’ll put it on at 3 a.m. You can’t play that track at midnight because at that hour it’s too slow—people aren’t into it yet. It’s a club where people don’t start showing up until 1 a.m. So, in my opinion, they’re thinking: “We’ll play it right when the crowd is ready to take the track.”\n\nWhat’s your mindset when you take these photos?\nIt went pretty quickly. It must have lasted about two songs—I’d say 3 or 4 minutes. I took very few photos because we only had a tiny two-column article with a single photo.\n\nI had a Nikon F4 with a cobra flash and a 24mm lens. It was the only lens I could use at An-Fer—it was that dark. I set up a flash on the ceiling, with a plastic box attached to the end of the flash to prevent overexposure, because the booth was pitch black.\n\nI knew my settings by heart: aperture at f/2.8, I was using Ilford HP5+ 400 ISO pushed to 800, and I used a bit of indirect flash with the diffuser on the cobra head. I was shooting at 1/60th of a second, and not a single photo is blurry—it’s funny. The Dafts probably didn’t move much; they must have been pretty static. There’s even detail in the background: you can see the DJ booth, which was painted black, without any light—it’s pretty mind-blowing.\n\nI had loaded a 24-exposure roll of film and used up half of it. The first photo was taken when it shouldn’t have been; I must have pulled the film out before it had even started. So now we have a “zero” photo that should never have existed.\n\nGuy-Man came up from behind with his record—maybe because he saw that photos were being taken? In photo 1, he puts on a record, then switches it out in photo 9. In fact, you can see him putting on a white label. Then there’s a photo where he’s all alone. Then Thomas is alone again. In photo 9, Guy-Man comes back… um… I don’t have a super clear memory of that. I’m in a bit of a fog; I think I’d had a few drinks. But the goal was to try to get it perfect right away, you know. And it holds up—they’re straight!\n\nTell us about that memorable conversation you had with Pedro Winter, the Daft Punk manager, backstage.\nWhen I was done, I went back to the DJ booth to meet with the editor and another reporter. Then this guy I didn’t know at all walked up to me and said, “Hey, I see you took some photos—what were they for?”\n\n- I tell him, “I work for the regional daily newspaper. It’s for an article on Daft Punk, those two guys.”\n- He replies, “Listen, I’m their new manager. You can’t publish the photos, because in a few days, we won’t be seeing their faces anymore. So I’d like the photos not to be published.” ”\nThen everyone looked at each other, thinking: a manager for DJs? That’s a bit weird, isn’t it? There were guys who booked DJs, but no one who managed them.\n\nI was a bit condescending when I said, “Listen, man, I’m a freelancer, so if I don’t get the photos published, I don’t get paid.” We had a drink. The photo appeared in the newspaper two or three days later, and it was the last photo ever published of Daft Punk without their helmets.\n\nIn your opinion, what makes this picture so magical?\nI talked about it again with the writer who covered the story. He remembers that when they played “Rollin’ & Scratchin’,” it totally set the An-Fer on fire. And when you see what “Rollin’ & Scratchin’” did the following year on the charts—it was A HUGE HIT. And Thomas and Guy-Manuel… no one knew what they looked like. That’s why this photo has become pretty iconic.\n\nAnother editor who was there—and who is now the editor-in-chief of a radio station—showed the photo to his staff, who are Gen Zers. The guys looked at it and said, “No way, you were standing right next to Daft Punk without a helmet!” It felt to him like he was talking about a photo of the Beatles on Abbey Road. It was iconic to them, because Daft Punk is huge, after all.\n\nThere’s also a journalist standing in the back in Photo 1; he must be checking out one of the records the Daft were playing, just to get a look at the tracks they were spinning. There are other guys in the back, and they’re also tapping on the flight case to see what records they’re playing. You know, the guys hanging out in the DJ booth! Six months later, it had become impossible—that was the end of that! There’s almost a “small-town” to this photo.\n\nThey look totally ordinary; no one could have imagined back then that Daft Punk would go on to become a global sensation. You just couldn’t tell. And when you see what they’ve become… it’s just mind-blowing. This is the last time we see Daft Punk in public without their helmets. As the locals say, “In Dijon, there was Bob Marley…and Daft Punk.”"
+        }
+      },
+      "audioUrl": "https://soundcloud.com/cutoff-gallery/daft-punk-dj-set-1996-by-cyril"
+    },
+    "dee-nasty-interview": {
+      "id": "dee-nasty-interview",
+      "photographerId": "willy-vainqueur",
+      "translations": {
+        "fr": {
+          "title": "Willy Vainqueur raconte sa photo",
+          "quote": "''En 1985, on est au tout début d'une histoire. Dee Nasty deviendra plus tard un monstre sacré de la culture urbaine.''",
+          "body": "Dee Nasty aux platines en 1985, c’est rare. Comment est née cette photo ?\nOn est en 1985. Je couvre le festival ‘’Fêtes et Forts’’ au fort d’Aubervilliers dans le 93. C’est l’événement majeur qui a lancé le hip-hop en France… en parallèle de l’émission H.I.P.H.O.P de Sydney, bien sûr !\n\nL’événement est organisé par Claude Kiavué, surnommé Jimmy, militant culturel et figure de la culture guadeloupéenne. Il est allé tracter dans toutes les cités en juillet 1984. C’était en plein mois de juillet. Et pourtant, beaucoup de monde était présent, car forcément, peu de gens partent en vacances dans les cités ! Il annonçait qu’on allait organiser un grand événement.\n\nÀ l’époque, on n’appelait pas encore ça des battles, mais des « défis intercités ».\n\nIl a réuni plus d’une vingtaine de crews de banlieue qui se sont affrontés autour de la danse et surtout du graffiti.\n\nParle-nous du son qu’il mixe au moment précis où tu le photographies ?\nÀ cette époque, Dee Nasty est, à mon avis, en pleine promotion de l’album qu’il a sorti un an plus tôt avec Lionel D : Panam City Rappin’. On est encore dans une sorte de mélange de rocksteady, de funk, voire d’électro-funk, avec des paroles en français, pas forcément très engagées politiquement, contrairement au rap américain de l’époque.\n\nMais, en fait, le son hip-hop est déjà là. Il est encore naissant, mais bien présent. Ce son va rapidement se développer avec la création des soirées au Globo et l’impact monumental de son émission Dee Nasty sur Nova. C’est une époque bouillonnante.\n\nLes gens dans le public dansent et accompagnent les danseurs qui sont sur scène. Il y a une clameur à chaque fois que les danseurs exécutent un nouveau mouvement. Derrière, les gens sont scotchés, parce qu’on assiste vraiment aux débuts de quelque chose.\n\nQu’est-ce qui t’impressionne le plus à ce moment-là ?\nDee Nasty est dans son élément. Il balance le son. On sent qu’il est concentré et présent.\n\nC’était une belle journée, tu vois, où la musique était là, présente, et où il y avait surtout une fête autour de cette culture naissante. C’était complètement unique à l’époque.\n\nAu-delà de l’aspect artistique novateur, ce qui m’intéressait, c’était le mouvement sociétal que cela créait, dans le contexte politique de l’époque, où la situation était quand même très, très dure pour la jeunesse des banlieues.\n\nQue représente Dee Nasty pour toi ?\nC’est inévitablement un pionnier, parce que c’est l’un des premiers à être parti aux États-Unis pour ramener cette musique et cette culture en France, et les avoir fait évoluer ici. C’est vraiment un grand monsieur de cette culture.\n\nIl était en contact avec Afrika Bambaataa aux États-Unis. Il était donc au cœur de cette culture émergente, qui avait déjà bien pris position outre-Atlantique.\n\nIl y avait aussi des graffeurs qui étaient partis aux États-Unis : Solo, Squat, Bando, Kool Shen, JonOne, Colt, Sign… Il existait donc un petit réseau de personnes qui ont importé cette musique et cette culture en France. Mais Dee Nasty est vraiment l’un des premiers dans le domaine du DJing.\n\nPour Dee Nasty, le point de départ, c’est le terrain de la Chapelle, parce que c’était son lieu, son espace, qu’il avait investi. Il fallait escalader un mur pour passer de l’autre côté. Il faisait sa musique et les gens venaient l’écouter tout en graffant sur les murs du terrain.\n\nIl était vraiment à la cool, en fait. Il n’avait pas encore le look B-boy, contrairement aux danseurs qu’il accompagnait.\n\n40 ans après, pourquoi cette image est-elle si iconique ?\nElle est iconique à deux titres. D’une part, parce que c’est Dee Nasty, le monsieur du hip-hop et du DJing en France. C’est lui qui a largement contribué à lancer le mouvement sur le plan musical. C’est colossal quand t’y penses. D’autre part, parce que cette scène se déroule dans l’un des lieux fondateurs du hip-hop en France : le fort d’Aubervilliers, dans le 93.\n\nLà, il est en train de scratcher. C’était assez rare parce que, en dehors des émissions de Sydney, c’était l’une des premières fois qu’on voyait et qu’on entendait des scratchs. Et c’était quand même assez impressionnant, cette manière d’inventer un son en direct.\n\nLe scratch, c’est un truc de malade, d’arriver avec deux disques à recréer une musique, à produire quelque chose de nouveau : ça c’est aussi iconique. Et Dee Nasty est l’un des pionniers de ces pratiques-là.\n\nEt puis, il a influencé toutes les générations qui ont suivi. On est vraiment au tout, tout début d’une histoire. Dee Nasty, c’est un monstre sacré de la culture urbaine.\n\nC’est évidemment une photo d’archive. Elle prend tout son sens car ce n’est pas une image numérique. À l’époque, on travaillait en noir et blanc, sur un film de 36 poses. On faisait donc attention à ce qu’on allait photographier. Et de voir aujourd’hui cette image tirée, c’est un grand bonheur, parce que ce qui reste dans l’histoire de la photographie, ce sont aussi ces images réalisées sur des procédés argentiques, qui traversent le temps et deviennent aujourd’hui de véritables objets d’art."
+        },
+        "en": {
+          "title": "Willy Vainqueur Talks About His Photo",
+          "quote": "\"In 1985, we were at the very beginning of a story. Dee Nasty would later become a legend in urban culture.\"",
+          "body": "Dee Nasty behind the turntables in 1985—that’s rare. How did this photo come about?\nIt’s 1985. I’m covering the “Fêtes et Forts” festival at Fort d’Aubervilliers in the 93. It was the major event that launched hip-hop in France… alongside Sydney’s H.I.P.H.O.P. show, of course!\n\nThe event is organized by Claude Kiavué, nicknamed Jimmy, a cultural activist and leading figure in Guadeloupean culture. He went around handing out flyers in all the housing projects in July 1984. It was the middle of July. And yet, a lot of people showed up—after all, not many people go on vacation in the housing projects! He announced that we were going to organize a big event.\n\nBack then, they weren't called \"battles\" yet, but rather \"intercity challenges.\"\n\nIt brought together more than twenty crews from the suburbs, who competed against each other in dance and, above all, graffiti.\n\nTell us about the music he’s mixing at the exact moment you’re photographing him.\nAt that time, Dee Nasty was, in my opinion, in the midst of promoting the album he’d released a year earlier with Lionel D: *Panam City Rappin’*. It was still a sort of mix of rocksteady, funk, and even electro-funk, with lyrics in French—not necessarily very politically engaged, unlike the American rap of the time.\n\nBut, in fact, the hip-hop sound is already here. It’s still in its infancy, but very much present. This sound would quickly take off with the launch of the parties at Globo and the monumental impact of his show *Dee Nasty* on Nova. It was a bustling time.\n\nThe audience is dancing and joining in with the dancers on stage. There’s a roar of excitement every time the dancers perform a new move. Behind them, people are spellbound, because we’re truly witnessing the beginning of something.\n\nWhat impresses you the most at that moment?\nDee Nasty is in his element. He’s killing it. You can tell he’s focused and fully present.\n\nIt was a beautiful day, you know, when the music was there, alive, and above all, there was a celebration of this emerging culture. It was completely unique at the time.\n\nBeyond the innovative artistic aspect, what interested me was the social movement it sparked, given the political context of the time, when things were still very, very tough for young people in the suburbs.\n\nWhat does Dee Nasty mean to you?\nHe’s undoubtedly a pioneer, because he was one of the first to go to the United States to bring this music and culture back to France and help them evolve here. He’s truly a giant in this culture.\n\nHe was in contact with Afrika Bambaataa in the United States. He was therefore at the heart of this emerging culture, which had already gained a strong foothold across the Atlantic.\n\nThere were also graffiti artists who had gone to the United States: Solo, Squat, Bando, Kool Shen, JonOne, Colt, Sign… So there was a small network of people who brought this music and culture to France. But Dee Nasty is truly one of the pioneers in the field of DJing.\n\nFor Dee Nasty, the starting point was the Chapelle field, because it was his place, his space—the one he had made his own. You had to climb over a wall to get to the other side. He’d play his music, and people would come to listen while tagging the walls of the field.\n\nHe was actually really laid-back. He didn't have the B-boy look yet, unlike the dancers he was performing with.\n\n40 years later, why is this image so iconic?\nIt’s iconic for two reasons. First, because it’s Dee Nasty, the godfather of hip-hop and DJing in France. He was the one who played a major role in launching the movement musically. It’s mind-blowing when you think about it. On the other hand, because this scene takes place at one of the founding venues of hip-hop in France: the Fort d’Aubervilliers, in the 93.\n\nThere, he’s scratching. It was pretty rare because, aside from the shows in Sydney, it was one of the first times we’d seen and heard scratching. And it was pretty impressive, the way he created a sound right there on the spot.\n\nScratching is insane—being able to take two records and recreate a song, to produce something new: that’s iconic, too. And Dee Nasty is one of the pioneers of these techniques.\n\nAnd he’s influenced every generation that followed. We’re really at the very, very beginning of a story. Dee Nasty is a legend in urban culture.\n\nThis is obviously an archival photo. It takes on its full meaning precisely because it isn’t a digital image. Back then, we worked in black and white, using 36-exposure film. So we were careful about what we chose to photograph. And seeing this printed image today is a great joy, because what remains in the history of photography are also these images created using silver-based processes, which stand the test of time and have now become true works of art."
+        }
+      }
+    },
+    "justice-interview": {
+      "id": "justice-interview",
+      "photographerId": "marco-dos-santos",
+      "translations": {
+        "fr": {
+          "title": "Marco Dos Santos raconte sa photo:",
+          "quote": "''Il a suffi d’allumer la croix dans le noir complet pour que tout devienne évident. Ca a été comme une révélation.''",
+          "body": "Salut Marco, ta photo date de 2006. Replonge-nous dans l'ambiance clubbing de l'époque.\nJ'ai pris cette photo en mai 2006 au Paris-Paris, le club où je travaillais en tant que DA. On avait ouvert en fin 2005. Donc, 2006, ça battait son plein, l'endroit très vite s'est rempli. Avec Justice, on se croisait régulièrement, on s'était connus un peu avant. Je crois que c'était l'époque où ils venaient de sortir Waters of Nazareth. On a eu beaucoup d'artistes Ed Banger en 2006, d'autres collectifs comme Institubes, Sound Pellegrino et d'autres artistes en pleine effervescence. Ils sont venus plusieurs fois mixer et, à chaque fois, c'est pour des événements précis, les release parties des copains, les release parties de Kavinsky.\n\nXavier avait joué pour le premier anniversaire du club et on a fait aussi des événements comme l'iPod Battle où ils ont participé et même gagné avec Mehdi, avec SoMe et d'autres gens du crew. Disons que voilà, quand on a ouvert, ça commençait déjà à parler de Justice et leur story était déjà bien d'attaque.\n\nMusicalement, où en sont les Justice en mai 2006 ?\nLà, on est au début de la croix, elle apparaît d'abord dans leur EP Waters of Nazareth avec cette croix au milieu que SoMe avait faite et qu'ils ont récupérée comme emblème. On est au début de la croix, donc on est encore dans son assez riche, un peu vénère, et les choses vont progressivement se popiser. Par exemple, ils sortiront D.A.N.C.E. qui sera moins « hrrîîînn – hrrîîînn – hrrîîînn ». Gaspard et Xavier aiment grave la zic et ils connaîssent beaucoup de choses. Tout ce truc chanté, mélodique, gimmické : c'est un vrai travail. Si encore aujourd'hui tu peux chanter sur un truc qui te reste en tête, c'est parce qu'il y a la mélodie et qu'ils s'associent avec des gens comme Tame Impala qui sont de super artistes.\n\nComment est née cette image ?\nOn a passé toute une après-midi dans le club. Ils voulaient que je fasse des photos d’eux avec la croix, tout simplement. Quoi de mieux qu'un endroit qui est dans le noir total pour pouvoir éclairer ce genre d'objet qu'est la croix et qu'ils avaient fait fabriquer avec un système de néons à l’intérieur.\n\nC'était un travail à trois. On était dans un délire assez commun. J'avoue que Xavier est très vif et très réactif, donc il a dû improviser aussi sur des poses. On a fait des choses assez simples. Ils savaient comment se représenter de toute façon. Ils étaient quand même très stimulés par ce qui se passait pour eux. Il y a des moments où j'ai dû leur dire de faire des choses et puis j'imagine tout à fait Xavier et Gaspard faire cette pose.\n\nXavier est toujours prêt à bousculer le moment, provoquer des choses. Je les avais filmés avec une MiniDV à Ibiza quand ils faisaient leur première date au Space, leur première date de DJ d'ailleurs. Et Xavier, à chaque fois, il fallait qu'il fasse quelque chose que je puisse filmer. Donc il proposait des trucs un peu happening devant la caméra en faisant croire que c'était vrai. C'est tout à fait ce qu'il a fait après avec Romain Gavras dans le film A Cross the Universe, sauf que dans le film tout est vrai evidement mais passé à un autre degré avec un angle différent, c'est la grande subtilité de ce film et de ses intentions\n\nMais c'est des garçons habiles, ce sont des gens intelligents. J'aime bien dire qu'ils sont habiles, c'est vraiment le terme qui leur convient. L'habileté, c'est quand on a bien préparé son acte.\n\nLa ref’ à ‘‘La Création d’Adam’’ de Michel-Ange, c'était voulu ou c'est venu sur le moment ?\nC'est une pose toute simple, mais elle marche très bien. Je pense que c'est arrivé très naturellement, ça a pu être mon idée, genre : « Touchez-vous le bout du doigt », avec, dans l'inconscient, le rappel au tableau de Michel-Ange. Dans la culture collective, tout le monde sait à peu près ce que c’est. Même si tu n'as jamais vu le tableau, tu as l'impression de l'avoir déjà vu. On shootait, on tournait autour de la croix, « Mets-toi comme ci, mets-toi comme ça », et à mon avis, à un moment, c'est arrivé !\n\nMais ça ne m'étonnerait pas que ça vienne plutôt d'eux, vu que de toute façon, c'est des garçons qui sont éclairés, qui ont une belle base culturelle.\n\nC'est assez intéressant de les associer à ces icônes comme une sorte de collaboration pour le bienfait de l'humanité.\n\nComment ça se passe quand on a ‘Xavier et Gaspard de Justice’ devant son objectif ?\nQuand je shoote, je dis aux gens à un moment : « Bougez plus », et c'est ce qui s'est passé. Je leur ai dit « Bougez pas » parce que je crois que j'en ai qu'une ou deux comme ça. Gaspard est assez calme en général, il ne gesticule pas trop. Xavier est plus speed, plus à droite et à gauche, c'est deux garçons différents et complémentaires. Comme ils sont assez mobiles, il a fallu qu'à un moment ils arrêtent de bouger, mais ils l'ont très bien fait. Après, la croix, elle tenait sur elle-même, posée sur le sol, mais il ne suffisait pas de grand-chose pour qu'elle tombe. Donc on faisait gaffe.\n\nOn n'était que tous les trois dans le club, donc on a fait notre truc. On pourrait croire que Xavier, qui est dans la partie inférieure, aurait quelque chose du niveau de la soumission ou de la subordination vis-à-vis de Gaspard, mais non, parce qu'en fait, la personne en bas, c'est Adam et en haut, on va dire que c'est Dieu, c'est ça ? (Rires).\n\nLa lumière est divine sur cette photo…comment tu l'as travaillé ?\nJ'étais au 5D Mark I, même pas Mark II. Vu le sujet, le contraste et les lumières, tu n'as pas besoin d'avoir un appareil trop sophistiqué pour avoir ton ambiance. Au Paris-Paris, on avait des murs qui étaient laqués noirs, donc quand le flash tapait dessus, tu as une espèce de halo blanc, c'est assez beau. Gaspard est éclairé par un seul spot qui vient du plafond et Xavier est éclairé par la croix. Après, la croix, c'est un symbole universel qui est ici représenté par d'autres types de gens que des religieux. Ça fait toujours son effet, il y a un truc extrêmement graphique et extrêmement contrasté qui tape à l'œil. Je me doutais que ces photos seraient cools rien que pour leur aspect d'affrontement de contrastes.\n\nComment deux mecs arrivent-ils à s'approprier un symbole aussi puissant que la croix chrétienne?\nJe ne pense pas à l'église quand je vois la croix de Justice, c'est ça qui est hyper intéressant car ça prouve la force que ce groupe propage.\n\nCette idée de prendre un symbole et de se l'approprier à ce point, ça colle bien avec la musique de Justice. Il y a quelque chose d'assez épique, d'un peu grandiloquent, avec une recherche de gimmicks et de mélodies, et un certain coffre. Leur musique va très bien avec ce symbole, ce côté mystique, cette idée de grandeur, avec un côté un peu « winance ». La musique « winance », ça peut être tous les trucs des années 80 FM, des chansons hyper connues qui donnent envie de bosser et de gagner de l'argent, et c'est ce qui va leur arriver. Ils ont des chansons qui restent dans la tête, ce qui est pas forcément évident aujourd'hui. Les mélodies qui rentrent dans la tête, c'est généralement les chanteurs très populaires qui utilisent ces formules-là pour que le public ne les oublie pas.\n\nLe spectre musical de Justice est devenu très large au niveau du public, ça ne les a pas arrêtés à faire des choses bien. Tout est assez cohérent chez eux en général. Ils sont smarts, ils sont habiles, ils font toujours les bons choix et ils sont extrêmement bien entourés. C'est pas étonnant qu'ils en soient là, ils sont exactement à leur place, en fait. C'est tout à fait logique de les voir dans GTA 6, par exemple.\n\nVingt ans après, cette image semble traverser les époques…\nC'est une photo qui pourrait être datée de l'époque et correspondre à leur mood du moment. Mais vingt ans après, cette image n'est pas si marquée, elle est presque intemporelle avec un symbole qui parle à tous.\n\nC'est une photo qui marque l’ambition. En bossant avec des gens comme ça, tu observes et tu comprends comment une légende se construit par elle-même. Quand je dis légende, c'est tout ce travail iconique, ce côté ‘beyond the sky’ un peu. Je dis souvent que la musique de Justice a un côté épique, c'est un peu comme si on était tous dans le chaos et qu'elle te redonnait un petit coup de boost pour te dire que c'est pas fini. Elle te donne ce petit sourire ou cette émotion restante quand tout va mal. Il y a aucun mauvais morceau chez eux, il y a des goûts différents mais y'a rien de raté.\n\nIl y a quelque chose de dark chez eux…mais ils font des belles mélodies. Quand je les écoute, ils ont un côté un peu justicier genre : « On va veiller sur vous, on va vous faire danser et vous faire un peu rêver malgré tout ce qui se passe », comme s'ils étaient un peu immortels.\n\nUn jour à marquer d'une croix pour toi ?\nLe truc rigolo, c'est que quand Xavier est venu avec la croix le jour, ils l'avaient déjà shootée en extérieur quelques jours avant, mais ils n'avaient pas encore essayé de l'allumer dans le noir. Et quand on l'a allumée, Xavier a fait : « Ah bah voilà, c'est dans ces conditions qu'il faut qu'on la shoote ! » Donc elle s'est éclairée pour la première fois officiellement pour cette photo. Je suis témoin avec eux de son allumage. C'est cool comme kick-off de se dire : « Et la lumière fut dans le club. »"
+        },
+        "en": {
+          "title": "Marco Dos Santos describes his photo:",
+          "quote": "\"All it took was turning on the cross in total darkness for everything to become clear. It was like a revelation.\"",
+          "body": "Hi Marco, your photo is from 2006. Take us back to the clubbing scene of that time.\nI took this photo in May 2006 at Paris-Paris, the club where I worked as an art director. We’d opened in late 2005. So by 2006, things were in full swing—the place filled up very quickly. I’d run into Justice regularly; we’d met a little while before that. I think that was around the time they’d just released *Watersof Nazareth*. We had a lot of Ed Banger artists in 2006, as well as other collectives like Institubes, Sound Pellegrino, and other artists who were really on the rise. They came to DJ several times, and each time it was for specific events—friends’ release parties, Kavinsky’s release parties.\n\nXavier had performed at the club's first anniversary, and we also put on events like the iPod Battle, where they competed—and even won—alongside Mehdi, SoMe, and other members of the crew. Let's just say that when we opened, people were already starting to talk about Justice, and their story was already off to a great start.\n\nMusically speaking, where did Justice stand in May 2006?\nHere, we’re at the beginning of the cross—it first appeared on their EP *Watersof Nazareth*with that cross in the middle that SoMe had designed and which they adopted as their emblem. We’re at the beginning of the cross, so we’re still in that fairly rich, slightly edgy phase, and things will gradually become more pop-oriented. For example, they’ll release *D.A.N.C.E.*,which will be less “hrrîîînn – hrrîîînn – hrrîîînn .” Gaspard and Xavier are seriously into music and know a lot about it. All that sung, melodic, gimmicky stuff—it’s a real labor of love. If even today you can sing along to a tune that sticks in your head, it’s because of the melody and because they collaborate with people like Tame Impala, who are amazing artists.\n\nHow did this photo come about?\nWe spent an entire afternoon at the club. They simply wanted me to take pictures of them with the cross. What better place than one that’s in total darkness to illuminate an object like the cross—which they’d had custom-made with a system of neon lights inside?\n\nIt was a three-person effort. We were all caught up in a pretty common frenzy. I’ll admit that Xavier is very quick-witted and responsive, so he had to improvise some poses, too. We did some pretty simple things. They knew how to portray themselves anyway. Still, they were really inspired by what was happening to them. There were times when I had to tell them what to do, and then I can totally picture Xavier and Gaspard striking that pose.\n\nXavier is always ready to shake things up, to stir things into motion. I filmed them with a MiniDV camera in Ibiza when they were playing their first set at Space—their first DJ set, actually. And Xavier, every single time, just had to do something I could film. So he’d come up with these little “happening”-style stunts in front of the camera, making it seem like it was real. That’s exactly what he did later with Romain Gavras in the film *Acrossthe Universe*, except that in the film everything is real, of course, but taken to another level with a different angle—that’s the great subtlety of this film and its intentions.\n\nBut they're resourceful guys; they're smart people. I like to say they're resourceful—that's really the right word for them. Resourcefulness is when you've planned your actions well.\n\nWas the reference toMichelangelo’s “The Creation of Adam”intentional, or did it just come to you on the spot?\nIt’s a very simple pose, but it works really well. I think it happened very naturally; it might have been my idea—something like, “Touch the tip of your finger”—with a subconscious nod to Michelangelo’s painting. In popular culture, everyone knows more or less what it is. Even if you’ve never seen the painting, you feel like you’ve seen it before. We were shooting, circling the cross—“Stand like this, stand like that”—and in my opinion, at some point, it just happened!\n\nBut I wouldn't be surprised if it actually came from them, since, after all, they're well-informed young men with a solid cultural foundation.\n\nIt's quite interesting to pair them with these icons as a kind of collaboration for the benefit of humanity.\n\nWhat’s it like to have“Xavier and Gaspard from Justice” in front of your camera?\nWhen I’m shooting, at some point I tell people, “Stop moving,” and that’s exactly what happened. I told them, “Don’t move,”because I think I only have one or two shots like this. Gaspard is pretty calm in general; he doesn’t gesticulate too much. Xavier is more energetic, always darting this way and that—they’re two different but complementary boys. Since they’re pretty active, at one point they had to stop moving, but they did it very well. After that, the cross was standing on its own, resting on the ground, but it wouldn’t have taken much for it to fall over. So we were careful.\n\nThere were just the three of us at the club, so we did our own thing. You might think that Xavier, who’s on the bottom, would be in some kind of submissive or subordinate position to Gaspard, but no, because actually, the person on the bottom is Adam, and on top—let’s just say it’s God, right? (Laughter).\n\nThe lighting in this photo is divine…how did you achieve that?\nI was using a 5D Mark I—not even a Mark II. Given the subject, the contrast, and the lighting, you don’t need a super-sophisticated camera to capture that mood. At Paris-Paris, the walls were painted black, so when the flash hit them, it created a sort of white halo—it’s pretty beautiful. Gaspard is lit by a single spotlight coming from the ceiling, and Xavier is lit by the cross. The cross, of course, is a universal symbol—here represented by people other than religious figures. It always makes an impact; there’s something extremely graphic and high-contrast about it that really catches the eye. I knew these photos would turn out great just because of the way the contrasts clash.\n\nHow do two guys manage to appropriate a symbol as powerful as the Christian cross?\nI don’t think of the church when I see the Justice cross—that’s what’s so fascinating, because it shows the power this group exudes.\n\nThis idea of taking a symbol and making it your own to such an extent really fits with Justice’s music. There’s something quite epic, a bit grandiloquent, about it—with a focus on gimmicks and melodies, and a certain depth. Their music goes very well with this symbol, this mystical aspect, this idea of grandeur, with a bit of a “winance” vibe. “Winance” music could be all that ’80s FM stuff—those super-popular songs that make you want to work hard and make money—and that’s exactly what’s going to happen to them. They have songs that stick in your head, which isn’t necessarily easy to achieve these days. Melodies that get stuck in your head are usually created by very popular singers who use these formulas so the public won’t forget them.\n\nJustice's musical range has broadened significantly in terms of their audience, but that hasn't stopped them from doing great work. Everything they do is generally quite cohesive. They’re smart, they’re skilled, they always make the right choices, and they’re surrounded by an excellent team. It’s no surprise they’ve gotten this far—they’re exactly where they belong, actually. It makes perfect sense to see them in GTA 6, for example.\n\nTwenty years later, this image seems to transcend time…\nIt’s a photo that could have been taken back then and captured their mood at the time. But twenty years later, this image hasn’t lost its impact; it’s almost timeless, with a symbol that speaks to everyone.\n\nIt’s a photo that captures ambition. When you work with people like that, you watch and understand how a legend builds itself. When I say “legend,” I mean all that iconic work—that“beyond the sky”vibe,sort of. I often say that Justice’s music has an epic quality—it’s a bit like we’re all in the midst of chaos, and their music gives you a little boost to remind you that it’s not over yet. It gives you that little smile or lingering emotion when everything’s going wrong. There isn’t a single bad track among their work; tastes may vary, but nothing falls flat.\n\nThere’s something dark about them… but they make beautiful melodies. When I listen to them, they have this vigilante vibe, like : “We’re going to watch over you, we’re going to make you dance and help you dream a little despite everything that’s going on,” as if they were somewhat immortal.\n\nA day to mark with a cross for you?\nThe funny thing is that when Xavier showed up with the cross that day, they’d already shot it outdoors a few days earlier, but they hadn’t yet tried lighting it up in the dark. And when we lit it up, Xavier said, “Ah, well, there you go—these are the conditions we need to shoot it in!”So it officially lit up for the first time for this photo. I was there with them to witness it being lit. It’s a cool way to kick things off—to say, “And there was light in the club.”"
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "path": "/",
+      "translations": {
+        "fr": {
+          "heading": "Photographies d’art — Électro & Hip-Hop — Éditions limitées",
+          "body": ""
+        },
+        "en": {
+          "heading": "Fine art photography — Electronic music & Hip-Hop — Limited editions",
+          "body": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Cut Off Gallery | Photographie d’art – Electro & Hip-Hop",
+          "description": "Galerie d’art dédiée aux photographies rares de la French Touch, des cultures électro et hip-hop. Tirages Fine Art signés, numérotés et en édition limitée."
+        },
+        "en": {
+          "title": "Cut Off Gallery | Fine Art Photography – Electro & Hip-Hop",
+          "description": "An art gallery dedicated to rare photographs of the French Touch, electronic music, and hip-hop cultures. Signed, numbered, limited-edition fine art prints."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "collection": {
+      "path": "/collection",
+      "translations": {
+        "fr": {
+          "heading": "La collection",
+          "body": ""
+        },
+        "en": {
+          "heading": "The collection",
+          "body": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Photographies d’art – French Touch, Electro & Hip-Hop",
+          "description": "Photographies rares et archives originales de la French Touch, de la musique électronique et du hip-hop. Tirages d’art signés et en édition limitée."
+        },
+        "en": {
+          "title": "Fine Art Photography – French Touch, Electronic Music & Hip-Hop",
+          "description": "Rare photographs and original archives of French Touch, electronic music and hip-hop. Signed, limited-edition fine art prints."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "gallery": {
+      "path": "/gallery",
+      "translations": {
+        "fr": {
+          "heading": "La galerie",
+          "body": ""
+        },
+        "en": {
+          "heading": "The gallery",
+          "body": ""
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "La galerie — Parcours photographique",
+          "description": "Explorez les photographies d’art de Cut Off Gallery dans une galerie immersive. Découvrez les œuvres et leurs photographes."
+        },
+        "en": {
+          "title": "The gallery — A photographic tour",
+          "description": "Explore Cut Off Gallery’s fine art photographs in an immersive gallery. Discover the artworks and their photographers."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "about": {
+      "path": "/about",
+      "translations": {
+        "fr": {
+          "heading": "A propos de CutOff Gallery",
+          "body": "CutOff Gallery est un espace dédié à la photographie rare de la scène rap et électronique.\n\nEntre studio de création et galerie photo, CutOff ‘‘digge’’ dans les archives des photographes pour dénicher des clichés rares et puissants, ceux qui méritent d’être figés sur papier pour leur valeur artistique et historique.\n\nChaque tirage proposé naît d’une collaboration entre la galerie et le photographe. Les œuvres sélectionnées se doivent de capturer un instant authentique de création où la spontanéité prime sur la mise en scène.\n\nNotre approche artistique s’inspire du processus créatif du studio de musique : nourrie par l’intuition et liberté, guidée par l’exigence et la précision, sans aucun compromis sur les détails.\n\nLa galerie emprunte son nom au Cut Off - filtre de production musicale initialement conçu pour isoler certaines fréquences sonores, mais qui, détourné sur des samples de Soul ou de Funk, a façonné la sonorité emblématique de la French Touch.\nC'est cette liberté d’esprit qui nous inspire : détourner les codes et sublimer l’existant.\n\nNotre ambition est de proposer des photographies iconiques qui synthétisent à elles-seules la puissance de la musique et le récit d’une époque.\nUne invitation à s’extasier devant une photo. La ressentir. L’écouter.\n\nNos 3 mantras\n\nRARETÉ - CutOff propose des tirages exceptionnels par leur rareté et leur force évocatrice. Nous dénichons des trésors visuels qui capturent l’iconicité d’un artiste et son empreinte sur le grand mix culturel d’une époque.\n\nEXIGENCE - La production des tirages CutOff est supervisée et validée par les auteurs-photographes eux-mêmes afin de transmettre au plus près l’intensité du moment vécu lors de la prise de vue. Chaque photo est tirée sur papier Fine Art, en nombre limité n’excédant jamais 30 exemplaires. Cela signifie qu’il n‘en existera plus jamais d’autres.\n\nRÈGLES DE L’ART - Nos photos sont vendues titrées, numérotées et signées à la main par les auteurs-photographes, et livrées avec un certificat d’authenticité infalsifiable. CutOff s’efforce de proposer des tirages argentiques lorsque cela est possible.\n\nNos tirages sont expédiés à travers le monde dans des conditions renforcés (tube ou boite en bois), via DHL Express, assurance incluse."
+        },
+        "en": {
+          "heading": "About CutOff Gallery",
+          "body": "CutOff Gallery is a space dedicated to rare photography from the rap and electronic music scenes.\n\nOperating as both a creative studio and a photo gallery, CutOff 'digs' through photographers' archives to unearth rare and powerful shots – those that deserve to be preserved on paper for their artistic and historical value.\n\nEach exhibition on offer is the result of a collaboration between the gallery and the photographer. The selected works must capture an authentic moment of creation in which spontaneity takes precedence over staging.\n\nOur artistic approach is inspired by the creative process of a music studio: fueled by intuition and freedom, guided by high standards and precision, with no compromise on details.\n\nThe gallery takes its name from the Cut Off – a music production filter originally designed to isolate specific sound frequencies, but which, when creatively applied to Soul or Funk samples, shaped the iconic sound of French Touch.\nIt is this spirit of freedom that inspires us: to reinterpret existing codes and elevate what is already there.\n\nOur goal is to present iconic photographs that, on their own, capture the power of music and the story of an era.\nAn invitation to marvel at a photograph. To feel it. To listen to it.\n\nOur 3 Mantras\n\nRARITY - CutOff offers exceptional prints, distinguished by their rarity and evocative power. We unearth visual treasures that capture an artist's iconic status and their impact on the cultural tapestry of an era.\n\nEXCELLENCE - The production of CutOff prints is supervised and approved by the photographers themselves to best convey the intensity of the moment captured. Each photo is printed on Fine Art paper, in a limited edition never exceeding 30 copies. This means no more will ever be produced.\n\nARTISTIC STANDARDS - Our photos are sold titled, numbered, and hand-signed by the photographers, and come with an unforgeable certificate of authenticity. CutOff strives to offer silver gelatin prints whenever possible.\n\nOur prints are shipped worldwide in reinforced packaging (tube or wooden box), via DHL Express, with insurance included."
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Galerie d’art photographique – Electro & Hip-Hop",
+          "description": "Basée à Paris, CutOff Gallery explore l’histoire des cultures musicales à travers des photographies rares de la French Touch, des cultures electro et Hip-Hop signées par leurs auteurs et éditées en série limitée."
+        },
+        "en": {
+          "title": "Photography Gallery – Electro & Hip-Hop",
+          "description": "Based in Paris, CutOff Gallery explores the history of musical cultures through rare photographs of the French Touch, electronic music, and hip-hop—all signed by their artists and published in limited editions."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "contact": {
+      "path": "/contact",
+      "translations": {
+        "fr": {
+          "heading": "Contact",
+          "body": "Acquisition de photographies d’art, collaboration artistique, projet de collection ou recherche iconographique ? contactez-nous :"
+        },
+        "en": {
+          "heading": "Contact",
+          "body": "Are you looking to acquire fine art photographs, collaborate on an artistic project, build a collection, or conduct iconographic research? Contact us:"
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Contact – Galerie d’art photographique Electro et Hip Hop à Paris",
+          "description": "Contactez CutOff Gallery pour toute acquisition de photographies d’art, de collaboration artistique, projet de collection ou recherche iconographique"
+        },
+        "en": {
+          "title": "Contact – Electro and Hip Hop Photography Gallery in Paris",
+          "description": "Contact CutOff Gallery for any inquiries regarding the acquisition of fine art photography, artistic collaborations, collection projects, or image research."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "terms": {
+      "path": "/conditions-generales",
+      "translations": {
+        "fr": {
+          "heading": "Conditions générales",
+          "body": "CONDITIONS GÉNÉRALES DE VENTE – CutOff Gallery\n\nARTICLE 1 – OBJET ET ACCEPTATION DES CONDITIONS GÉNÉRALES\nLes présentes Conditions Générales de Vente (ci-après « CGV ») régissent les relations contractuelles entre CutOff Gallery (ci-après « CutOff Gallery » ou « le Vendeur ») et tout acheteur (ci-après « le Client ») dans le cadre de la vente de tirages photographiques d’art (ci-après « l’Œuvre»)\nToute prise de commande d’un tirage photographique d’art figurant sur le site www.cutoff.gallery et www.CutOffGallery.art implique l’acceptation préalable, entière et sans réserve des présentes CGV.\nCutOff Gallery se réserve le droit de modifier les présentes CGV à tout moment et sans préavis. Les CGV applicables sont celles en vigueur au jour de la commande. \n\nARTICLE 2 – DONNÉES PERSONNELLES\nConformément à la loi Informatique et Libertés du 6 janvier 1978 et au Règlement Général sur la Protection des Données (RGPD), le Client dispose d’un droit d’accès, de rectification et de suppression des données le concernant.\nCes droits peuvent être exercés par écrit à l’adresse mentionnée sur le site ou via le formulaire de contact.\nLes données collectées sont utilisées exclusivement pour le suivi des commandes et les communications, type newsletter, émanant de CutOff Gallery. Elles ne font l’objet d’aucune cession ni commercialisation auprès de tiers.\n\nARTICLE 3 – NATURE DES ŒUVRES\nLes tirages photographiques proposés par CutOff Gallery constituent des œuvres d’art originales au sens de la réglementation en vigueur.\nChaque tirage est :Signé par l’artiste,\n\nNuméroté, dans une limite maximale pouvant aller à trente (30) exemplaires, maximum tous formats et supports confondus,\n\nAccompagné d’un certificat d’authenticité.\nCes œuvres bénéficient du statut fiscal d’œuvres d’art prévu à l’article 98 A de l’Annexe 3 du Code Général des Impôts.\n\nARTICLE 4 – PRIX, TAXES ET DROITS DE DOUANE\nLes prix sont indiqués en euros (€), toutes taxes comprises (TTC), hors frais d’encadrement et hors frais de livraison.\nLa taxe sur la valeur ajoutée (TVA) applicable aux œuvres d’art est de 5.5 % conformément à la législation fiscale en vigueur.Pour les ventes réalisées en dehors de l’Union Européenne, les prix seront communiqués hors taxes. Le Client est considéré comme importateur et demeure responsable du paiement des éventuels droits de douane, taxes locales ou redevances d’importation. Ces frais n’incombent pas à CutOff Gallery.Toutes les commandes, quelle que soit leur origine et leur destination, sont payables en euros.\n\nARTICLE 5 – FORMATS DES TIRAGES\nLes dimensions des tirages photographiques indiquées sur le site correspondent aux dimensions totales du support papier. L’Utilisateur est informé qu’une marge blanche peut être intégrée autour de l’image, à des fins esthétiques et afin de permettre l’apposition de la signature visible du photographe. En conséquence, la taille effective de la photographie imprimée peut être légèrement inférieure au format annoncé, sans que cela ne puisse constituer un défaut ou donner lieu à réclamation.\n\nARTICLE 6 – COMMANDE ET ACCEPTATION\nLe processus de commande est le suivant :Contact par courrier électronique auprès de la galerie.\n\nCommunication au Client du devis pour l’Œuvre sélectionnée, intégrant les frais de livraison. Les frais d’encadrement pourront être intégrés à la demande du client. Le devis est valable 15 jours ouvrables.\n\nVersement d’un acompte correspondant à 50 % du prix total de l’œuvre, comprenant les frais de livraison ainsi que, le cas échéant, les frais d’encadrement si demandés par le Client. Cet acompte doit être réglé dans un délai maximum de 10 jours ouvrés à compter de la confirmation de commande. Passé ce délai, CutOff Gallery se réserve le droit de remettre l’œuvre en disponibilité. Dès réception de l’acompte, CutOff Gallery adresse par email au Client un reçu confirmant le paiement et l’engagement de production\n\nConfirmation de commande adressée par CutOff Gallery au Client par email.\n\nVersement du solde (50 %) avant expédition de l’œuvre. L’expédition de l’œuvre intervient dans un délai maximum de 20 jours ouvrés à compter de la réception du règlement complet par CutOff Gallery\n\nToute commande vaut acceptation des présentes CGV.Il est entendu que les photographies étant reproduites à l’écran sur le site internet de CutOff Gallery, des variations mineures de couleurs ou de rendu peuvent exister par rapport à l’Œuvre livrée. Ces différences ne sauraient engager la responsabilité de CutOff Gallery. \n\nARTICLE 7 – MODALITÉS DE PAIEMENT\nLe règlement des commandes s’effectue exclusivement par virement bancaire sur l’IBAN communiqué par CutOff Gallery.\nLe paiement est exigible en deux temps : un acompte de 50 % à la commande, puis le solde de 50 % avant expédition de l’œuvre.\nAucun autre moyen de paiement ne pourra être accepté.\n\nARTICLE 8 – LIVRAISON ET DÉLAI DE LIVRAISON\nLe Client est seul responsable d'un défaut ou d’un retard de livraison dû à un manque d'indication ou d’une erreur de saisie des informations de l’adresse de livraison lors de la commande.Tous les frais engagés pour la réexpédition de la commande, due à une erreur de saisie des informations par le Client lors de la commande, seront à la charge exclusive du Client.L’œuvre est emballée avec soin par CutOff Gallery ou un partenaire qualifié à cette tâche, selon un cahier des charges strict, puis confiée à un transporteur spécialisé (généralement DHL Express, assurance incluse). Il appartient au Client de procéder à une vérification de l’œuvre en présence du transporteur. En cas de dommage ou de casse constaté à la réception, malgré les précautions prises, le Client est tenu d’émettre des réserves écrites sur le bon de livraison et de communiquer, sous deux jours ouvrés, à CutOff Gallery, copie du bon de livraison indiquant les réserves et les photos de l’œuvre présentant le dommage. Si le dommage est confirmé par CutOff Gallery, elle prendra à sa charge les frais de retour et organisera une nouvelle expédition. Aucune réclamation relative à des dommages ne sera prise en compte si les conditions précisées ci-dessus ne sont pas cumulativement respectées par le Client. Zones de livraison :Europe et Royaume-Uni,\n\nAmérique du Nord, Amérique du Sud\n\nAsie.\n\nAfrique\n\nAustralie\n\nPour toute autre destination, le Client est invité à contacter directement la galerie.Les délais de livraison sont en moyenne de quinze (15) jours ouvrés à compter de l’expédition du l’œuvre. Ils peuvent varier en fonction de la zone géographique, du transporteur ou du mode de livraison choisi.Les délais mentionnés sont donnés à titre purement indicatif. Un éventuel retard de livraison ne saurait donner lieu à indemnité, pénalité ou annulation de la commande. Toutefois, si la commande n’a pas été expédiée dans un délai maximum de trente (30) jours après réception du paiement complet, le Client pourra procéder à l’annulation de sa commande. Dans ce cas, les sommes versées lui seront intégralement remboursées, sauf en cas de force majeure.\n\nARTICLE 9 – DÉLAI DE RÉTRACTATION\nConformément aux articles L.221-18 et suivants du Code de la Consommation, le Client dispose d’un délai de quatorze (14) jours à compter de la réception de l’œuvre pour exercer son droit de rétractation.\nPour exercer le droit de rétractation, le Client doit notifier par email à CutOff Gallery, sa décision de rétractation du présent contrat au moyen d'une déclaration dénuée d'ambiguïté (et doit retourner les œuvres dans le délai susmentionné, Le retour doit s’effectuer aux frais du Client, dans l’emballage d’origine, accompagné de la facture et du certificat d’authenticité. L’œuvre doit être en parfait état, sans détérioration..\nLe remboursement sera effectué dans un délai de vingt (20) jours ouvrables à compter de la réception et vérification du retour.Exception : les tirages montés sur support rigide (par exemple un contre-collage de type Dibond® ou toutes autres finitions spécifiques réalisées sur mesure) étant personnalisés, aucun droit de rétractation ne pourra s’appliquer.Les commandes passées par des professionnels ne sont pas éligibles au droit de rétractation. \n\nARTICLE 10 – GARANTIE LEGALE\nCutOff Gallery est tenu des défauts de conformité conformément aux articles L 217-4 et suivants du Code de la consommation et des vices cachés au sens des articles 1641 et suivants du Code civil.En cas de mise en œuvre de la garantie légale de conformité, le Client consommateur :bénéficie d’un délai de deux ans à compter de la délivrance de l’Œuvre pour agir,\n\npeut choisir entre la réparation ou le remplacement de l’Œuvre, sous réserve des conditions de coût prévues par la loi,\n\nest dispensé de rapporter la preuve de l’existence du défaut de conformité durant les 24 mois suivant la délivrance de l’Œuvre.\n\nLes photographies étant des œuvres d’art originales, certaines variations liées au tirage ou à l’encadrement ne sauraient être assimilées à des défauts de conformité.En cas de mise en œuvre de la garantie des vices cachés, si le Client parvient à prouver un vice caché, il peut choisir entre la résolution de la vente ou une réduction du prix de vente.Après livraison, il appartient au Client d’assurer une conservation et une installation adéquates de l’Œuvre.CutOff Gallery ne saurait être tenu responsable des dommages résultants, notamment :d’une exposition prolongée à la lumière directe du soleil,\n\nd’un environnement humide ou inadapté,\n\nd’une manipulation ou d’un accrochage incorrect,\n\nde l’utilisation de matériaux acides, des colles inadaptées ou des produits chimiques/abrasifs sur le tirage.\n\nou de toute détérioration due à un stockage inapproprié.\n\nLa garantie ne couvre pas les dommages liés à une utilisation ou une conservation non conforme aux recommandations générales de protection des tirages photographiques.En cas de litige pour quelque raison que ce soit, la responsabilité de CutOff Gallery est limitée aux seuls dommages matériels et directs et ne saurait excéder le montant versé par le Client pour l’œuvre concernée.\n\nARTICLE 11 – PROPRIÉTÉ INTELLECTUELLE\nL’acquisition d’un tirage ne confère au Client aucun droit de propriété intellectuelle sur l’œuvre.\nL’ensemble des droits de reproduction et de représentation demeure la propriété exclusive de l’auteur et/ou de CutOff Gallery.\nToute reproduction, représentation, diffusion ou utilisation publique non autorisée constitue une contrefaçon, susceptible de poursuites conformément aux articles L.111-3, L.122-4 et L.335-2 du Code de la Propriété Intellectuelle.\n\nARTICLE 12 – FORCE MAJEURE\nCutOff Gallery est en droit d'annuler toute commande, et est notamment délié de toute obligation, en cas de force majeure ou de non-respect des délais de ses propres fournisseurs ou donneurs d'ordres, de catastrophes naturelles, de fait du prince, empêchant selon les prévisions, soit la fabrication, soit la livraison des Œuvres. Sont notamment considérés comme cas de force majeure : les grèves, incendies, inondations, accidents de matériels ou d'outillage, pandémies, interruption de transports ou toutes autres modifications hors et dans l'entreprise empêchant l'exécution normale et prévisionnelle des ventes. \n\nARTICLE 13 – LOI APPLICABLE ET JURIDICTION COMPÉTENTE\nLes présentes CGV sont soumises au droit français.\nDans l'hypothèse d’un litige, le Vendeur et le Client s'engagent avant toute action judiciaire à rechercher une solution amiable. Tout litige relatif à leur interprétation ou à leur exécution relève de la compétence exclusive des juridictions françaises compétentes.Paris, 15 septembre 2025."
+        },
+        "en": {
+          "heading": "Terms and conditions",
+          "body": "TERMS AND CONDITIONS OF SALE – CutOff Gallery\n\nARTICLE 1 – PURPOSE AND ACCEPTANCE OF THE TERMS AND CONDITIONS\nThese General Terms and Conditions of Sale (hereinafter “GTC”) govern the contractual relationship between CutOff Gallery (hereinafter “CutOff Gallery” or “the Seller”) and any buyer (hereinafter “the Customer”) in connection with the sale of fine art photographic prints (hereinafter “the Work”)\nAny order placed for an art photograph featured on the websiteswww.cutoff.galleryand www.CutOffGallery.art implies prior, full, and unconditional acceptance of these GTC.\nCutOff Gallery reserves the right to modify these GTC at any time and without notice. The applicable GTC are those in effect on the date of the order. \n\nARTICLE 2 – PERSONAL DATA\nIn accordance with the French Data Protection Act of January 6, 1978, and the General Data Protection Regulation (GDPR), the Customer has the right to access, correct, and delete data concerning them.\nThese rights may be exercised in writing at the address listed on the website or via the contact form.\nThe data collected is used exclusively for order tracking and communications, such as newsletters, from CutOff Gallery. It is not transferred or sold to third parties.\n\nARTICLE 3 – NATURE OF THE WORKS\nThe photographic prints offered by CutOff Gallery are original works of art as defined by applicable regulations.\nEach print is:Signed by the artist,\n\nNumbered, with a maximum of thirty (30) copies in total, across all formats and media,\n\nAccompanied by a certificate of authenticity.\nThese works qualify for the tax status granted to works of art under Article 98 A of Annex 3 of the General Tax Code.\n\nARTICLE 4 – PRICES, TAXES, AND CUSTOMS DUTIES\nPrices are listed in euros (€), inclusive of all taxes (TTC), excluding framing costs and shipping charges.\nThe value-added tax (VAT) applicable to works of art is 5.5% in accordance with current tax legislation.For sales made outside the European Union, prices will be quoted exclusive of taxes. The Customer is considered the importer and remains responsible for paying any customs duties, local taxes, or import fees. These costs are not the responsibility of CutOff Gallery.All orders, regardless of their origin and destination, must be paid in euros.\n\nARTICLE 5 – PRINT SIZES\nThe dimensions of the photographic prints listed on the website correspond to the total dimensions of the paper. The User is advised that a white border may be added around the image for aesthetic purposes and to allow for the inclusion of the photographer’s visible signature. As a result, the actual size of the printed photograph may be slightly smaller than the stated size; however, this does not constitute a defect and does not give rise to a claim.\n\nARTICLE 6 – ORDER AND ACCEPTANCE\nThe ordering process is as follows:Contact the gallery by email.\n\nThe Client will be provided with a quote for the selected artwork, including shipping costs. Framing costs may be included at the Client’s request. The quote is valid for 15 business days.\n\nPayment of a deposit equal to 50% of the total price of the artwork, including shipping costs and, if applicable, framing costs if requested by the Customer. This deposit must be paid within a maximum of 10 business days from the date of order confirmation. After this period, CutOff Gallery reserves the right to make the artwork available again. Upon receipt of the deposit, CutOff Gallery will email the Customer a receipt confirming payment and the commitment to produce the artwork.\n\nOrder confirmation sent by CutOff Gallery to the Customer via email.\n\nPayment of the balance (50%) is due prior to shipment of the artwork. The artwork will be shipped within a maximum of 20 business days from the date CutOff Gallery receives full payment.\n\nBy placing an order, you agree to these Terms and Conditions.Please note that since the photographs are displayed on the screen on the CutOff Gallery website, there may be minor variations in color or appearance compared to the actual artwork delivered. CutOff Gallery shall not be held liable for such differences. \n\nARTICLE 7 – PAYMENT TERMS\nPayment for orders must be made exclusively by bank transfer to the IBAN provided by CutOff Gallery.\nPayment is due in two installments: a 50% deposit upon ordering, followed by the remaining 50% prior to shipment of the artwork.\nNo other form of payment will be accepted.\n\nARTICLE 8 – DELIVERY AND DELIVERY TIMES\nThe Customer is solely responsible for any failure or delay in delivery resulting from incomplete or incorrect entry of the delivery address information at the time of ordering.Any costs incurred for reshipping the order due to an error in the information provided by the Customer at the time of ordering shall be borne exclusively by the Customer.The artwork is carefully packaged by CutOff Gallery or a qualified partner in accordance with strict specifications, then entrusted to a specialized carrier (usually DHL Express, with insurance included). It is the Customer’s responsibility to inspect the artwork in the presence of the carrier. In the event of damage or breakage noted upon receipt, despite the precautions taken, the Customer is required to note reservations in writing on the delivery slip and to provide CutOff Gallery, within two business days, with a copy of the delivery slip indicating the reservations and photos of the artwork showing the damage. If the damage is confirmed by CutOff Gallery, it will cover the return shipping costs and arrange for a new shipment. No claims regarding damage will be considered if the conditions specified above are not fully met by the Customer. Delivery areas:Europe and the United Kingdom,\n\nNorth America, South America\n\nAsia.\n\nAfrica\n\nAustralia\n\nFor any other destination, the Customer is asked to contact the gallery directly.Delivery times average fifteen (15) business days from the date the artwork is shipped. They may vary depending on the geographic region, the carrier, or the selected shipping method.The delivery times mentioned are provided for informational purposes only. Any delay in delivery shall not give rise to compensation, penalties, or cancellation of the order. However, if the order has not been shipped within a maximum of thirty (30) days after receipt of full payment, the Customer may cancel the order. In such a case, the amounts paid will be fully refunded, except in cases of force majeure.\n\nARTICLE 9 – WITHDRAWAL PERIOD\nIn accordance with Articles L.221-18 et seq. of the French Consumer Code, the Customer has a period of fourteen (14) days from receipt of the artwork to exercise their right of withdrawal.\nTo exercise the right of withdrawal, the Customer must notify CutOff Gallery by email of their decision to withdraw from this contract by means of an unambiguous statement (and must return the artwork within the aforementioned period. The return must be made at the Customer’s expense, in the original packaging, accompanied by the invoice and the certificate of authenticity. The artwork must be in perfect condition, with no damage.\nThe refund will be issued within twenty (20) business days of receipt and verification of the return.Exception: Since prints mounted on rigid backing (such as Dibond® laminates or any other custom finishes) are personalized, the right of withdrawal does not apply.Orders placed by professionals are not eligible for the right of withdrawal. \n\nARTICLE 10 – LEGAL WARRANTY\nCutOff Gallery is liable for lack of conformity in accordance with Articles L 217-4 et seq. of the French Consumer Code and for latent defects within the meaning of Articles 1641 et seq. of the French Civil Code.If the statutory warranty of conformity is invoked, the consumer customer:has two years from the date of publication of the Work to take legal action,\n\nmay choose between repair or replacement of the Work, subject to the cost provisions set forth by law,\n\nis not required to provide evidence of the existence of the lack of conformity during the 24 months following delivery of the Work.\n\nSince photographs are original works of art, certain variations resulting from the printing or framing process should not be considered defects.If the warranty against hidden defects is invoked, and the Customer is able to prove the existence of a hidden defect, the Customer may choose between rescission of the sale or a reduction in the purchase price.After delivery, it is the Customer’s responsibility to ensure that the Work is properly stored and installed.CutOff Gallery shall not be held liable for any resulting damages, including but not limited to:prolonged exposure to direct sunlight,\n\ndue to a damp or unsuitable environment,\n\ndue to improper handling or mounting,\n\nthe use of acidic materials, unsuitable adhesives, or chemicals/abrasives on the print.\n\nor any damage caused by improper storage.\n\nThe warranty does not cover damage resulting from use or storage that does not comply with general guidelines for the care of photographic prints.In the event of a dispute for any reason whatsoever, CutOff Gallery’s liability is limited solely to direct property damage and shall not exceed the amount paid by the Customer for the artwork in question.\n\nARTICLE 11 – INTELLECTUAL PROPERTY\nThe purchase of a print does not confer any intellectual property rights in the work upon the Customer.\nAll rights of reproduction and public display remain the exclusive property of the author and/or CutOff Gallery.\nAny unauthorized reproduction, public display, distribution, or public use constitutes an infringement and may be subject to legal action in accordance with Articles L.111-3, L.122-4, and L.335-2 of the Intellectual Property Code.\n\nARTICLE 12 – FORCE MAJEURE\nCutOff Gallery is entitled to cancel any order and is, in particular, released from any obligation in the event of force majeure or failure by its own suppliers or contractors to meet deadlines, natural disasters, or acts of state, which, according to reasonable expectations, prevent either the production or the delivery of the Works. The following are specifically considered cases of force majeure: strikes, fires, floods, accidents involving equipment or tools, pandemics, transportation disruptions, or any other changes within or outside the company that prevent the normal and expected execution of sales. \n\nARTICLE 13 – GOVERNING LAW AND JURISDICTION\nThese Terms and Conditions are governed by French law.\nIn the event of a dispute, the Seller and the Customer agree to seek an amicable resolution before taking any legal action. Any dispute arising from their interpretation or enforcement shall fall within the exclusive jurisdiction of the competent French courts.Paris, September 15, 2025."
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Conditions Generales | Découvrez, achetez, profitez – Commandez dès maintenant",
+          "description": "Découvrez les Conditions Générales de Vente de CutOff Gallery, spécialiste en tirages photographiques d’art, avec informations sur commandes, livraisons et protections des données."
+        },
+        "en": {
+          "title": "Terms and Conditions | Discover, buy, enjoy – Order now",
+          "description": "Read the Terms and Conditions of CutOff Gallery, a specialist in fine art photographic prints, for information on orders, shipping, and data protection."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    },
+    "legal": {
+      "path": "/mentions-legales",
+      "translations": {
+        "fr": {
+          "heading": "Mentions légales",
+          "body": "MENTIONS LÉGALES – CutOff Gallery\n\n1. ÉDITEUR DU SITENom / Dénomination sociale : CutOff Gallery\nResponsable de publication : Martin Basdevant\n\nForme juridique : SASU\nNuméro SIRET / RCS : 987 983 590\nNuméro de TVA intracommunautaire : FR61987983590\n\n2. HÉBERGEMENTNom de l’hébergeur : Squarespace\nAdresse postale de l’hébergeur : Squarespace House, Ship Street Great, Dublin 8, D08 N12C, Irlande\n\n3. PROPRIÉTÉ INTELLECTUELLEL’ensemble du contenu du site www.cutoff.gallery (textes, photographies, images, graphismes, logos, vidéos, sons, icônes) est protégé par le Code de la Propriété Intellectuelle. Toute reproduction, représentation, modification, publication, transmission ou dénaturation, totale ou partielle, par quelque procédé que ce soit, et sur quelque support que ce soit, est interdite sans autorisation écrite préalable de CutOff Gallery ou des titulaires des droits concernés.\n\n4. DONNÉES PERSONNELLESConformément à la loi Informatique et Libertés du 6 janvier 1978 et au Règlement Général sur la Protection des Données (RGPD), le Client dispose d’un droit d’accès, de rectification et de suppression des données le concernant. Ces droits peuvent être exercés par écrit à l’adresse mentionnée sur le site ou via le formulaire de contact. Les données collectées sont utilisées exclusivement pour le suivi des commandes et les communications, type newsletter, émanant de CutOff Gallery. Elles ne font l’objet d’aucune cession ni commercialisation auprès de tiers.\n\n5. COOKIESLe site www.CutOffGallery.art peut utiliser des cookies à des fins de statistiques et de fonctionnement. Le Client peut paramétrer son navigateur pour accepter ou refuser les cookies. Le refus de certains cookies peut limiter l’accès à certaines fonctionnalités du site.\n\n6. RESPONSABILITÉCutOff Gallery s’efforce d’assurer l’exactitude et la mise à jour des informations diffusées sur le site. Toutefois, la Galerie ne saurait être tenue responsable des erreurs, omissions ou interruptions de service, ni des dommages directs ou indirects pouvant résulter de l’accès ou de l’utilisation du site."
+        },
+        "en": {
+          "heading": "Legal notice",
+          "body": "LEGAL NOTICE – CutOff Gallery\n\n1. WEBSITE PUBLISHERName / Company Name: CutOff Gallery\nPublisher: Martin Basdevant\n\nLegal Form: SASU\nSIRET / RCS Number: 987 983 590\nEU VAT Number: FR61987983590\n\n2. ACCOMMODATIONHosting provider name: Squarespace\nHosting provider mailing address: Squarespace House, Great Ship Street, Dublin 8, D08 N12C, Ireland\n\n3. INTELLECTUAL PROPERTYAll content on the website www.cutoff.gallery (text, photographs, images, graphics, logos, videos, audio, and icons) is protected by intellectual property law. Any reproduction, representation, modification, publication, transmission, or distortion, in whole or in part, by any means whatsoever and on any medium whatsoever, is prohibited without the prior written authorization of CutOff Gallery or the relevant rights holders.\n\n4. PERSONAL INFORMATIONIn accordance with the French Data Protection Act of January 6, 1978, and the General Data Protection Regulation (GDPR), the Customer has the right to access, correct, and delete their personal data. These rights may be exercised in writing at the address listed on the website or via the contact form. The data collected is used exclusively for order tracking and communications, such as newsletters, from CutOff Gallery. It is not transferred or sold to third parties.\n\n5. COOKIESThe website www.CutOffGallery.art may use cookies for statistical and operational purposes. Customers can configure their browser to accept or reject cookies. Rejecting certain cookies may limit access to certain features of the website.\n\n6. LIABILITYCutOff Gallery strives to ensure that the information provided on the website is accurate and up to date. However, the Gallery shall not be held liable for any errors, omissions, or service interruptions, nor for any direct or indirect damages that may result from accessing or using the website."
+        }
+      },
+      "seo": {
+        "fr": {
+          "title": "Mentions Légales | Consultez nos mentions légales, en savoir plus ou contactez-nous.",
+          "description": "Découvrez les mentions légales de CutOff Gallery, garantissant la conformité, la propriété intellectuelle et la protection des données pour une expérience transparente."
+        },
+        "en": {
+          "title": "Legal Notice | View our legal notice, learn more, or contact us.",
+          "description": "Read CutOff Gallery’s legal notices, which ensure compliance, intellectual property protection, and data protection for a transparent experience."
+        }
+      },
+      "socialArtworkId": "daft-punk"
+    }
+  }
+}

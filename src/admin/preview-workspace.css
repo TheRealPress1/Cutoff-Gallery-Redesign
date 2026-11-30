@@ -1,0 +1,40 @@
+/* The page fills the workspace; only the device toolbar sits above it. */
+.admin-builder .admin-main.is-preview { padding: 0; overflow: hidden; }
+.admin-main.is-preview .admin-workspace-fieldset { height: 100%; min-height: 0; }
+.admin-draft-preview { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+.admin-builder.is-preview-navigation-hidden .admin-editor-rail,
+.admin-builder.is-previewing .admin-editor-statusbar { display: none; }
+.admin-builder .admin-preview-controls { flex: 0 0 52px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 16px; min-height: 52px; margin: 0; padding: 0 18px; background: #fff; border-bottom: 1px solid var(--admin-line); }
+.admin-preview-page-controls, .admin-preview-actions { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.admin-preview-actions { justify-content: flex-end; }
+.admin-preview-page-controls select { max-width: 150px; height: 34px; border: 0; background-color: #fff; color: var(--admin-ink); padding: 0 12px; font-size: 12px; }
+.admin-builder .admin-preview-icon { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; color: #444; border-radius: 3px; }
+.admin-preview-icon:hover { background: #f2f2f2; }
+.admin-builder .admin-preview-controls .admin-segment { gap: 2px; padding: 3px; background: #f2f2f2; }
+.admin-builder .admin-preview-controls .admin-segment button { width: 38px; min-height: 32px; padding: 6px; display: grid; place-items: center; color: #777; }
+.admin-builder .admin-preview-controls .admin-segment button[aria-pressed="true"] { color: #111; background: #fff; box-shadow: 0 1px 3px #00000012; }
+.admin-builder .admin-preview-stage { position: relative; flex: 1; min-height: 0; height: auto; border: 0; padding: 0; overflow: hidden; background: #eaeaea; }
+.admin-preview-feedback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; padding: 24px; text-align: center; color: #666; background: #f5f5f5; }
+.admin-preview-feedback p { max-width: 440px; margin: 0; font-size: 13px; line-height: 1.6; }
+.admin-preview-feedback.is-error { color: #6c473e; }
+.admin-preview-feedback .admin-button { font-size: 12px; }
+.admin-preview-sign-in { font-size: 12px; text-underline-offset: 3px; }
+.admin-preview-frame { position: relative; margin: 0 auto; overflow: hidden; }
+.admin-builder .admin-preview-stage iframe { display: block; position: absolute; inset: 0 auto auto 0; margin: 0; min-height: 0; max-width: none; border: 0; transform-origin: top left; background: #fff; box-shadow: none; }
+.admin-builder .admin-preview-stage.is-mobile iframe { max-width: none; }
+.admin-preview-unsaved { flex-shrink: 0; margin: 0; padding: 9px 18px; color: #6d531e; background: #fff7e8; border-bottom: 1px solid #eee0c4; font-size: 11px; }
+.admin-builder.is-preview-expanded .admin-header,
+.admin-builder.is-preview-expanded .admin-editor-rail,
+.admin-builder.is-preview-expanded .admin-preview-controls,
+.admin-builder.is-preview-expanded .admin-editor-content > .admin-status,
+.admin-builder.is-preview-expanded .admin-editor-content > .admin-deployment { display: none; }
+.admin-preview-exit { position: fixed; top: 14px; right: 14px; z-index: 10; width: 40px; height: 40px; display: grid; place-items: center; background: #fff; color: #222; border: 1px solid #ddd; border-radius: 50%; box-shadow: 0 2px 12px #00000012; }
+.admin-preview-exit:hover { background: #efefef; }
+@media (max-width: 760px) {
+  .admin-builder .admin-preview-controls { gap: 8px; padding: 0 8px; grid-template-columns: minmax(0, 1fr) auto auto; }
+  .admin-preview-page-controls, .admin-preview-actions { gap: 2px; }
+  .admin-preview-page-controls select { width: 100%; max-width: 125px; font-size: 11px; padding-left: 5px; }
+  .admin-preview-unsaved { padding: 8px 12px; }
+  .admin-builder .admin-preview-controls .admin-segment button { width: 30px; }
+  .admin-builder .admin-preview-icon { width: 30px; flex-basis: 30px; }
+}

@@ -19,25 +19,31 @@ import HomePage from "./components/HomePage.jsx";
 import SiteHeader from "./components/SiteHeader.jsx";
 import { useLanguage } from "./i18n.jsx";
 import { useTheme } from "./theme.jsx";
-import { artworks } from "./data/artworks.js";
+import { useContent } from "./content/ContentProvider.jsx";
+import { artworkImageStyle, artworkTextStyle } from './content/artwork-presentation.js';
+import './content/artwork-presentation.css';
 import InquiryComposer from "./components/InquiryComposer.jsx";
-import { photographers } from "./data/photographers.js";
+import { photographers as legacyPhotographers } from "./data/photographers.js";
+import { resolveRoute } from '../shared/seo.mjs';
+import SeoHead from './seo/SeoHead.jsx';
+import { locationPath, artworkPath, internalHref, interceptNavigation } from './seo/navigation.js';
+import ArtworkPage from './components/ArtworkPage.jsx';
+import EditorialPage, { PhotographerIndex, NotFoundPage } from './components/EditorialPage.jsx';
 import { localizeArtwork, localizePhotographer } from "./data/translations.js";
 import "./museum-theme.css";
+import "./components/client-refinements.css";
 
 const GalleryScene = lazy(() => import("./components/GalleryScene.jsx"));
 
-const readMainRoute = () => {
-  if (window.location.hash === "#/about") return "about";
-  if (window.location.hash === "#/collection") return "collection";
-  if (window.location.hash === "#/gallery") return "gallery";
-  return "home";
+const resolvedLocation = (content) => {
+  const route = resolveRoute(content, locationPath());
+  return route.type === 'redirect' ? resolveRoute(content, route.to) : route;
 };
-
-const readPhotographerRoute = () => {
-  const prefix = "#/photographers/";
-  const id = window.location.hash.startsWith(prefix) ? window.location.hash.slice(prefix.length) : null;
-  return Object.hasOwn(photographers, id) ? id : null;
+const routeView = (route) => route.type === 'page' ? route.id : route.type === 'photographer' ? 'home' : route.type;
+const readMainRoute = (content) => routeView(resolvedLocation(content));
+const readPhotographerRoute = (content) => {
+  const route = resolvedLocation(content);
+  return route.type === 'photographer' ? route.id : null;
 };
 
 function Modal({ children, onClose, className = "", label, fullScreen = false }) {
@@ -115,7 +121,7 @@ function ArtworkDetail({ artwork, onClose, onInquire, onPhotographer }) {
   return (
     <Modal onClose={onClose} className="artwork-modal" label={artwork.title}>
       <PrintViewer artwork={artwork} />
-      <div className="detail-copy">
+      <div className="detail-copy" style={artworkTextStyle(artwork)}>
         <h2>{artwork.artist}</h2>
         <p className="detail-title">{artwork.title}</p>
         <p className="detail-location">
@@ -126,7 +132,7 @@ function ArtworkDetail({ artwork, onClose, onInquire, onPhotographer }) {
         <dl className="detail-specs">
           <div>
             <dt>{t("Édition", "Edition")}</dt>
-            <dd>{t("Limitée à 30 exemplaires", "Limited to 30")}</dd>
+            <dd>{t(`Limitée à ${artwork.editionSize} exemplaires`, `Limited to ${artwork.editionSize} prints`)}</dd>
           </div>
           <div>
             <dt>{t("Technique", "Medium")}</dt>
@@ -138,7 +144,7 @@ function ArtworkDetail({ artwork, onClose, onInquire, onPhotographer }) {
           </div>
           <div>
             <dt>{t("Disponibilité et encadrement", "Availability & framing")}</dt>
-            <dd>{t("Sur demande", "On inquiry")}</dd>
+            <dd>{artwork.availability || t("Sur demande", "On inquiry")}</dd>
           </div>
         </dl>
         <button className="dark-button" onClick={() => onInquire(artwork)}>
@@ -172,14 +178,23 @@ function Inquiry({ artwork, onClose }) {
 export default function App() {
   const { language, t } = useLanguage();
   const { theme: museumTheme } = useTheme();
-  const localizedArtworks = useMemo(() => artworks.map((artwork) => localizeArtwork(artwork, language)), [language]);
-  const [activeIndex, setActiveIndex] = useState(0);
+  const { document: sourceContent, preview } = useContent();
+  const content = useMemo(() => ({ ...sourceContent, photographers: sourceContent.photographers || legacyPhotographers }), [sourceContent]);
+  const photographers = content.photographers;
+  const [routePath, setRoutePath] = useState(() => resolvedLocation(content).path);
+  const pageRoute = resolveRoute(content, routePath);
+  const artworks = content.artworks;
+  const galleryArtworks = useMemo(() => content.museum.artworkIds.map((id) => artworks.find((work) => work.id === id)), [artworks, content.museum.artworkIds]);
+  const catalogueIndex = useCallback((galleryIndex) => artworks.findIndex((work) => work.id === galleryArtworks[galleryIndex]?.id), [artworks, galleryArtworks]);
+  const localizedArtworks = useMemo(() => artworks.map((artwork) => localizeArtwork(artwork, language)), [artworks, language]);
+  const [activeIndex, setActiveIndex] = useState(() => Math.max(0, artworks.findIndex(work => work.id === resolvedLocation(content).id)));
   const [viewedIndex, setViewedIndex] = useState(0);
   const [navigationId, setNavigationId] = useState(0);
-  const [view, setView] = useState(readMainRoute);
+  const [view, setView] = useState(() => readMainRoute(content));
   const currentView = useRef(view);
   currentView.current = view;
   const [ready, setReady] = useState(false);
+  const [navigationReady, setNavigationReady] = useState(false);
   const [focused, setFocused] = useState(false);
   const [inspecting, setInspecting] = useState(false);
   const [detailZoom, setDetailZoom] = useState(false);
@@ -189,7 +204,7 @@ export default function App() {
   const approachTimer = useRef(null);
   const museumLabel = useRef(null);
   const [modal, setModal] = useState(null);
-  const [photographerId, setPhotographerId] = useState(readPhotographerRoute);
+  const [photographerId, setPhotographerId] = useState(() => readPhotographerRoute(content));
   const photographer = localizePhotographer(photographers[photographerId], language);
   const profileRoute = useRef(photographerId);
   const currentModal = useRef(modal);
@@ -203,16 +218,8 @@ export default function App() {
   const selected = localizedArtworks[activeIndex];
   const viewed = localizedArtworks[viewedIndex];
   useEffect(() => {
-    document.title = photographerId
-      ? `${photographers[photographerId].name} — Cut Off Gallery`
-      : view === "about"
-        ? "About — Cut Off Gallery"
-        : view === "collection"
-          ? t("La collection — Cut Off Gallery", "The collection — Cut Off Gallery")
-          : view === "gallery"
-            ? t("La galerie — Cut Off Gallery", "The gallery — Cut Off Gallery")
-            : "Cut Off Gallery";
-  }, [photographerId, view, t]);
+    window.dispatchEvent(new CustomEvent('gallery:routechange', { detail: { path: routePath } }));
+  }, [routePath]);
   const cancelApproach = useCallback(() => {
     clearTimeout(approachTimer.current);
     approachTimer.current = null;
@@ -231,54 +238,71 @@ export default function App() {
     setImmersive(false);
     requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "instant" }));
   }, [cancelApproach]);
-  const navigateToView = useCallback((nextView, replace = false) => {
-    const hash = nextView === "home" ? "" : `#/${nextView}`;
-    const alreadyHere = window.location.hash === hash
-      || (nextView === "home" && window.location.hash === "#/");
-    if (!alreadyHere) {
-      window.history[replace ? "replaceState" : "pushState"](
-        { ...window.history.state, cutoffProfile: false },
-        "",
-        window.location.pathname + window.location.search + hash,
-      );
+  const navigateToPath = useCallback((requestedPath, replace = false) => {
+    let next = resolveRoute(content, requestedPath);
+    if (next.type === 'redirect') next = resolveRoute(content, next.to);
+    const href = internalHref(next.path);
+    if (window.location.pathname + window.location.search + window.location.hash !== href) {
+      window.history[replace ? 'replaceState' : 'pushState']({ cutoffProfile: false }, '', href);
     }
-    profileRoute.current = null;
-    setPhotographerId(null);
-    showMainView(nextView);
-  }, [showMainView]);
+    profileReturn.current = null;
+    profileWasOpen.current = false;
+    profileRoute.current = next.type === 'photographer' ? next.id : null;
+    setPhotographerId(profileRoute.current);
+    setRoutePath(next.path);
+    if (next.type === 'artwork') {
+      const index = artworks.findIndex(work => work.id === next.id);
+      if (index >= 0) { setActiveIndex(index); setViewedIndex(index); }
+    }
+    showMainView(routeView(next));
+  }, [content, artworks, showMainView]);
+  const navigateToView = useCallback((nextView, replace = false) => {
+    navigateToPath(content.pages?.[nextView]?.path || (nextView === 'home' ? '/' : `/${nextView}`), replace);
+  }, [navigateToPath, content]);
   const closeModal = useCallback(() => {
     setModal(null);
     cancelApproach();
   }, [cancelApproach]);
   useEffect(() => {
     const syncRoute = () => {
-      const id = readPhotographerRoute();
+      const next = resolvedLocation(content);
+      if (window.location.hash.startsWith('#/') || locationPath() !== next.path) {
+        window.history.replaceState(window.history.state, '', internalHref(next.path));
+      }
+      setRoutePath(next.path);
+      const id = next.type === 'photographer' ? next.id : null;
       if (id) {
-        if (!profileRoute.current) {
-          profileReturn.current = { modal: currentModal.current, element: document.activeElement };
-        }
+        if (!profileRoute.current) profileReturn.current = { modal: currentModal.current, element: document.activeElement };
         setModal(null);
       } else {
-        const nextView = readMainRoute();
-        // A profile returns to its existing viewing context. Main-page history
-        // changes instead reset the room and open the requested page at the top.
+        const nextView = routeView(next);
         if (nextView !== currentView.current) showMainView(nextView);
+        if (next.type === 'artwork') {
+          const index = artworks.findIndex(work => work.id === next.id);
+          if (index >= 0) { setActiveIndex(index); setViewedIndex(index); }
+        }
       }
       profileRoute.current = id;
       setPhotographerId(id);
     };
-    window.addEventListener("popstate", syncRoute);
-    window.addEventListener("hashchange", syncRoute);
+    const requestedNavigation = event => { if (typeof event.detail?.path === 'string') navigateToPath(event.detail.path); };
+    syncRoute();
+    window.addEventListener('gallery:navigate', requestedNavigation);
+    window.addEventListener('popstate', syncRoute);
+    window.addEventListener('hashchange', syncRoute);
+    setNavigationReady(true);
     return () => {
-      window.removeEventListener("popstate", syncRoute);
-      window.removeEventListener("hashchange", syncRoute);
+      window.removeEventListener('gallery:navigate', requestedNavigation);
+      window.removeEventListener('popstate', syncRoute);
+      window.removeEventListener('hashchange', syncRoute);
     };
-  }, [showMainView]);
+  }, [content, artworks, showMainView, navigateToPath]);
   const openPhotographer = useCallback((profile) => {
     profileReturn.current = { modal, element: document.activeElement };
     cancelApproach();
     setModal(null);
-    window.history.pushState({ ...window.history.state, cutoffProfile: true }, "", `#/photographers/${profile.id}`);
+    window.history.pushState({ ...window.history.state, cutoffProfile: true }, '', internalHref(`/photographes/${profile.id}`));
+    setRoutePath(`/photographes/${profile.id}`);
     profileRoute.current = profile.id;
     setPhotographerId(profile.id);
   }, [modal, cancelApproach]);
@@ -327,14 +351,15 @@ export default function App() {
   const move = useCallback(
     (direction) => {
       cancelApproach();
-      const index = (viewedIndex + direction + artworks.length) % artworks.length;
+      const galleryIndex = galleryArtworks.findIndex((work) => work.id === artworks[viewedIndex]?.id);
+      const index = catalogueIndex((galleryIndex + direction + galleryArtworks.length) % galleryArtworks.length);
       setActiveIndex(index);
       setViewedIndex(index);
       setNavigationId((id) => id + 1);
       setFocused(false);
       setInspecting(false);
     },
-    [cancelApproach, viewedIndex],
+    [cancelApproach, viewedIndex, artworks, galleryArtworks, catalogueIndex],
   );
   const openWork = useCallback(
     (index, inGallery = false) => {
@@ -344,9 +369,13 @@ export default function App() {
       setNavigationId((id) => id + 1);
       // Replace the profile entry rather than going Back asynchronously: a
       // pending history event must not restore Collection over this artwork.
+      if (inGallery && !galleryArtworks.some(work => work.id === artworks[index]?.id)) {
+        navigateToPath(artworkPath(artworks[index]));
+        return;
+      }
       if (inGallery) navigateToView("gallery", true);
       if (view !== "gallery" && !inGallery) {
-        setModal("artwork");
+        navigateToPath(artworkPath(artworks[index]));
         return;
       }
       setFocused(true);
@@ -358,15 +387,17 @@ export default function App() {
         approachTimer.current = null;
       }, 1150);
     },
-    [view, reducedMotion, cancelApproach, navigateToView],
+    [view, reducedMotion, cancelApproach, navigateToView, navigateToPath, artworks, galleryArtworks],
   );
   const navigate = useCallback(
     (direction) => {
-      if (inspecting)
-        openWork((activeIndex + direction + artworks.length) % artworks.length);
+      if (inspecting) {
+        const galleryIndex = galleryArtworks.findIndex((work) => work.id === artworks[activeIndex]?.id);
+        openWork(catalogueIndex((galleryIndex + direction + galleryArtworks.length) % galleryArtworks.length));
+      }
       else move(direction);
     },
-    [inspecting, activeIndex, openWork, move],
+    [inspecting, activeIndex, openWork, move, artworks, galleryArtworks, catalogueIndex],
   );
   const inquire = useCallback(
     (artwork) => {
@@ -374,7 +405,7 @@ export default function App() {
       setInquiryArtwork(artwork ? artworks.find((work) => work.id === artwork.id) : null);
       setModal("inquiry");
     },
-    [cancelApproach],
+    [cancelApproach, artworks],
   );
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -447,16 +478,18 @@ export default function App() {
   }, [immersive]);
   return (
     <>
+    <SeoHead document={content} path={routePath} language={language} preview={preview} />
     <div
       className={`site-shell ${view === "gallery" ? "museum-mode" : view === "about" ? "about-mode" : view === "collection" ? "collection-mode" : "home-mode"} ${immersive ? "immersive-mode" : ""} ${approaching ? "approaching-artwork" : ""} ${inspecting ? "inspecting-artwork" : ""}`}
       data-theme={museumTheme}
+      data-content-preview={preview ? 'draft' : 'published'} data-navigation-ready={navigationReady ? 'true' : undefined}
       inert={Boolean(photographer)}
       aria-hidden={photographer ? true : undefined}
     >
       <SiteHeader
         view={view}
         onNavigate={navigateToView}
-        onInquire={() => inquire(null)}
+        onInquire={() => navigateToView('contact')}
         immersive={immersive}
       />
       <main>
@@ -474,10 +507,10 @@ export default function App() {
         )}
         {view === "home" ? (
           <HomePage
-            artworks={localizedArtworks}
+            document={content}
             onOpenArtwork={openWork}
             onAbout={() => navigateToView("about")}
-            onInquire={() => inquire(null)}
+            onInquire={() => navigateToView('contact')}
             onGallery={() => navigateToView("gallery")}
             reducedMotion={reducedMotion}
           />
@@ -486,14 +519,16 @@ export default function App() {
             className="exhibition"
             aria-label={t("Exposition photographique interactive", "Interactive photography exhibition")}
           >
+            <h1 className="home-sr-only">{content.pages?.gallery?.translations?.[language]?.heading || t('La galerie', 'The gallery')}</h1>
             <div className="gallery-viewport">
               <Suspense fallback={null}>
                 <GalleryScene
-                  artworks={artworks}
-                  activeIndex={activeIndex}
+                  artworks={galleryArtworks}
+                  activeIndex={galleryArtworks.findIndex((work) => work.id === artworks[activeIndex]?.id)}
                   navigationId={navigationId}
-                  onViewChange={setViewedIndex}
-                  onSelect={openWork}
+                  onViewChange={(index) => setViewedIndex(catalogueIndex(index))}
+                  onSelect={(index) => openWork(catalogueIndex(index))}
+                  onOpenPrint={() => setModal("artwork")}
                   onNavigate={navigate}
                   onBackgroundClick={() => detailZoom ? setDetailZoom(false) : leaveInspection()}
                   onReady={(supportsDetail = true) => {
@@ -587,10 +622,8 @@ export default function App() {
           </section>
         ) : view === "collection" ? (
           <section className="collection" aria-label={t("Toutes les photographies", "All photographs")}>
+            <h1 className="home-sr-only">{content.pages?.collection?.translations?.[language]?.heading || t('La collection', 'The collection')}</h1>
             <div className="collection-heading">
-              <span className="eyebrow">
-                {t("ŒUVRES CHOISIES", "SELECTED WORKS")}
-              </span>
               <button
                 className="text-button"
                 onClick={() => navigateToView("gallery")}
@@ -600,13 +633,14 @@ export default function App() {
             </div>
             <div className="collection-grid">
               {localizedArtworks.map((art, i) => (
-                <button
+                <a
                   className="collection-card"
                   key={art.id}
-                  onClick={() => openWork(i)}
+                  href={internalHref(artworkPath(art))}
+                  onClick={event => interceptNavigation(event, () => openWork(i))}
                 >
                   <div className="collection-image">
-                    <img src={art.image} alt={art.title} loading="lazy" />
+                    <img src={art.image} alt={art.seo?.[language]?.imageAlt || art.title} loading="lazy" style={artworkImageStyle(art)} />
                     <span className="collection-view">
                       {t("Découvrir l’œuvre", "Discover the piece")} <ArrowUpRight size={16} />
                     </span>
@@ -621,10 +655,19 @@ export default function App() {
                     </div>
                     <ArrowUpRight size={18} />
                   </div>
-                </button>
+                </a>
               ))}
             </div>
+            <a className="collection-photographers-link" href={internalHref('/photographes')} onClick={event => interceptNavigation(event, () => navigateToPath('/photographes'))}>{t('Découvrir les photographes', 'Meet the photographers')}</a>
           </section>
+        ) : view === 'artwork' ? (
+          <ArtworkPage artwork={selected} photographer={photographers[selected.photographerId]} interview={content.interviews?.[selected.interviewId]} onExplore={() => setModal('artwork')} onInquire={inquire} onPhotographer={openPhotographer} onCollection={() => navigateToView('collection')} onGallery={galleryArtworks.some(work => work.id === selected.id) ? () => openWork(activeIndex, true) : undefined} />
+        ) : view === 'photographers' ? (
+          <PhotographerIndex photographers={photographers} onOpen={openPhotographer} />
+        ) : ['contact', 'terms', 'legal'].includes(view) ? (
+          <EditorialPage page={content.pages?.[view] || { path: '/contact' }} onInquire={inquire} onCollection={() => navigateToView('collection')} />
+        ) : view === 'not-found' ? (
+          <NotFoundPage onHome={() => navigateToView('home')} />
         ) : (
           <AboutPage
             onInquire={inquire}
@@ -652,7 +695,7 @@ export default function App() {
         onBack={closePhotographer}
         onSelectArtwork={(artwork) => {
           profileReturn.current = { focusInspection: true };
-          openWork(artworks.findIndex((work) => work.id === artwork.id), true);
+          navigateToPath(artworkPath(artwork));
         }}
       />
     )}

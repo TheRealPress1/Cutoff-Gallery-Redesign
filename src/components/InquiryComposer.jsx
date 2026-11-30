@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { ArrowUpRight, Check, Copy, Paperclip } from "lucide-react";
 import { useLanguage } from "../i18n.jsx";
+import { artworkImageStyle } from '../content/artwork-presentation.js';
 import { galleryEmail } from "../data/contact.js";
 import { prepareInquiryEmail } from "../lib/inquiry.js";
 import "./inquiry-composer.css";
@@ -116,7 +117,7 @@ export default function InquiryComposer({ artwork }) {
           <aside className="composer-artwork" aria-label={t("L’œuvre qui vous intéresse", "The work you’re asking about")}>
             <figure className="composer-print">
               <span className="composer-paperclip" aria-hidden="true"><Paperclip size={44} strokeWidth={1.1} /></span>
-              <img src={artwork.image} alt={artwork.title} />
+              <img src={artwork.image} alt={artwork.title} style={artworkImageStyle(artwork)} />
               <figcaption>
                 <strong>{artwork.artist}</strong>
                 <span>{artwork.photographer} · {artwork.year}</span>

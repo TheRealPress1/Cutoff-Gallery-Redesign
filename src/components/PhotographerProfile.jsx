@@ -1,9 +1,11 @@
 import { useEffect, useRef } from 'react';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '../i18n.jsx';
+import { artworkImageStyle } from '../content/artwork-presentation.js';
 import AppearanceControls from './AppearanceControls.jsx';
 import GalleryLogo from './GalleryLogo.jsx';
 import './photographer-profile.css';
+import { artworkPath, internalHref, interceptNavigation } from '../seo/navigation.js';
 
 const normalizedName = (value) => String(value || '').normalize('NFKC').trim().toLocaleLowerCase();
 
@@ -103,15 +105,15 @@ export default function PhotographerProfile({ photographer, artworks = [], onBac
             </div>
             <div className="photographer-profile-work-list">
               {works.map((artwork) => (
-                <button
+                <a
+                  href={internalHref(artworkPath(artwork))}
                   key={artwork.id || artwork.title}
-                  type="button"
                   className="photographer-profile-work"
-                  onClick={() => onSelectArtwork?.(artwork)}
+                  onClick={event => interceptNavigation(event, () => onSelectArtwork?.(artwork))}
                   aria-label={t(`Voir ${artwork.title}${artwork.year ? `, ${artwork.year}` : ''}`, `View ${artwork.title}${artwork.year ? `, ${artwork.year}` : ''}`)}
                 >
                   <span className="photographer-profile-work-image">
-                    <img src={artwork.image} alt="" loading="lazy" decoding="async" />
+                    <img src={artwork.image} alt="" loading="lazy" decoding="async" style={artworkImageStyle(artwork)} />
                   </span>
                   <span className="photographer-profile-work-copy">
                     {(artwork.location || artwork.year) && <span className="photographer-profile-work-place">
@@ -122,7 +124,7 @@ export default function PhotographerProfile({ photographer, artworks = [], onBac
                     {artwork.medium && <span className="photographer-profile-work-medium">{artwork.medium}</span>}
                     <span className="photographer-profile-work-link">{t('Voir la photographie', 'View photograph')} <ArrowUpRight size={19} strokeWidth={1.4} aria-hidden="true" /></span>
                   </span>
-                </button>
+                </a>
               ))}
             </div>
           </section>

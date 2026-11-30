@@ -5,6 +5,7 @@ import { useLanguage } from "../i18n.jsx";
 import GalleryLogo from "./GalleryLogo.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
 import "./site-header.css";
+import { internalHref } from "../seo/navigation.js";
 
 export default function SiteHeader({ view, onNavigate, onInquire, immersive = false }) {
   const { language, setLanguage, t } = useLanguage();
@@ -17,7 +18,7 @@ export default function SiteHeader({ view, onNavigate, onInquire, immersive = fa
   const navRef = useRef(null);
   const indicatorRef = useRef(null);
   const indicatorReadyRef = useRef(false);
-  const current = view === "home" ? "collection" : view;
+  const current = ['home', 'artwork'].includes(view) ? 'collection' : view;
 
   useEffect(() => {
     setMenuOpen(false);
@@ -94,7 +95,7 @@ export default function SiteHeader({ view, onNavigate, onInquire, immersive = fa
   return (
     <header ref={headerRef} className={`site-header original-header${menuOpen ? " is-menu-open" : ""}`} inert={immersive} aria-hidden={immersive || undefined}>
       <div className="original-header-inner">
-        <a className="original-brand" href="#/" onClick={(event) => navigate(event, "home")} aria-label={t("Cut Off Gallery — Accueil", "Cut Off Gallery — Home")}>
+        <a className="original-brand" href={internalHref("/")} onClick={(event) => navigate(event, "home")} aria-label={t("Cut Off Gallery — Accueil", "Cut Off Gallery — Home")}>
           <GalleryLogo />
         </a>
         <button ref={menuButtonRef} className="original-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="original-header-panel" aria-label={menuOpen ? t("Fermer le menu", "Close menu") : t("Ouvrir le menu", "Open menu")} onClick={() => { setMenuOpen(!menuOpen); setLanguageOpen(false); }}>
@@ -103,10 +104,10 @@ export default function SiteHeader({ view, onNavigate, onInquire, immersive = fa
         <div className="original-header-panel" id="original-header-panel">
           <nav ref={navRef} className="original-navigation" aria-label={t("Navigation principale", "Main navigation")}>
             <span ref={indicatorRef} className="original-nav-indicator" aria-hidden="true" />
-            <a className="original-nav-link" href="#/collection" aria-current={current === "collection" ? "page" : undefined} onClick={(event) => navigate(event, "collection")}>Collection</a>
-            <a className="original-nav-link" href="#/gallery" aria-current={current === "gallery" ? "page" : undefined} onClick={(event) => navigate(event, "gallery")}>{t("Galerie", "Gallery")}</a>
-            <a className="original-nav-link" href="#/about" aria-current={current === "about" ? "page" : undefined} onClick={(event) => navigate(event, "about")}>About</a>
-            <button className="original-nav-link" type="button" onClick={() => { setMenuOpen(false); setLanguageOpen(false); onInquire(); }}>Contact</button>
+            <a className="original-nav-link" href={internalHref("/collection")} aria-current={current === "collection" ? "page" : undefined} onClick={(event) => navigate(event, "collection")}>Collection</a>
+            <a className="original-nav-link" href={internalHref("/gallery")} aria-current={current === "gallery" ? "page" : undefined} onClick={(event) => navigate(event, "gallery")}>{t("Galerie", "Gallery")}</a>
+            <a className="original-nav-link" href={internalHref("/about")} aria-current={current === "about" ? "page" : undefined} onClick={(event) => navigate(event, "about")}>About</a>
+            <a className="original-nav-link" href={internalHref("/contact")} aria-current={current === "contact" ? "page" : undefined} onClick={event => navigate(event, "contact")}>Contact</a>
           </nav>
           <div className="original-header-actions">
             <a className="original-social-link" href="https://www.instagram.com/cutoff.gallery.art" target="_blank" rel="noopener noreferrer" aria-label={t("Cut Off Gallery sur Instagram (nouvel onglet)", "Cut Off Gallery on Instagram (new tab)")}>

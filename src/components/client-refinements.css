@@ -1,0 +1,68 @@
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("/fonts/bodoni-moda/BodoniModa-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  --gallery-display-font: "Bodoni Moda", "Bodoni 72", "Didot", Georgia, serif;
+}
+
+.site-shell.collection-mode .collection-intro h1 {
+  margin: 0;
+  font-family: var(--gallery-display-font);
+  font-size: clamp(35px, 5.39vw, 87px);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.site-shell.collection-mode .collection-heading {
+  justify-content: flex-end;
+}
+
+/* The photograph occupies its card; only the print's mat/frame remain. */
+:root .site-shell.collection-mode .collection-image {
+  width: 100%;
+  aspect-ratio: auto;
+  padding: 3px;
+  overflow: hidden;
+  background: transparent;
+}
+
+:root .site-shell.collection-mode .collection-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  box-shadow: none;
+}
+
+.site-shell.collection-mode .collection-grid {
+  align-items: start;
+  gap: 36px 24px;
+}
+
+.site-shell.collection-mode .collection-caption h2 {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.site-shell.collection-mode .collection-caption p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .site-shell.collection-mode .collection-intro { padding: 30px 0 20px; }
+  .site-shell.collection-mode .collection-heading { margin-bottom: 20px; }
+  .site-shell.collection-mode .collection-heading .text-button { font-size: 12px; }
+  .site-shell.collection-mode .collection-grid { grid-template-columns: 1fr; gap: 32px; }
+  .site-shell.collection-mode .collection-caption { padding-top: 12px; }
+  .site-shell.collection-mode .collection-caption h2 { font-size: 18px; }
+  .site-shell.collection-mode .collection-caption p { font-size: 14px; }
+}

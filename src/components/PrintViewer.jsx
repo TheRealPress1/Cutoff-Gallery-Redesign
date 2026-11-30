@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Minus, Plus, RotateCcw } from "lucide-react";
 import { useLanguage } from "../i18n.jsx";
+import { artworkImageStyle } from "../content/artwork-presentation.js";
 import "./print-viewer.css";
 
 const ZOOM_SCALE = 2.5;
@@ -121,9 +122,9 @@ export default function PrintViewer({ artwork }) {
 
   return (
     <div className={`detail-art print-viewer ${zoom ? "print-viewer--zoomed" : ""} ${dragging ? "print-viewer--dragging" : ""}`}>
-      <div className="print-viewer__eyebrow" aria-live="polite">
-        {zoom ? t("GLISSEZ POUR EXPLORER · FLÈCHES POUR DÉPLACER", "DRAG TO EXPLORE · ARROW KEYS TO PAN") : t("LE TIRAGE, EN DÉTAIL", "THE PRINT, UP CLOSE")}
-      </div>
+      {zoom && <div className="print-viewer__eyebrow" aria-live="polite">
+        {t("GLISSEZ POUR EXPLORER · FLÈCHES POUR DÉPLACER", "DRAG TO EXPLORE · ARROW KEYS TO PAN")}
+      </div>}
       <div
         ref={stageRef}
         className="print-viewer__stage"
@@ -155,6 +156,7 @@ export default function PrintViewer({ artwork }) {
           <div className="print-viewer__front">
             <img
               src={imageSrc}
+              style={artworkImageStyle(artwork)}
               alt={artwork.title}
               draggable={false}
               decoding="async"

@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cutoff-gallery",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist-cloudflare",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/*",
+      "!/assets/*",
+      "!/artworks/*",
+      "!/media/*",
+      "!/fonts/*",
+      "!/brand/*",
+      "!/home/*",
+      "!/photographers/*.jpg",
+      "!/photographers/*.png",
+      "!/photographers/*.webp",
+      "!/photographers/*.avif"
+    ],
+    "html_handling": "none"
+  },
+  "images": {
+    "binding": "IMAGES"
+  },
+  "vars": {
+    "GALLERY_DEPLOY_PROVIDER": "cloudflare"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

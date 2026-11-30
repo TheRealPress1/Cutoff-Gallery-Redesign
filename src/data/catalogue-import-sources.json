@@ -1,0 +1,183 @@
+{
+  "importedAt": "2026-11-30T16:16:43.342958+00:00",
+  "sources": [
+    {
+      "entity": "daft-punk",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/daft-punk-lanfer-dijon-1996",
+      "sha256": "143b2f48388ea87101e2b9a18a81e9d1f11d17be66e90816080d473cfefd08b6",
+      "interviewWords": 1205,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "daft-punk",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/daft-punk-lanfer-dijon-1996",
+      "sha256": "576d895c57f906631ac4e9ce13c9eff1853986691e3e395fd202730b520f093e",
+      "interviewWords": 1128,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "kendrick-lamar",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/kendrick-lamar-los-angeles-2014",
+      "sha256": "39deaefec3c546fd42fb60f5b1f24c054f404acfb6b5202dedb6da07ec788bfa",
+      "interviewWords": 907,
+      "biographyParagraphs": 4
+    },
+    {
+      "entity": "kendrick-lamar",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/kendrick-lamar-los-angeles-2014",
+      "sha256": "9cf86c38f408ddc8d15ab534f0fb21c41a1571ac923866d818f9c8f9ed6540cb",
+      "interviewWords": 924,
+      "biographyParagraphs": 4
+    },
+    {
+      "entity": "mehdi-and-friends",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/dj-mehdi-pedro-thomas-friends-paris-2011",
+      "sha256": "f1e33d0595fa9e5271025396bd46e0b907cc7f3bef3f2ec429ed4f6de71f0403",
+      "interviewWords": 545,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "mehdi-and-friends",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/dj-mehdi-pedro-thomas-friends-paris-2011",
+      "sha256": "870e5f40e902eeacac59b5dab873f23d06f79b543d5fc58185817722f3ea7945",
+      "interviewWords": 519,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "daft-punk-untitled",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/untitled-1996-daft-punk-lan-fer-dijon-1996",
+      "sha256": "abc25dd06c9333fbeac6cd2d34e6dc707214f0fd8d78a4ec7ff74ea6444aafee",
+      "interviewWords": 1207,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "daft-punk-untitled",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/untitled-1996-daft-punk-lan-fer-dijon-1996",
+      "sha256": "70a5895c5c99d60fa28e05567f0cc9843ab69d540eb0b318ba2d31bda1bdf8a4",
+      "interviewWords": 1131,
+      "biographyParagraphs": 3
+    },
+    {
+      "entity": "dee-nasty",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/dee-nasty-aubervilliers-1985",
+      "sha256": "c0f43d55bd0daa2f542941dc9e872ad7c75846e14ef62fb1716507fdbed1f04b",
+      "interviewWords": 853,
+      "biographyParagraphs": 6
+    },
+    {
+      "entity": "dee-nasty",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/dee-nasty-aubervilliers-1985",
+      "sha256": "1513d059818281838cbdae8b6d6ef487eecf5982c46ce9e6feaf286ee8c53821",
+      "interviewWords": 838,
+      "biographyParagraphs": 6
+    },
+    {
+      "entity": "phoenix",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/phoenix-aix-les-bains-2023",
+      "sha256": "b58305928ed707a25bdac366a2b43584d05eb67928e9ef43a195439ca32e4a98",
+      "interviewWords": 0,
+      "biographyParagraphs": 5
+    },
+    {
+      "entity": "phoenix",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/phoenix-aix-les-bains-2023",
+      "sha256": "968f5ab8b65b772a0cfbf5d324fdce1a753f4c438c05d572bcab64ec732a7d22",
+      "interviewWords": 0,
+      "biographyParagraphs": 5
+    },
+    {
+      "entity": "justice",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/justice-paris-2006",
+      "sha256": "69ca443c4cefa4ac375778ffb9335f9df367dceab9334f655c23d31b81b68414",
+      "interviewWords": 1683,
+      "biographyParagraphs": 9
+    },
+    {
+      "entity": "justice",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/justice-paris-2006",
+      "sha256": "320caee8bbec5537ead82045d216396abfce28ed192e89ac96720d571e8451ee",
+      "interviewWords": 1564,
+      "biographyParagraphs": 9
+    },
+    {
+      "entity": "david-guetta",
+      "language": "fr",
+      "url": "https://cutoffgallery.art/collection/david-guetta-tunnel-de-la-defense-paris-1991",
+      "sha256": "c6bae588bdac2b8cece216ce7760f7a9bd3c0e2963626923325f3c203f6dd668",
+      "interviewWords": 0,
+      "biographyParagraphs": 7
+    },
+    {
+      "entity": "david-guetta",
+      "language": "en",
+      "url": "https://en.cutoffgallery.art/collection/david-guetta-tunnel-de-la-defense-paris-1991",
+      "sha256": "05552cd3cac0f175ede4163202dd632b88bc287a0504a67e79c9acc084bcecfb",
+      "interviewWords": 0,
+      "biographyParagraphs": 7
+    }
+  ],
+  "sourceImages": [
+    {
+      "artworkId": "daft-punk",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/33c85609-230b-4e78-9829-e8455f6133b9/Daft+Punk+Anfer+dijon+1996+-+CutOffGallery.jpeg",
+      "sourceDimensions": "1300x867"
+    },
+    {
+      "artworkId": "kendrick-lamar",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/d037d794-d7d0-49a2-bf7a-a979497594b4/Kendrick+Lamar+2014+par+Denis+Rouvre+CutOff+Gallery.jpg",
+      "sourceDimensions": "1772x1327"
+    },
+    {
+      "artworkId": "mehdi-and-friends",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/1d764a9c-9be8-40cb-aff7-f7a6683ea225/Mehdi+Pedro+Thomas+and+friends+2011+CutOff+Gallery.png",
+      "sourceDimensions": "1200x800"
+    },
+    {
+      "artworkId": "daft-punk-untitled",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/8a001968-e2e5-4b5b-889f-cf3247747434/Untitled+1996+Daft+Punk+AnFer+dijon+cutoff+gallery.jpg",
+      "sourceDimensions": "1300x832"
+    },
+    {
+      "artworkId": "dee-nasty",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/5da37056-1f10-4c35-b1f4-fd9528c7b885/DeeNasty+Willy+Vainqueur+CutOff+Gallery.jpg",
+      "sourceDimensions": "1500x994"
+    },
+    {
+      "artworkId": "phoenix",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/2a1b7f27-7e38-4604-8728-2d9957a90afa/+Phoenix+Musilac+2023+David+Dahan+CutOff+Gallery.jpg",
+      "sourceDimensions": "1300x804"
+    },
+    {
+      "artworkId": "justice",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/c6e24954-7b02-48dd-818b-bf686e7bce73/Justice+2006+Marco+Dos+Santos+CutOff+Gallery.jpgp.webp",
+      "sourceDimensions": "1400x928"
+    },
+    {
+      "artworkId": "david-guetta",
+      "url": "https://images.squarespace-cdn.com/content/v1/681a0b7df374bc0ec005ba62/1df09b6a-a5a1-4f0e-bd33-3223d1018e56/WILD+RAVE+PARTY+GUETTA+1991-+FOC+KAN+CUTOFF+GALLERY.jpg",
+      "sourceDimensions": "1200x804"
+    }
+  ],
+  "notes": [
+    "Live published metadata is the migration baseline. Unconfirmed Daft Punk refinements remain unapplied.",
+    "Main image ALT copy follows the client-approved recap; English ALT is its reviewed translation.",
+    "Two Cyril Villemain interview bodies differ slightly; both complete source versions are retained.",
+    "The legal notice still identifies Squarespace as host; review hosting details before Cloudflare cutover.",
+    "The source English glossary correction Willy Winner → Willy Vainqueur is applied if encountered.",
+    "Collection metadata uses the client-confirmed recap because the live /collection URL resolves to the homepage."
+  ]
+}

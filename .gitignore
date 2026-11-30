@@ -1,5 +1,16 @@
 node_modules/
 dist/
+dist-cloudflare/
+.wrangler/
+.dev.vars
+.dev.vars.*
 .DS_Store
 .context/
 .vercel
+public/content/published.json
+public/content-version.json
+public/media/
+
+.env
+.env.*
+!.env.example

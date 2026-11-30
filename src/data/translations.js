@@ -147,6 +147,7 @@ const artworkCache = new WeakMap();
 const photographerCache = new WeakMap();
 
 export function localizeArtwork(artwork, language) {
+  if (artwork?.translations?.[language]) return { ...artwork, ...artwork.translations[language] };
   if (!artwork || language !== "fr") return artwork;
   if (artworkCache.has(artwork)) return artworkCache.get(artwork);
   const translation = artworkFrench[artwork.id];
@@ -162,6 +163,7 @@ export function localizeArtwork(artwork, language) {
 }
 
 export function localizePhotographer(photographer, language) {
+  if (photographer?.translations?.[language]) return { ...photographer, ...photographer.translations[language] };
   if (!photographer || language !== "fr") return photographer;
   if (photographerCache.has(photographer)) return photographerCache.get(photographer);
   const translation = photographerFrench[photographer.id];

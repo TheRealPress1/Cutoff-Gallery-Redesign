@@ -2,7 +2,9 @@ import { useEffect, useRef } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Maximize2, Minimize2 } from "lucide-react";
 import PhotographerCredit from "./PhotographerCredit.jsx";
 import { useLanguage } from "../i18n.jsx";
+import { artworkTextStyle } from "../content/artwork-presentation.js";
 import "./gallery-inspection.css";
+import "./gallery-client-refinements.css";
 
 export default function GalleryInspection({
   artwork,
@@ -36,6 +38,7 @@ export default function GalleryInspection({
       <aside
         ref={panel}
         className="inspection-panel"
+        style={artworkTextStyle(artwork)}
         aria-labelledby="inspection-title"
       >
         <div className="inspection-copy" aria-hidden={approaching} inert={approaching}>
@@ -75,6 +78,10 @@ export default function GalleryInspection({
             <div>
               <dt>{t("Formats", "Print sizes")}</dt>
               <dd>{artwork.formats.join(" / ")}</dd>
+            </div>
+            <div>
+              <dt>{t("Disponibilité et encadrement", "Availability & framing")}</dt>
+              <dd>{artwork.availability || t("Sur demande", "On inquiry")}</dd>
             </div>
           </dl>
           <button className="inspection-explore" onClick={onExplore}>
