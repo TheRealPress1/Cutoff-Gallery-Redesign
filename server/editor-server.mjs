@@ -52,8 +52,19 @@ export function createEditorHandler({ store, config = process.env, deploy, liveV
     try { return await trigger(snapshot); }
     catch { return { status: 'failed', message: 'Content is saved in Git, but the deployment could not start. The existing site is unchanged. Retry deployment.' }; }
   }
+  async function requireCurrentPublicationLive(version) {
+    // Serialize owner publications through the existing Git revision check and
+    // live marker. Draft saves and retrying the current build remain available.
+    // Local demos and an editor not yet connected to hosting keep their behavior.
+    if (auth.provider === 'credentials' || (!deploy && !connection.configured)) return;
+    let live;
+    try { live = await getLiveVersion(); } catch { /* Fail closed without changing Git. */ }
+    if (!live) fail('Impossible de vérifier la publication en ligne. Réessayez dans un instant ; votre brouillon reste enregistré.', 503);
+    if (live !== version) fail('La publication précédente n’est pas encore en ligne. Attendez la fin du déploiement ou relancez-le avant de publier ou de restaurer une autre version. Votre brouillon reste enregistré.', 409);
+  }
   async function publish(snapshot, doc, restoredFrom) {
     const document = validate(doc, snapshot.state);
+    await requireCurrentPublicationLive(snapshot.state.publishedVersion);
     const id = `${Date.now().toString(36)}-${createHash('sha256').update(JSON.stringify(document)).digest('hex').slice(0, 10)}`;
     const version = { id, createdAt: new Date().toISOString(), document, ...(restoredFrom ? { restoredFrom } : {}) };
     const state = { ...snapshot.state, draft: document, publishedVersion: id, versions: [...snapshot.state.versions, version] };

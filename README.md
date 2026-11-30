@@ -2,7 +2,7 @@
 
 A photography collection and interactive gallery built with React, Vite, and Three.js.
 
-For the built-in owner editor, see [setup, publication, and recovery](docs/editor-setup.md). The current [SEO and content migration guide](docs/seo-migration.md) documents the eight-work catalogue, bilingual editorial controls, preserved URLs, local verification, and launch checks; it supersedes the older six-work editing scope in the setup guide. The prepared Cloudflare migration has its own [setup and verification guide](docs/cloudflare-setup.md). The public Cloudflare preview is deployed; owner authentication and automatic publishing still need their account connections and hosted verification.
+For the built-in owner editor, see [setup, publication, and recovery](docs/editor-setup.md). The current [SEO and content migration guide](docs/seo-migration.md) documents the eight-work catalogue, bilingual editorial controls, preserved URLs, verification, and launch checks; it supersedes the older six-work editing scope in the setup guide. The Cloudflare deployment has its own [setup and verification guide](docs/cloudflare-setup.md). Hosted GitHub owner sign-in, draft-to-live publication, and History restoration have passed; remaining handover checks are recorded in those guides.
 
 ## Run
 
@@ -25,7 +25,11 @@ The public site is built into static files in `dist/`, including French and Engl
 
 Current Cloudflare preview: https://cutoff-gallery.therealpress1.workers.dev
 
-The public site is deployed in the developer’s Cloudflare account and marked `noindex`. French/English pages and the desktop/mobile museum have been verified on that hostname. The owner editor remains closed until GitHub OAuth, a repository-scoped content token, and Workers Builds are connected and the complete hosted workflow passes. See [current deployment and handover](docs/cloudflare-setup.md#current-preview-and-handover).
+Owner editor: https://cutoff-gallery.therealpress1.workers.dev/admin
+
+The site is deployed in the developer’s Cloudflare account and marked `noindex`. French/English pages and the desktop/mobile museum have passed hosted checks. GitHub sign-in, private content storage, and Workers Builds are connected. The hosted proof verified bilingual edits, image replacement, crop/layout changes, private desktop/mobile preview, fresh-session persistence, a matching live publication, and restoration of the original content, images, and layout. Final credential cleanup, publication controls, and an unchanged-content redeployment remain to be verified before handover.
+
+Editor access currently belongs to the developer’s GitHub account, `TheRealPress1`; the client’s GitHub identity is still required for client access. The current production domain remains unchanged. No Workers paid plan was activated, and this preview is not a guarantee of free production operation. See [current deployment and handover](docs/cloudflare-setup.md#current-preview-and-handover).
 
 Previous Vercel preview: https://cutoff-gallery-redesign.vercel.app. It has not received these editor/SEO changes.
 
@@ -37,7 +41,7 @@ The workspace is linked to this project through the gitignored `.vercel/` direct
 vercel deploy --prod --scope timetospammyline-7173s-projects
 ```
 
-`vercel.json` sets the Vite build, `dist` output and editor API routes. `.vercelignore` excludes local context, credentials, attachments and generated files from uploads. The original public catalogue preview needs no environment variables. Production editing requires the private repository, OAuth and deploy-hook configuration in [the owner editor setup guide](docs/editor-setup.md); it has not yet been connected to the live site.
+`vercel.json` sets the Vite build, `dist` output and editor API routes. `.vercelignore` excludes local context, credentials, attachments and generated files from uploads. The original public catalogue preview needs no environment variables. Owner editing has not been configured on this older Vercel deployment; use the Cloudflare editor above.
 
 ## Experience
 

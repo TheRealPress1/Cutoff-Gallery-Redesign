@@ -207,6 +207,17 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
     assert.equal(fixture.hooks.at(-1).version, publication.version);
     assert.equal((await success('/api/gallery/deployment')).deployment.status, 'pending');
     assert.equal((await success('/content/published.json', { cookie: null })).version, 'seed');
+    const pending = await success('/api/gallery/draft');
+    for (const [path, body] of [
+      ['/api/gallery/publish', { revision: pending.revision }],
+      ['/api/gallery/restore', { revision: pending.revision, version: 'seed' }],
+    ]) {
+      const denied = await request(path, { method: 'POST', body });
+      assert.equal(denied.status, 409);
+      assert.match((await denied.json()).error, /publication précédente n’est pas encore en ligne/);
+    }
+    assert.deepEqual(await success('/api/gallery/draft'), pending);
+    assert.equal(fixture.hooks.length, 1);
     fixture.live = { version: publication.version, document: publication.document };
     assert.equal((await success('/api/gallery/deployment')).deployment.status, 'live');
     draft = await success('/api/gallery/draft');

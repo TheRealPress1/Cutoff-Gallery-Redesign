@@ -1,16 +1,16 @@
 # Cloudflare migration
 
-Status on 30 November 2026: **public preview deployed** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. The public desktop/mobile experience passed hosted checks. **Owner editing remains closed** until GitHub OAuth, the scoped content token, and Workers Builds/deploy hook are connected. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
+Status on 30 November 2026: **public preview and owner editor connected** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. Real GitHub owner login, private draft editing, a live publication, and History restoration have passed. Final credential cleanup, publication controls, and persistence after an unchanged-content code redeployment remain to be verified before handover. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
 
 ## Current preview and handover
 
-- Worker: `cutoff-gallery`; preview origin: `https://cutoff-gallery.therealpress1.workers.dev`.
-- Application: `TheRealPress1/Cutoff-Gallery-Redesign`, branch `TheRealPress1/cutoff-gallery-3d-redesign`; deployed application commit `78be592`.
-- Content: `TheRealPress1/cutoff-gallery-content`, **private**, branch `main`. The current local content and all nine publication records were copied with their Git history and four original asset blobs. The hosted publication marker matches that repository’s imported revision.
-- Temporary proposed owner: GitHub `TheRealPress1`, numeric ID `196794263`. This is the developer’s demo access, not an assertion that the client uses that identity. The client’s identity remains to be supplied before handing over editor access.
-- Public hosted proof: `.context/cloudflare-live-public-proof.json` (13 checks); French/English raw HTML, metadata, full interviews, redirects, 404s, navigation and desktop/mobile museum behavior passed. Expected unconfigured admin responses are 503; this is not a working-editor launch.
+- Worker: `cutoff-gallery`; public preview: `https://cutoff-gallery.therealpress1.workers.dev`; owner editor: `https://cutoff-gallery.therealpress1.workers.dev/admin`.
+- Application: `TheRealPress1/Cutoff-Gallery-Redesign`, branch `TheRealPress1/cutoff-gallery-3d-redesign`. Workers Builds deploys this branch using Node 24, `npm run build:cloudflare`, and `npm run deploy:cloudflare`.
+- Content: `TheRealPress1/cutoff-gallery-content`, **private**, branch `main`. The initial import preserved all nine publication records, Git history, and four original asset blobs. The hosted publish/restore proof added two history records and restored the original draft and public content, images, and layout exactly.
+- Temporary owner: GitHub `TheRealPress1`, numeric ID `196794263`, verified through the real hosted OAuth flow. This is the developer’s demo access, not client access. The client’s GitHub identity remains to be supplied before authorizing the client.
+- Hosted evidence: `.context/cloudflare-live-public-proof.json`, `.context/cloudflare-live-permissions-proof.json`, and `.context/cloudflare-hosted-workflow-proof.json`. The initial public audit’s unconfigured-admin responses are historical; the permission and workflow checks supersede them. See verification below for completed and remaining checks.
 
-The next account setup needs a GitHub OAuth application with homepage `https://cutoff-gallery.therealpress1.workers.dev` and callback `https://cutoff-gallery.therealpress1.workers.dev/api/auth/callback/github`, a fine-grained token limited to the private content repository, and a Workers Builds Git connection/deploy hook for the existing application branch. Standard Wrangler OAuth authenticated deployment successfully, but the Builds configuration API returned 403 with that credential. Configure Builds through the dashboard, or deliberately issue the documented dedicated token; do not substitute a broad GitHub CLI token for content credentials.
+The configured GitHub OAuth application uses homepage `https://cutoff-gallery.therealpress1.workers.dev` and callback `https://cutoff-gallery.therealpress1.workers.dev/api/auth/callback/github`. A fine-grained token accesses only the private content repository. Runtime secrets and separate build content credentials are installed, and the editor’s deploy hook has produced real Cloudflare Builds. Standard Wrangler OAuth handles manual deployment but returned 403 for the Builds configuration API; Builds was configured through the dashboard. Never substitute the broad local GitHub CLI token for gallery content credentials.
 
 The client will eventually use a separate Cloudflare account. Plan to redeploy there and recreate bindings, secrets, build integration and hook, then update the login origin/OAuth callback. Preserve or transfer the private Git repository and authorize the client’s own GitHub ID. Cloudflare account membership grants access within the same account; it does not move this Worker and its billing to a separate account. Do not transfer the entire developer account, which already contains unrelated services. See [Cloudflare account members](https://developers.cloudflare.com/fundamentals/manage-members/manage/), [build configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [GitHub repository transfers](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository).
 
@@ -42,7 +42,7 @@ npm run test:cloudflare
 npm run dev:cloudflare
 ```
 
-The public-site Worker preview is at `http://127.0.0.1:5188`. With no production settings, its editor intentionally remains closed. For tomorrow's complete editing demo, keep using `npm run editor:start` and `npm run dev:editor`, then `http://127.0.0.1:5187/admin`. Those local credentials cannot authorize a deployed Worker.
+The public-site Worker preview is at `http://127.0.0.1:5188`. With no production settings, its editor intentionally remains closed. For the full local editing demo, use `npm run editor:start` and `npm run dev:editor`, then `http://127.0.0.1:5187/admin`. Those local credentials cannot authorize a deployed Worker.
 
 The Cloudflare build goes to `dist-cloudflare/`; the Vercel build still goes to `dist/`. Wrangler state, local secret files and generated bundles are gitignored. A dry run creates `.context/cloudflare-worker/worker.js` without uploading it.
 
@@ -81,7 +81,9 @@ The build needs its own `GALLERY_CONTENT_REPO` and secret `GALLERY_GITHUB_TOKEN`
 
 Cloudflare's Git integration supplies its deployment authorization independently of the content repository token. A manual `npm run deploy:cloudflare` requires an authenticated Wrangler session and access to the same content build settings. The command checks that its built publication is still the latest before upload. An outdated build is rejected and must be rebuilt.
 
-That check does not serialize two already-running remote deployments. Before owner handover, exercise two rapid publications and a restore and confirm the final live marker is the newest intended version. Until hosted build ordering is proved, wait for **En ligne** between publications; use **Relancer le déploiement** if a later version stays pending. Never equate an accepted hook request with a finished deployment.
+The hosted editor also refuses another publication or restoration until its current publication matches the live marker. This server-side check and Git's revision check prevent competing owner publications; saving drafts and **Relancer le déploiement** remain available. An unavailable live marker fails closed without changing history. A failed deployment must be repaired and retried before publishing or restoring another version. Local demonstrations and an editor with no deployment connection retain their existing behavior.
+
+This gate does not serialize independent manual/code deployments or retries of the same publication. Avoid overlapping those operations with owner publication. Before handover, verify that rapid owner publish/restore attempts are rejected while pending and that publishing resumes after **En ligne**. Never equate an accepted hook request with a finished deployment.
 
 ## Images and translation
 
@@ -89,13 +91,17 @@ The Worker validates image bytes with the Cloudflare Images binding; Git stores 
 
 Translation remains on-device. Cloudflare's per-file asset limit excludes a bundled 26.8 MB WASM fallback, so this build uses the package's exact pinned ONNX runtime from jsDelivr. The build checks the package version and fallback bytes before removing only that known oversized asset; unknown oversized assets fail the build. Model downloads still come from Hugging Face. Draft text is not sent to either service. Initial downloads require connectivity; browser caches can be evicted.
 
-## Verification and remaining remote proof
+## Verification and remaining handover checks
 
-Local checks have exercised the production Cloudflare bundle, public SPA routing, closed unconfigured editing, upload decoding through Wrangler's Images binding, and the translation review/apply/undo flow in both directions. Normal regression tests and the full Git editor workflow pass. Evidence is under `.context/cloudflare-*`; no live account was used.
+Local checks exercised the production Cloudflare bundle, public SPA routing, closed unconfigured editing, upload decoding through Wrangler's Images binding, and the translation review/apply/undo flow in both directions. Normal regression tests and the full Git editor workflow pass. These local tests did not use a live account; hosted verification is recorded separately below. Evidence stays in the gitignored `.context/` directory.
 
 `npm run test:cloudflare` runs the bundled production Worker inside real workerd, with external GitHub/build services simulated. It verifies owner and outsider sessions, origin checks, French/English and layout edits, revision conflicts, actual Images binding uploads, private original-image retrieval, fresh Worker/session persistence, publish/restore and deployed-version checks. It caught and fixed an actual runtime incompatibility: Workers requires `redirect: 'manual'` to refuse redirects instead of Node's `redirect: 'error'`. Unexpected redirects now fail the existing response checks without following the target or forwarding credentials. This proof does not perform GitHub's hosted OAuth flow or a real Cloudflare deployment.
 
-The following are release acceptance checks on the actual configured hostname, not claims about local mocks:
+On the actual `workers.dev` hostname, real GitHub OAuth reached the editor as the allowlisted developer owner. Separate signed-session permission checks denied anonymous and non-owner draft, media, and history access and verified fresh-session persistence. The public browser audit passed French/English raw HTML and metadata, closed interviews, redirects, 404s, photographer navigation, and desktop/mobile museum navigation and zoom. These artifacts distinguish real OAuth observation from synthetic-session API tests.
+
+The hosted workflow proof passed a real image upload, French/English artwork and SEO edits, crop/layout changes, private desktop/mobile preview, and a fresh session reading the saved draft. Unrelated works and independent museum ordering remained unchanged. Writes without the required origin or editor header returned `403`; unpublished originals returned `401` to anonymous visitors. The public site stayed unchanged while the draft was saved. A real Cloudflare Build then published matching content, image derivative, layout, and live version marker. History restoration produced a second real build, restored the original draft/public document exactly, and retained all 11 history records. No unexpected server or CPU-limit errors were recorded.
+
+Final credential rotation, the pending-publication guard’s hosted verification, and persistence after an unchanged-content code redeployment remain required before handover. Repeat the relevant checks after those changes and again after moving to the client’s account. The release acceptance checklist is:
 
 - Complete GitHub OAuth as the owner; deny another account and anonymous draft/media requests, including direct API writes. Confirm private responses are uncached.
 - Change an artwork's French/English copy, replace its image, crop it, and change a homepage section/layout. Check private desktop/mobile previews and independent museum ordering.
@@ -103,11 +109,13 @@ The following are release acceptance checks on the actual configured hostname, n
 - Publish and observe the actual hosted build, matching live version marker, public content, and uploaded image. Test the real Images binding in the selected account.
 - Redeploy the application without changing content. Confirm persisted content, login configuration and live marker remain correct.
 - Restore the preceding publication and wait for its matching live version. Confirm unrelated pages and museum navigation/zoom still work.
-- Exercise delayed/failed builds and rapid successive publications, then verify the newest intended publication is live and recovery does not require losing a draft.
+- Exercise delayed/failed builds, confirm another owner publish/restore is rejected while pending, then retry and verify publication can resume without losing a saved draft. Separately check any overlapping manual/code deployment; the owner publication gate does not serialize those operations.
 
 ## Cost and recovery
 
 Budget **$5/month minimum ($60/year)** for Workers Paid, plus any metered excess, build/log charges, domain renewal and maintenance. Static asset requests are free; that does not make every service operation free. Do not promise the editor fits Free's CPU allowance before testing real production workloads. [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/).
+
+No Workers paid plan has been activated for this preview. The tested hosted workflow completed without observed CPU-limit errors, but that does not establish a permanent free-production guarantee or cover future traffic, build minutes, storage, maintenance, and provider changes. Confirm the client’s chosen plan and usage alerts at handover.
 
 Image validation does not require Cloudflare Images storage. The separate Images Free transformation allowance may cover this owner's uploads; verify binding availability and the selected account's allowance before activation. GitHub account/storage limits and translation CDN availability also remain dependencies. Configure usage alerts and review the effects of any account spending limit before enabling it.
 
