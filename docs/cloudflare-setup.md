@@ -1,6 +1,6 @@
 # Cloudflare migration
 
-Status on 30 November 2026: **public preview and owner editor connected** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. Real GitHub owner login, private draft editing, a live publication, and History restoration have passed. Final credential cleanup, publication controls, and persistence after an unchanged-content code redeployment remain to be verified before handover. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
+Status on 30 November 2026: **public preview and owner editor connected** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. Real GitHub owner login, private draft editing, a live publication, and History restoration have passed. Persistence after an unchanged-content code redeployment and the hosted publication safeguards also passed. Credential cleanup remains pending approval before client handover. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
 
 ## Current preview and handover
 
@@ -120,3 +120,7 @@ No Workers paid plan has been activated for this preview. The tested hosted work
 Image validation does not require Cloudflare Images storage. The separate Images Free transformation allowance may cover this owner's uploads; verify binding availability and the selected account's allowance before activation. GitHub account/storage limits and translation CDN availability also remain dependencies. Configure usage alerts and review the effects of any account spending limit before enabling it.
 
 Keep an independent private Git mirror containing content history and image blobs. Preserve client-controlled access to Cloudflare, GitHub, the domain and OAuth configuration. Normal content recovery uses editor History. Rotate runtime and build content tokens separately when they expire; replacing `AUTH_SECRET` signs existing sessions out. Recover a failed code deployment from Cloudflare's previous Worker version, then verify its public content marker. The private Git repository remains the durable source of content across deployments and hosting changes.
+
+## Final hosted safeguard check
+
+Commit `0962d2f` deployed automatically from GitHub without changing the saved publication or owner configuration. A same-content publication then verified that immediate additional publish and restore requests return `409` without advancing Git history; draft saves still work. The final live marker matches the intended publication, and both public and private documents match the original content exactly. Twelve historical versions are retained. Evidence: `.context/cloudflare-publication-gate-proof.json`. Cloudflare GitHub installation access is limited to the application repository, and preview branch builds are disabled. Credential cleanup remains pending approval before client handover.

@@ -27,7 +27,7 @@ Current Cloudflare preview: https://cutoff-gallery.therealpress1.workers.dev
 
 Owner editor: https://cutoff-gallery.therealpress1.workers.dev/admin
 
-The site is deployed in the developer’s Cloudflare account and marked `noindex`. French/English pages and the desktop/mobile museum have passed hosted checks. GitHub sign-in, private content storage, and Workers Builds are connected. The hosted proof verified bilingual edits, image replacement, crop/layout changes, private desktop/mobile preview, fresh-session persistence, a matching live publication, and restoration of the original content, images, and layout. Final credential cleanup, publication controls, and an unchanged-content redeployment remain to be verified before handover.
+The site is deployed in the developer’s Cloudflare account and marked `noindex`. French/English pages and the desktop/mobile museum have passed hosted checks. GitHub sign-in, private content storage, and Workers Builds are connected. The hosted proof verified bilingual edits, image replacement, crop/layout changes, private desktop/mobile preview, fresh-session persistence, a matching live publication, and restoration of the original content, images, and layout. Unchanged-content redeployment and the hosted publication safeguards also passed. Credential cleanup remains pending approval before client handover.
 
 Editor access currently belongs to the developer’s GitHub account, `TheRealPress1`; the client’s GitHub identity is still required for client access. The current production domain remains unchanged. No Workers paid plan was activated, and this preview is not a guarantee of free production operation. See [current deployment and handover](docs/cloudflare-setup.md#current-preview-and-handover).
 
