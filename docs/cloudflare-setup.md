@@ -1,6 +1,18 @@
 # Cloudflare migration
 
-Status: implemented and verified locally; **not deployed or connected to an account**. The existing Vercel site and the local editor demo are unchanged. Cloudflare CLI authentication, private content repository credentials, GitHub owner OAuth, and the hosted publication workflow still need setup and remote verification.
+Status on 30 November 2026: **public preview deployed** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. The public desktop/mobile experience passed hosted checks. **Owner editing remains closed** until GitHub OAuth, the scoped content token, and Workers Builds/deploy hook are connected. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
+
+## Current preview and handover
+
+- Worker: `cutoff-gallery`; preview origin: `https://cutoff-gallery.therealpress1.workers.dev`.
+- Application: `TheRealPress1/Cutoff-Gallery-Redesign`, branch `TheRealPress1/cutoff-gallery-3d-redesign`; deployed application commit `78be592`.
+- Content: `TheRealPress1/cutoff-gallery-content`, **private**, branch `main`. The current local content and all nine publication records were copied with their Git history and four original asset blobs. The hosted publication marker matches that repository’s imported revision.
+- Temporary proposed owner: GitHub `TheRealPress1`, numeric ID `196794263`. This is the developer’s demo access, not an assertion that the client uses that identity. The client’s identity remains to be supplied before handing over editor access.
+- Public hosted proof: `.context/cloudflare-live-public-proof.json` (13 checks); French/English raw HTML, metadata, full interviews, redirects, 404s, navigation and desktop/mobile museum behavior passed. Expected unconfigured admin responses are 503; this is not a working-editor launch.
+
+The next account setup needs a GitHub OAuth application with homepage `https://cutoff-gallery.therealpress1.workers.dev` and callback `https://cutoff-gallery.therealpress1.workers.dev/api/auth/callback/github`, a fine-grained token limited to the private content repository, and a Workers Builds Git connection/deploy hook for the existing application branch. Standard Wrangler OAuth authenticated deployment successfully, but the Builds configuration API returned 403 with that credential. Configure Builds through the dashboard, or deliberately issue the documented dedicated token; do not substitute a broad GitHub CLI token for content credentials.
+
+The client will eventually use a separate Cloudflare account. Plan to redeploy there and recreate bindings, secrets, build integration and hook, then update the login origin/OAuth callback. Preserve or transfer the private Git repository and authorize the client’s own GitHub ID. Cloudflare account membership grants access within the same account; it does not move this Worker and its billing to a separate account. Do not transfer the entire developer account, which already contains unrelated services. See [Cloudflare account members](https://developers.cloudflare.com/fundamentals/manage-members/manage/), [build configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [GitHub repository transfers](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository).
 
 ## What runs where
 

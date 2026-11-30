@@ -2,7 +2,7 @@
 
 A photography collection and interactive gallery built with React, Vite, and Three.js.
 
-For the built-in owner editor, see [setup, publication, and recovery](docs/editor-setup.md). The current [SEO and content migration guide](docs/seo-migration.md) documents the eight-work catalogue, bilingual editorial controls, preserved URLs, local verification, and launch checks; it supersedes the older six-work editing scope in the setup guide. The prepared Cloudflare migration has its own [setup and verification guide](docs/cloudflare-setup.md). Production account connections and remote verification remain outstanding.
+For the built-in owner editor, see [setup, publication, and recovery](docs/editor-setup.md). The current [SEO and content migration guide](docs/seo-migration.md) documents the eight-work catalogue, bilingual editorial controls, preserved URLs, local verification, and launch checks; it supersedes the older six-work editing scope in the setup guide. The prepared Cloudflare migration has its own [setup and verification guide](docs/cloudflare-setup.md). The public Cloudflare preview is deployed; owner authentication and automatic publishing still need their account connections and hosted verification.
 
 ## Run
 
@@ -23,9 +23,11 @@ The public site is built into static files in `dist/`, including French and Engl
 
 ## Client preview deployment
 
-Existing Vercel preview: https://cutoff-gallery-redesign.vercel.app
+Current Cloudflare preview: https://cutoff-gallery.therealpress1.workers.dev
 
-The latest local SEO/editor changes have not been deployed there. Cloudflare is the intended next hosting step; account configuration and a hosted owner-workflow check are required before sharing the new public/editor links.
+The public site is deployed in the developer’s Cloudflare account and marked `noindex`. French/English pages and the desktop/mobile museum have been verified on that hostname. The owner editor remains closed until GitHub OAuth, a repository-scoped content token, and Workers Builds are connected and the complete hosted workflow passes. See [current deployment and handover](docs/cloudflare-setup.md#current-preview-and-handover).
+
+Previous Vercel preview: https://cutoff-gallery-redesign.vercel.app. It has not received these editor/SEO changes.
 
 Vercel project: https://vercel.com/timetospammyline-7173s-projects/cutoff-gallery-redesign
 

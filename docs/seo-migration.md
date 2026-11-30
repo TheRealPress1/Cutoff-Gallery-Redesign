@@ -1,6 +1,6 @@
 # SEO and content migration
 
-Status on 30 November 2026: implemented and verified locally, including a real local Git-backed owner workflow. No Cloudflare account has been connected, no remote deployment has been performed, and no Google Search Console access or indexation has been verified by this implementation. The existing public site remains separate from this local work.
+Status on 30 November 2026: implemented and verified locally, including a real local Git-backed owner workflow. A public preview is now deployed at https://cutoff-gallery.therealpress1.workers.dev in the developer’s Cloudflare account. Its public desktop/mobile checks pass; hosted owner login and automatic publishing remain unconfigured. No Google Search Console access or indexation has been verified by this implementation. The client’s current production domain remains unchanged.
 
 This guide describes the current version 2 content/editor scope. It supersedes the older six-artwork, fixed-biography, 30-print assumptions in [editor setup](editor-setup.md). [The original editor proof](editor-proof.md) is historical evidence for the earlier scope; the verification below covers this migration. Use [Cloudflare setup](cloudflare-setup.md) for account configuration, authentication, publication, and recovery.
 
@@ -136,7 +136,7 @@ Do not interpret local canonical-host simulation as a request served by the real
 
 ## Cloudflare handoff and launch checks
 
-Cloudflare is needed now for the first hosted client preview and owner-login setup, before a new public/editor link can be handed over. No live account, domain, subscription, or newsletter configuration was changed during this work.
+The public Cloudflare preview is deployed and can be reviewed. The private content repository is initialized; OAuth, scoped content credentials, Builds integration and the hosted owner-workflow proof remain required before sending a working editor link. The production domain and newsletter configuration are unchanged; no Workers paid plan was activated. See the current deployment section in the Cloudflare guide.
 
 1. Connect the client’s Cloudflare account and application repository; configure the separate private content repository, scoped credentials, owner GitHub OAuth/allowlist, and Workers Builds deploy hook. Follow the Cloudflare guide and test on a preview hostname first.
 2. Verify the complete owner workflow on that actual hostname: authenticated access, anonymous draft/image rejection, fresh-session persistence, publication after a real redeployment, desktop/mobile preview consistency, History restore, and the correct public version marker. Exercise rapid publications and restore to prove build ordering. Keep the existing host available until this succeeds.
