@@ -101,7 +101,7 @@ On the actual `workers.dev` hostname, real GitHub OAuth reached the editor as th
 
 The hosted workflow proof passed a real image upload, French/English artwork and SEO edits, crop/layout changes, private desktop/mobile preview, and a fresh session reading the saved draft. Unrelated works and independent museum ordering remained unchanged. Writes without the required origin or editor header returned `403`; unpublished originals returned `401` to anonymous visitors. The public site stayed unchanged while the draft was saved. A real Cloudflare Build then published matching content, image derivative, layout, and live version marker. History restoration produced a second real build, restored the original draft/public document exactly, and retained all 11 history records. No unexpected server or CPU-limit errors were recorded.
 
-Final credential rotation, the pending-publication guard’s hosted verification, and persistence after an unchanged-content code redeployment remain required before handover. Repeat the relevant checks after those changes and again after moving to the client’s account. The release acceptance checklist is:
+Final credential rotation remains required before handover. The hosted guard and unchanged-content redeployment checks passed, as recorded below. Repeat relevant checks after rotation and again after moving to the client’s account. The reusable release acceptance checklist is:
 
 - Complete GitHub OAuth as the owner; deny another account and anonymous draft/media requests, including direct API writes. Confirm private responses are uncached.
 - Change an artwork's French/English copy, replace its image, crop it, and change a homepage section/layout. Check private desktop/mobile previews and independent museum ordering.
