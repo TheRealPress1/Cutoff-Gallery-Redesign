@@ -35,6 +35,9 @@ function errorMessage(error) {
   return error?.message || "La demande n’a pas abouti. Vérifiez la connexion et réessayez.";
 }
 
+const authDenied = (error) => error?.status === 401 || error?.status === 403;
+const failureNotice = (error) => ({ error: true, auth: authDenied(error), text: typeof error === 'string' ? error : errorMessage(error) });
+
 function AdminImage({ src, ...props }) {
   const [resolved, setResolved] = useState(src?.startsWith("/api/") ? "" : src);
   useEffect(() => {
@@ -84,10 +87,10 @@ function LoginScreen({ onLogin, initialError = "" }) {
   useEffect(() => {
     let active = true;
     getAuthOptions().then((options) => { if (active) setAuthOptions(options); }).catch((failure) => {
-      if (active) { setAuthOptions({ configured: false }); setError(errorMessage(failure)); }
+      if (active) { setAuthOptions({ configured: false, reconnect: authDenied(failure) }); setError(errorMessage(failure)); }
     });
     const authError = new URLSearchParams(location.search).get("error");
-    if (authError) setError("Ce compte n’a pas pu accéder à l’espace propriétaire. Utilisez le compte GitHub autorisé pour la galerie.");
+    if (authError) setError("Ce compte n’a pas pu accéder à l’espace propriétaire. Utilisez le compte autorisé pour la galerie.");
     return () => { active = false; };
   }, []);
   return <div className="gallery-admin admin-login">
@@ -97,7 +100,8 @@ function LoginScreen({ onLogin, initialError = "" }) {
       <h1>L’espace de la galerie</h1><p>Préparez vos photographies et vos pages, puis publiez quand tout est prêt.</p>
       {error && <div className="admin-status error" role="alert"><AlertCircle size={18} /><span>{error}</span></div>}
       {!authOptions && <p role="status">Vérification de la connexion…</p>}
-      {authOptions && !authOptions.configured && <div className="admin-status error" role="status"><AlertCircle size={18} /><span>L’accès propriétaire n’est pas encore configuré sur ce site. La connexion GitHub doit être activée avant de pouvoir ouvrir l’éditeur.</span></div>}
+      {authOptions && !authOptions.configured && !authOptions.reconnect && <div className="admin-status error" role="status"><AlertCircle size={18} /><span>L’accès propriétaire n’est pas encore configuré sur ce site.</span></div>}
+      {(authOptions?.provider === "cloudflare-access" || authOptions?.reconnect) && <a className="admin-button primary admin-github-login" href="/admin/login"><LockKeyhole size={18} />{authOptions.reconnect ? "Se reconnecter" : "Se connecter par e-mail"}</a>}
       {authOptions?.configured && authOptions.provider === "github" && <button className="admin-button primary admin-github-login" type="button" disabled={busy} onClick={async () => {
         setBusy(true); setError("");
         try { await signInGithub(); }
@@ -113,7 +117,7 @@ function LoginScreen({ onLogin, initialError = "" }) {
         <label className="admin-field"><span>Mot de passe</span><input type="password" autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} required /></label>
         <button className="admin-button primary" type="submit" disabled={busy}><LockKeyhole size={16} />{busy ? "Connexion…" : "Se connecter"}</button>
       </form>}
-      <div className="admin-login-footer">{authOptions?.provider === "credentials" ? "Démonstration locale. Cet accès de test reste désactivé sur le site de production." : "Accès réservé au compte GitHub autorisé du propriétaire. Aucun mot de passe GitHub n’est saisi sur ce site."}</div>
+      <div className="admin-login-footer">{authOptions?.provider === "credentials" ? "Démonstration locale. Cet accès de test reste désactivé sur le site de production." : authOptions?.provider === "github" ? "Accès réservé au compte GitHub autorisé du propriétaire. Aucun mot de passe GitHub n’est saisi sur ce site." : "Un code de connexion est envoyé à votre adresse e-mail autorisée. Aucun compte GitHub ni mot de passe à créer."}</div>
     </div></div>
   </div>;
 }
@@ -152,7 +156,7 @@ function ArtworkEditor({ document, revision, onRevision, onChange, onError, onUp
       const asset = await uploadAsset(file, revision);
       onRevision(asset.revision);
       updatePhoto({ image: asset.url, width: asset.width, height: asset.height, aspectRatio: asset.aspectRatio, crop: { x: 50, y: 50 } }, id);
-    } catch (failure) { onError(errorMessage(failure)); }
+    } catch (failure) { onError(failure); }
     finally { setUploading(false); onUploading(false); }
   };
   return <div className="admin-artworks">
@@ -224,6 +228,7 @@ export default function AdminApp() {
   documentRef.current = document;
   const past = useRef([]);
   const future = useRef([]);
+  const confirmedExit = useRef(false);
   const editingBusy = Boolean(busy) || uploading || translating;
   const changeDocument = useCallback((update) => {
     const current = documentRef.current;
@@ -276,13 +281,13 @@ export default function AdminApp() {
     refreshSession().then(async (record) => {
       if (!active || !record) return;
       await load(); if (active) setOwner(record);
-    }).catch((failure) => { if (active) setNotice({ error: true, text: errorMessage(failure) }); }).finally(() => { if (active) setInitializing(false); });
+    }).catch((failure) => { if (active) setNotice(failureNotice(failure)); }).finally(() => { if (active) setInitializing(false); });
     return () => { active = false; };
   }, [load]);
 
   useEffect(() => {
     if (!dirty) return;
-    const beforeUnload = (event) => { event.preventDefault(); event.returnValue = ""; };
+    const beforeUnload = (event) => { if (confirmedExit.current) return; event.preventDefault(); event.returnValue = ""; };
     window.addEventListener("beforeunload", beforeUnload);
     return () => window.removeEventListener("beforeunload", beforeUnload);
   }, [dirty]);
@@ -297,7 +302,7 @@ export default function AdminApp() {
         if (!active) return;
         setRelease(result); setDeploymentError("");
         if (result.deployment?.status !== "pending") return;
-      } catch (failure) { if (active) setDeploymentError(`La vérification n’a pas abouti. ${errorMessage(failure)}`); }
+      } catch (failure) { if (active) { setDeploymentError(`La vérification n’a pas abouti. ${errorMessage(failure)}`); if (authDenied(failure)) { setNotice(failureNotice(failure)); return; } } }
       if (active) timer = setTimeout(check, 5000);
     };
     timer = setTimeout(check, 5000);
@@ -307,7 +312,7 @@ export default function AdminApp() {
   const run = async (name, operation) => {
     setBusy(name); setNotice(null);
     try { await operation(); }
-    catch (failure) { setNotice({ error: true, text: errorMessage(failure) }); }
+    catch (failure) { setNotice(failureNotice(failure)); }
     finally { setBusy(""); setConfirm(null); }
   };
   useEffect(() => {
@@ -351,12 +356,18 @@ export default function AdminApp() {
     const result = await restoreVersion(version, revision); await load();
     setRelease(result); setNotice({ text: releaseMessage(result, true, owner?.localPreview) });
   });
-  const doLogout = () => run("logout", async () => { await logout(); setOwner(null); setDocument(null); setSaved(""); setRelease(null); setConfirm(null); setNotice(null); });
+  const doLogout = () => run("logout", async () => {
+    // The editor already confirms discarding unsaved work before this action.
+    confirmedExit.current = true;
+    try { await logout(owner?.authProvider); }
+    catch (failure) { confirmedExit.current = false; throw failure; }
+    setOwner(null); setDocument(null); setSaved(""); setRelease(null); setConfirm(null); setNotice(null);
+  });
   const checkDeployment = () => run("deployment", async () => { setRelease(await getDeployment()); setDeploymentError(""); });
   const retry = () => run("deployment", async () => { const result = await retryDeployment(revision); setRelease(result); setDeploymentError(""); if (result.revision !== undefined) setRevision(result.revision); setNotice({ text: releaseMessage(result, false, owner?.localPreview) }); });
 
   if (initializing) return <div className="gallery-admin admin-loading"><div className="admin-brand"><GalleryLogo /></div><p>Ouverture de votre espace…</p></div>;
-  if (!owner || !document) return <LoginScreen initialError={notice?.error ? notice.text : ""} onLogin={async (email, password) => { const result = await login(email, password); await load(); setOwner(result); setNotice(null); }} />;
+  if (!owner || !document) return <LoginScreen initialError={notice?.error ? notice.text : ""} onLogin={async (email, password) => { const result = await login(email, password); await load(); confirmedExit.current = false; setOwner(result); setNotice(null); }} />;
 
   const currentVersion = release?.version;
   const orderedVersions = [...versions].sort((a, b) => new Date(b.createdAt || b.created || b.publishedAt).getTime() - new Date(a.createdAt || a.created || a.publishedAt).getTime());
@@ -385,10 +396,10 @@ export default function AdminApp() {
         <div className="admin-editor-content">
           {document.schemaVersion < 2 && <div className="admin-status" role="status"><span>Cette version utilise l’ancien catalogue. Mettez le brouillon à jour pour retrouver les huit œuvres, les entretiens et les réglages SEO. L’historique reste conservé.</span><button type="button" className="admin-button small" disabled={editingBusy} onClick={() => { changeDocument(migrateDraft(document)); setNotice({ text: 'Brouillon mis à jour. Relisez les contenus, puis enregistrez. Le site public ne change pas.' }); }}>Mettre à jour ce brouillon</button></div>}
           {(release?.deployment?.status !== "live" || deploymentError) && <DeploymentStatus release={release} error={deploymentError} busy={editingBusy} dirty={dirty} onRetry={retry} onRefresh={checkDeployment} />}
-          {notice && <div className={`admin-status${notice.error ? " error" : ""}`} role={notice.error ? "alert" : "status"}>{notice.error ? <AlertCircle size={16} /> : <Check size={16} />}<span>{notice.text}</span>{notice.error && !notice.validation && <button className="admin-button small" type="button" disabled={editingBusy} onClick={() => setConfirm({ type: "reload" })}>Recharger le brouillon</button>}<button type="button" aria-label="Fermer le message" onClick={() => setNotice(null)}><X size={16} /></button></div>}
+          {notice && <div className={`admin-status${notice.error ? " error" : ""}`} role={notice.error ? "alert" : "status"}>{notice.error ? <AlertCircle size={16} /> : <Check size={16} />}<span>{notice.text}{notice.auth && " Vos modifications restent dans cet onglet. Reconnectez-vous dans le nouvel onglet, puis revenez ici pour réessayer."}</span>{notice.auth ? <a className="admin-button small" href="/admin/login" target="_blank" rel="noopener noreferrer">Se reconnecter <ExternalLink size={13} /></a> : notice.error && !notice.validation && <button className="admin-button small" type="button" disabled={editingBusy} onClick={() => setConfirm({ type: "reload" })}>Recharger le brouillon</button>}<button type="button" aria-label="Fermer le message" onClick={() => setNotice(null)}><X size={16} /></button></div>}
           <main className={`admin-main is-${tab}`} id="admin-tab-panel" role="tabpanel" aria-labelledby={`admin-tab-${tab}`}>
             <fieldset className="admin-workspace-fieldset" disabled={Boolean(busy) || uploading} inert={Boolean(busy) || uploading}>
-              {tab === "artworks" && <ArtworkEditor document={document} revision={revision} onRevision={setRevision} onChange={changeDocument} onError={(text) => setNotice({ error: true, text })} onUploading={setUploading} onTranslating={setTranslating} selectedId={selectedArtwork} onSelect={setSelectedArtwork} onSeo={openSeo} />}
+              {tab === "artworks" && <ArtworkEditor document={document} revision={revision} onRevision={setRevision} onChange={changeDocument} onError={(failure) => setNotice(failureNotice(failure))} onUploading={setUploading} onTranslating={setTranslating} selectedId={selectedArtwork} onSelect={setSelectedArtwork} onSeo={openSeo} />}
               {tab === 'seo' && <SeoEditor document={document} selectedKey={selectedSeo} onSelect={setSelectedSeo} onChange={changeDocument} onPreview={previewEntity} onTranslating={setTranslating} busy={editingBusy} focusRequest={focusRequest} />}
               {tab === 'texts' && <EditorialEditor document={document} selectedKey={selectedText} onSelect={setSelectedText} onChange={changeDocument} onPreview={previewEntity} onSeo={openSeo} focusRequest={focusRequest} />}
               {tab === "layout" && <LayoutEditor key={loadedKey} document={document} onChange={changeDocument} onEditArtworks={() => setTab("artworks")} onUndo={undo} onRedo={redo} historyDisabled={editingBusy || Boolean(confirm)} />}

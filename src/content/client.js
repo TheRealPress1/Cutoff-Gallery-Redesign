@@ -1,11 +1,21 @@
 async function fetchJson(path, options = {}) {
-  const response = await fetch(path, { credentials: 'same-origin', cache: 'no-store', ...options });
+  const headers = new Headers(options.headers);
+  // Access returns 401 for expired AJAX sessions instead of redirecting fetch
+  // to its cross-origin login page. Navigation handles sign-in separately.
+  headers.set('X-Requested-With', 'XMLHttpRequest');
+  const response = await fetch(path, { credentials: 'same-origin', cache: 'no-store', ...options, headers });
   let data;
-  try { data = await response.json(); } catch { data = null; }
+  let validJson = true;
+  try { data = await response.json(); } catch { data = null; validJson = false; }
   if (!response.ok) {
     const error = new Error(data?.message || (typeof data?.error === 'string' ? data.error : '') || 'Le serveur ne répond pas. Réessayez.');
     error.status = response.status;
     error.data = data;
+    throw error;
+  }
+  if (!validJson) {
+    const error = new Error('Le serveur a renvoyé une réponse inattendue. Réessayez ou reconnectez-vous.');
+    error.status = response.redirected ? 401 : 502;
     throw error;
   }
   return data;
@@ -58,7 +68,22 @@ export async function signInGithub() {
   if (target.protocol !== 'https:' || target.hostname !== 'github.com') throw new Error('La connexion GitHub a renvoyé une adresse inattendue.');
   window.location.assign(target.href);
 }
-export const logout = () => authAction('signout');
+export async function logout(provider) {
+  if (provider !== 'cloudflare-access') return authAction('signout');
+  const result = await fetchJson('/api/auth/signout', {
+    method: 'POST', headers: { 'X-Gallery-Editor': '1' },
+  });
+  if (!result?.url) throw new Error('La déconnexion n’a pas abouti. Réessayez.');
+  const target = new URL(result.url, window.location.origin);
+  if (target.origin !== window.location.origin || target.pathname !== '/cdn-cgi/access/logout' || target.username || target.password) {
+    throw new Error('La déconnexion a renvoyé une adresse inattendue.');
+  }
+  // Always return to this public gallery, never a URL supplied by the response.
+  target.search = ''; target.hash = '';
+  target.searchParams.set('returnTo', window.location.origin);
+  window.location.assign(target.href);
+  return result;
+}
 
 async function request(path, options = {}) {
   const headers = { ...options.headers };
@@ -71,8 +96,8 @@ async function request(path, options = {}) {
     // A local demo may be left open overnight. Renew only a denied session,
     // never retry an accepted write or enable automatic production login.
     if (error.status !== 401) throw error;
-    const config = await getAuthOptions();
-    if (!config.autoLogin) throw error;
+    const config = await getAuthOptions().catch(() => null);
+    if (!config?.autoLogin) throw error;
     const owner = await refreshSession();
     if (!owner?.localPreview) throw error;
     return perform();

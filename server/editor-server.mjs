@@ -76,7 +76,7 @@ export function createEditorHandler({ store, config = process.env, deploy, liveV
     try {
       const url = new URL(request.url);
       if (url.pathname === '/api/gallery/config' && request.method === 'GET') {
-        return json({ provider: auth?.provider || 'github', configured: Boolean(auth && store), autoLogin: Boolean(auth?.autoLogin), ...(setupError || !store ? { message: 'Owner editing is not configured for this deployment.' } : {}) });
+        return json({ provider: auth?.provider || (config.GALLERY_AUTH_PROVIDER === 'cloudflare-access' ? 'cloudflare-access' : 'github'), configured: Boolean(auth && store), autoLogin: Boolean(auth?.autoLogin), ...(setupError || !store ? { message: 'Owner editing is not configured for this deployment.' } : {}) });
       }
       if (!auth || !store) return json({ error: 'Owner editing is not configured for this deployment.' }, 503);
       // The fixed origin prevents Host-header redirects and cross-site credential use.

@@ -7,15 +7,20 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { encode } from '@auth/core/jwt';
+import { exportJWK, generateKeyPair, SignJWT } from 'jose';
 import { createInitialState } from '../server/content-store-state.mjs';
 
 const run = promisify(execFile);
 const origin = 'https://gallery-worker-proof.invalid';
 const cookieName = '__Secure-authjs.session-token';
 const hook = 'https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/12345678-1234-1234-1234-123456789abc';
+const accessIssuer = 'https://gallery-worker-proof.cloudflareaccess.com';
+const accessAudience = 'a'.repeat(64);
+const accessOwnerEmail = 'owner@gallery-worker-proof.invalid';
 
 // Only external services are simulated. The bundled production entry point,
-// Auth.js, Git store, upload validator, and API all execute inside real workerd.
+// Auth.js / Access JWT verification, Git store, upload validator, and API all
+// execute inside real workerd.
 // No request can leave this fixture for a real GitHub or Cloudflare account.
 function gitHubFixture(Response) {
   const blobs = new Map(), trees = new Map(), commits = new Map();
@@ -31,7 +36,7 @@ function gitHubFixture(Response) {
   const initialTree = insert(trees, [{ path: 'state.json', mode: '100644', type: 'blob', sha: initialBlob }]);
   let head = insert(commits, { tree: { sha: initialTree }, parents: [] });
   const fixture = {
-    private: true, redirectGit: false, redirectHook: false,
+    private: true, redirectGit: false, redirectHook: false, accessJWKS: null, accessKeyRequests: 0,
     hooks: [], unexpected: [], live: { version: initial.publishedVersion, document: initial.draft },
     state() {
       const entry = trees.get(commits.get(head).tree.sha).find((file) => file.path === 'state.json');
@@ -39,6 +44,10 @@ function gitHubFixture(Response) {
     },
     async fetch(request) {
       const url = new URL(request.url);
+      if (url.href === `${accessIssuer}/cdn-cgi/access/certs` && request.method === 'GET' && fixture.accessJWKS) {
+        fixture.accessKeyRequests += 1;
+        return json(fixture.accessJWKS);
+      }
       if (url.href === hook && request.method === 'POST') {
         if (fixture.redirectHook) return new Response(null, { status: 302, headers: { Location: 'https://foreign.invalid/capture' } });
         fixture.hooks.push({ version: fixture.state().publishedVersion, revision: head });
@@ -88,7 +97,7 @@ function gitHubFixture(Response) {
   return fixture;
 }
 
-test('Cloudflare production Worker: private owner editing, uploads, publication and recovery', {
+for (const provider of ['github', 'cloudflare-access']) test(`Cloudflare production Worker (${provider}): private owner editing, uploads, publication and recovery`, {
   skip: process.env.RUN_CLOUDFLARE_WORKER_TESTS !== '1' && 'Set RUN_CLOUDFLARE_WORKER_TESTS=1 to build and run workerd integration.',
   timeout: 180000,
 }, async (t) => {
@@ -106,6 +115,15 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
     AUTH_SECRET: randomBytes(48).toString('base64url'), GALLERY_OWNER_GITHUB_ID: '10001',
     AUTH_GITHUB_ID: 'fixture-oauth-id', AUTH_GITHUB_SECRET: 'fixture-oauth-secret', GALLERY_DEPLOY_HOOK: hook,
   };
+  let accessKeys;
+  if (provider === 'cloudflare-access') {
+    accessKeys = await generateKeyPair('RS256');
+    fixture.accessJWKS = { keys: [{ ...await exportJWK(accessKeys.publicKey), kid: 'worker-fixture', alg: 'RS256', use: 'sig' }] };
+    Object.assign(bindings, {
+      GALLERY_AUTH_PROVIDER: provider, GALLERY_ACCESS_TEAM_DOMAIN: new URL(accessIssuer).hostname,
+      GALLERY_ACCESS_AUD: accessAudience, GALLERY_OWNER_EMAILS: accessOwnerEmail,
+    });
+  }
   const options = {
     modules: true, modulesRoot: directory, scriptPath: join(directory, 'worker.js'), compatibilityDate: '2026-11-29',
     compatibilityFlags: ['nodejs_compat'], bindings, images: { binding: 'IMAGES' },
@@ -113,8 +131,17 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
     log: new Log(LogLevel.ERROR),
   };
   worker = new Miniflare(convertV4MiniflareOptions(options));
-  const tokenFor = async (id) => `${cookieName}=${await encode({ secret: bindings.AUTH_SECRET, salt: cookieName,
+  const githubCookieFor = async (id) => `${cookieName}=${await encode({ secret: bindings.AUTH_SECRET, salt: cookieName,
     token: { sub: id, ownerId: id, name: 'Fixture owner' }, maxAge: 3600 })}`;
+  async function accessTokenFor(id, claims = {}, key = accessKeys.privateKey) {
+    const now = Math.floor(Date.now() / 1000);
+    return new SignJWT({
+      iss: accessIssuer, aud: [accessAudience], sub: id, type: 'app',
+      email: id === bindings.GALLERY_OWNER_GITHUB_ID ? accessOwnerEmail : 'outsider@gallery-worker-proof.invalid',
+      iat: now - 10, exp: now + 3600, ...claims,
+    }).setProtectedHeader({ alg: 'RS256', kid: 'worker-fixture' }).sign(key);
+  }
+  const tokenFor = async (id) => provider === 'cloudflare-access' ? `CF_Authorization=${await accessTokenFor(id)}` : githubCookieFor(id);
   const owner = await tokenFor(bindings.GALLERY_OWNER_GITHUB_ID);
   const outsider = await tokenFor('90009');
   async function request(path, { method = 'GET', cookie = owner, body, form, headers = {}, requestOrigin = origin } = {}) {
@@ -134,8 +161,8 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
 
   await t.test('private routes deny anonymous, invalid and non-owner sessions; public site stays readable', async () => {
     const config = await success('/api/gallery/config', { cookie: null });
-    assert.deepEqual(config, { provider: 'github', configured: true, autoLogin: false });
-    for (const cookie of [null, outsider, `${cookieName}=not-a-token`]) {
+    assert.deepEqual(config, { provider, configured: true, autoLogin: false });
+    for (const cookie of [null, outsider, `${cookieName}=not-a-token`, 'CF_Authorization=not-a-token']) {
       for (const path of ['/api/gallery/draft', '/api/gallery/versions', '/api/gallery/assets/123456789abcdef']) {
         const denied = await request(path, { cookie });
         assert.equal(denied.status, 401);
@@ -145,9 +172,35 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
     assert.equal((await success('/content/published.json', { cookie: null })).version, 'seed');
     assert.equal((await request('/admin', { cookie: null })).status, 200);
     const session = await success('/api/auth/session');
-    assert.equal(session.user.id, bindings.GALLERY_OWNER_GITHUB_ID);
+    assert.equal(session.user.id, `${provider === 'cloudflare-access' ? 'access:' : ''}${bindings.GALLERY_OWNER_GITHUB_ID}`);
     draft = await success('/api/gallery/draft');
     assert.equal(draft.document.schemaVersion, 2);
+  });
+
+  if (provider === 'cloudflare-access') await t.test('Access JWT signatures, issuer, audience and email are verified inside workerd; old login cookies grant nothing', async () => {
+    const wrongKeys = await generateKeyPair('RS256');
+    const now = Math.floor(Date.now() / 1000);
+    const rejected = [
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, {}, wrongKeys.privateKey),
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, { iss: 'https://foreign.cloudflareaccess.com' }),
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, { aud: ['b'.repeat(64)] }),
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, { iat: now - 60, exp: now - 1 }),
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, { type: 'global' }),
+      await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID, { email: 'outsider@gallery-worker-proof.invalid' }),
+    ];
+    for (const token of rejected) {
+      assert.equal((await request('/api/gallery/draft', { cookie: null, headers: { 'Cf-Access-Jwt-Assertion': token } })).status, 401);
+    }
+    assert.equal((await request('/api/gallery/draft', { cookie: await githubCookieFor(bindings.GALLERY_OWNER_GITHUB_ID) })).status, 401);
+    assert.equal((await request('/api/gallery/draft', { cookie: null, headers: { 'Cf-Access-Authenticated-User-Email': accessOwnerEmail } })).status, 401);
+    assert.equal((await request('/api/gallery/draft', { headers: { 'Cf-Access-Jwt-Assertion': 'invalid.assertion.signature' } })).status, 401,
+      'an invalid supplied assertion cannot fall back to a valid cookie');
+    const asserted = await success('/api/auth/session', { cookie: null, headers: { 'Cf-Access-Jwt-Assertion': await accessTokenFor(bindings.GALLERY_OWNER_GITHUB_ID) } });
+    assert.equal(asserted.user.email, accessOwnerEmail);
+    assert.equal(asserted.user.authProvider, 'cloudflare-access');
+    assert.ok(fixture.accessKeyRequests > 0, 'the deployed verifier must obtain public keys from the fixed team JWKS endpoint');
+    assert.ok(fixture.accessKeyRequests < rejected.length, 'remote keys should be cached between requests');
+    assert.deepEqual(fixture.unexpected, []);
   });
 
   await t.test('origin and editor headers are enforced; French/English and layout save with revision checks', async () => {
@@ -257,6 +310,16 @@ test('Cloudflare production Worker: private owner editing, uploads, publication 
   await t.test('deployed Worker rejects accidentally copied local demonstration configuration', async () => {
     await worker.setOptions(convertV4MiniflareOptions({ ...options, bindings: { ...bindings, GALLERY_LOCAL_AUTH: '1', GALLERY_LOCAL_AUTO_LOGIN: '1' } }));
     assert.equal((await request('/api/gallery/config', { cookie: null })).status, 503);
+    assert.equal((await request('/api/gallery/draft')).status, 503);
+    assert.equal((await request('/', { cookie: null })).status, 200);
+  });
+
+  if (provider === 'cloudflare-access') await t.test('owner removal and unknown auth providers fail closed after configuration changes', async () => {
+    await worker.setOptions(convertV4MiniflareOptions({ ...options, bindings: { ...bindings, GALLERY_OWNER_EMAILS: 'replacement@gallery-worker-proof.invalid' } }));
+    assert.equal((await request('/api/gallery/draft')).status, 401, 'previously issued valid tokens must lose access when their email is removed');
+    await worker.setOptions(convertV4MiniflareOptions({ ...options, bindings: { ...bindings, GALLERY_AUTH_PROVIDER: 'unknown' } }));
+    assert.equal((await request('/api/gallery/config', { cookie: null })).status, 200);
+    assert.equal((await success('/api/gallery/config', { cookie: null })).configured, false);
     assert.equal((await request('/api/gallery/draft')).status, 503);
     assert.equal((await request('/', { cookie: null })).status, 200);
   });

@@ -2,6 +2,7 @@ import { Auth } from '@auth/core';
 import Credentials from '@auth/core/providers/credentials';
 import GitHub from '@auth/core/providers/github';
 import { timingSafeEqual, createHash } from 'node:crypto';
+import { accessAuthConfiguration } from './access-auth.mjs';
 
 const equal = (a, b) => timingSafeEqual(createHash('sha256').update(String(a || '')).digest(), createHash('sha256').update(String(b || '')).digest());
 const loopback = (url) => ['127.0.0.1', 'localhost', '[::1]'].includes(new URL(url).hostname);
@@ -22,6 +23,11 @@ export function authConfiguration(env = process.env) {
     throw new Error('Local demonstration login is only available on a loopback development server.');
   }
   if (!local && new URL(origin).protocol !== 'https:') throw new Error('Owner login requires HTTPS.');
+  if (env.GALLERY_AUTH_PROVIDER === 'cloudflare-access') {
+    if (local || autoLogin) throw new Error('Cloudflare Access cannot use local demonstration login.');
+    return accessAuthConfiguration(env);
+  }
+  if (env.GALLERY_AUTH_PROVIDER && env.GALLERY_AUTH_PROVIDER !== 'github') throw new Error('Choose a supported owner login provider.');
   if (!env.AUTH_SECRET || env.AUTH_SECRET.length < 32) throw new Error('Set a random AUTH_SECRET of at least 32 characters.');
   const ownerId = local ? 'local-owner' : env.GALLERY_OWNER_GITHUB_ID;
   if (!ownerId || (!local && (!env.AUTH_GITHUB_ID || !env.AUTH_GITHUB_SECRET))) {
