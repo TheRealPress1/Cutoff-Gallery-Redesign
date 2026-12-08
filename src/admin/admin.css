@@ -209,6 +209,7 @@
 .admin-builder-shell { height: 100%; display: flex; flex-direction: column; }
 .admin-builder .admin-header { flex: 0 0 62px; height: 62px; min-height: 62px; padding: 0 22px; gap: 22px; z-index: 5; }
 .admin-builder .admin-brand { width: 143px; flex-shrink: 0; }
+.admin-builder .admin-mobile-brand { display: none; }
 .admin-builder .admin-header-identity { gap: 39px; }
 .admin-project-label { display: flex; align-items: center; gap: 12px; font-size: 11px; color: var(--admin-muted); white-space: nowrap; }
 .admin-project-label strong { color: var(--admin-ink); font-weight: 500; }
@@ -319,7 +320,6 @@
 .admin-builder .admin-image-adjustments output { color: var(--admin-ink); }
 .admin-builder input[type="range"] { accent-color: var(--admin-accent); }
 @media (max-width: 1180px) {
-  .admin-project-label { display: none; }
   .admin-save-state { font-size: 10px; }
   .admin-builder .admin-header { gap: 14px; padding: 0 20px; }
   .admin-builder .admin-header-center { gap: 12px; }
@@ -330,6 +330,8 @@
 @media (max-width: 1000px) {
   .admin-save-state { display: none; }
   .admin-builder .admin-brand { width: 140px; }
+  .admin-builder .admin-mobile-brand { display: block; }
+  .admin-project-label { display: none; }
   .admin-editor-rail { flex-basis: 60px; padding: 15px 5px; gap: 6px; }
   .admin-rail-heading, .admin-rail-group-label { display: none; }
   .admin-editor-rail > button, .admin-editor-rail > a { justify-content: center; flex-direction: column; gap: 6px; padding: 8px 0; font-size: 8px; min-height: 53px; }

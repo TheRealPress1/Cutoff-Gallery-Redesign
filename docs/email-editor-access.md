@@ -4,9 +4,13 @@ The editor supports Cloudflare Access one-time email codes. The client needs an 
 
 ## Activation status
 
-Implementation is prepared locally. Hosted activation and a real emailed-code sign-in still need verification. Until the deployment settings below are installed and verified, the hosted editor continues to use its existing GitHub login. Do not send a client an email claiming that email login is live before that verification.
+On 8 December 2026, commit `6baca48` deployed successfully through Workers Builds. Zero Trust Free was activated after account-owner approval of its terms and billing authorization. An exact-email policy preserves the existing developer owner's access. The client email address remains to be supplied before adding the client.
 
-The Cloudflare account has not yet enabled Zero Trust. Its checkout currently shows Zero Trust Free ($0/month, up to 50 users) and requires acceptance of its terms and an authorization to charge the saved card for usage beyond free limits. Account-owner approval is required before submitting that form. Client and developer email addresses must be confirmed before creating the access policy.
+The live editor now redirects to the email-code screen. A real code sign-in reached the authenticated editor without GitHub, and an edit saved through that session was independently read back from private content storage. The original title was then restored. The client's email still needs authorization before they can sign in.
+
+The application has an eight-hour session, One-time PIN as its sole identity provider, an HttpOnly cookie with SameSite=Lax, and four destinations limited to `/admin`, `/admin/*`, `/api`, and `/api/*`. The application ID is `94bc6620-a22d-4055-9c5d-ffb1566b5f31`, its policy ID is `19c8292d-b8a9-4f3e-af06-666a4daccf67`, and its team hostname is `frosty-hill-91fa.cloudflareaccess.com`. Email addresses and runtime settings are stored privately, not in this repository.
+
+Verification: 91 unit/regression tests passed (two optional suites skipped at that run), 20 checks in the complete GitHub/Access workerd integration suites passed, and seven local browser checks passed including retention and successful resaving of unsaved text after session expiry and a single visible editor logo on desktop/mobile. Thirteen anonymous hosted-route checks passed; public content remains identical to the prior publication, `mx3no007-f6827ffe96`. The complete private draft was restored exactly after the sign-in/save proof, and all 13 existing publication records remain. Evidence is in `.context/email-login-browser-proof.json` and `.context/email-access-hosted-proof.json`. Local authentication was simulated; the real hosted email-code exchange and authenticated private save were verified separately in the browser.
 
 ## Cloudflare configuration
 

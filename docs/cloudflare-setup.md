@@ -1,5 +1,7 @@
 # Cloudflare migration
 
+**Email-login update, 8 December 2026:** the preview now uses Cloudflare Access email codes instead of GitHub sign-in. Zero Trust Free, the editor-only Access policy, runtime settings, and code are deployed. Real email sign-in and a private draft save passed; the client's email remains to be supplied and authorized. See [email editor access](email-editor-access.md) for the current configuration and verification. The GitHub login instructions below document the prior setup and recovery option; GitHub remains the content store, not a client account requirement.
+
 Status on 30 November 2026: **public preview and owner editor verified** in the developer’s Cloudflare account at https://cutoff-gallery.therealpress1.workers.dev. Real GitHub owner login, private draft editing, a live publication, History restoration, unchanged-content redeployment, and hosted publication safeguards have passed. Setup credentials have been replaced and retired; repeated sign-in and a final real publication with their replacements also passed. The original gallery content remains live, with its history preserved. Client owner access and production-domain cutover remain separate handover steps. The current gallery domain and existing Vercel deployment are unchanged; no Workers paid plan was activated.
 
 ## Current preview and handover

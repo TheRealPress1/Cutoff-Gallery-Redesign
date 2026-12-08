@@ -386,7 +386,7 @@ export default function AdminApp() {
           <div className="admin-page-header-title"><strong>{tab === "preview" ? editorPage(previewRoute, document).name : "Accueil"}</strong></div>
           <div className="admin-header-actions">{publishAction}</div>
         </> : <>
-          <div className="admin-header-identity"><a className="admin-brand" href="/" target="_blank" rel="noreferrer" aria-label="Ouvrir le site public"><GalleryLogo /></a><span className="admin-project-label"><span>Site internet</span><ChevronRight size={13} /><strong>{{ artworks: 'Œuvres', seo: 'Référencement', texts: 'Textes', preview: 'Aperçu', versions: 'Historique' }[tab]}</strong></span></div>
+          <div className="admin-header-identity"><a className="admin-brand admin-mobile-brand" href="/" target="_blank" rel="noreferrer" aria-label="Ouvrir le site public"><GalleryLogo /></a><span className="admin-project-label"><span>Site internet</span><ChevronRight size={13} /><strong>{{ artworks: 'Œuvres', seo: 'Référencement', texts: 'Textes', preview: 'Aperçu', versions: 'Historique' }[tab]}</strong></span></div>
           <div className="admin-header-center">{saveState}{historyActions}</div>
           <div className="admin-header-actions">{saveAction}{previewAction}{publishAction}</div>
         </>}
