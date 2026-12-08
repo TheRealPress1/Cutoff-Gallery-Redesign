@@ -62,6 +62,8 @@ Sign-out uses Cloudflare's logout endpoint and returns to the public gallery. Th
 
 Existing publication timings remain build-dependent. Previous hosted trials took approximately 76–115 seconds from request to first observed live marker; saving a draft does not trigger publication.
 
+The editor's production CSS no longer imports Puck's optional font stylesheet from its CDN. That request could delay or prevent the entire editor from mounting before authentication was checked. A Vite transform removes only that import, retaining Puck's component styles and the gallery's existing font stack. The actual CSS pipeline regression and a compiled-browser check with external requests blocked both pass; the latter opens the editor with one visible logo and no JavaScript errors.
+
 ## Account and domain handover
 
 When moving to the client's Cloudflare account or changing the editor hostname, recreate the Access application and exact-path policy, update the team/audience/origin settings, and repeat the real login and publication checks. Do not transfer the developer's entire Cloudflare account or its unrelated services.
